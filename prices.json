@@ -10992,7 +10992,7 @@
     "pending_drop": null
   },
   "metallica": {
-    "current": 37.95,
+    "current": 34.9,
     "history": [
       {
         "date": "2026-11-29 00:58:20",
@@ -11023,7 +11023,11 @@
         "price": 37.95
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-11-29 17:58:37",
+      "old_price": 37.95,
+      "new_price": 34.9
+    }
   },
   "led zeppelin iv": {
     "current": 23.12,
@@ -11516,7 +11520,7 @@
     "pending_drop": null
   },
   "interpol": {
-    "current": 37.27,
+    "current": 37.55,
     "history": [
       {
         "date": "2026-11-29 00:58:20",
@@ -11545,13 +11549,13 @@
       {
         "date": "2026-11-29 12:58:17",
         "price": 49.52
+      },
+      {
+        "date": "2026-11-29 17:58:37",
+        "price": 37.55
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-11-29 14:18:33",
-      "old_price": 49.52,
-      "new_price": 37.27
-    }
+    "pending_drop": null
   },
   "rebetiko gymnastas": {
     "current": 99.99,
