@@ -1452,7 +1452,7 @@
     "pending_drop": null
   },
   "honky chateau": {
-    "current": 35.28,
+    "current": 28.27,
     "history": [
       {
         "date": "2026-11-05 17:32:35",
@@ -1955,7 +1955,11 @@
         "price": 35.28
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-11-29 02:58:14",
+      "old_price": 35.28,
+      "new_price": 28.27
+    }
   },
   "l ornamento delle cose secondarie nero": {
     "current": 26.8,
