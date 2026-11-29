@@ -10338,7 +10338,7 @@
     "pending_drop": null
   },
   "hatful of hollow": {
-    "current": 25.9,
+    "current": 23.12,
     "history": [
       {
         "date": "2026-11-29 00:58:20",
@@ -10365,7 +10365,11 @@
         "price": 25.9
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-11-29 11:28:17",
+      "old_price": 25.9,
+      "new_price": 23.12
+    }
   },
   "the queen is dead": {
     "current": 25.2,
