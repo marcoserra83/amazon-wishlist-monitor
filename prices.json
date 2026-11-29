@@ -10668,7 +10668,7 @@
     "pending_drop": null
   },
   "good bye lenin": {
-    "current": 34.1,
+    "current": 32.94,
     "history": [
       {
         "date": "2026-11-29 00:58:20",
@@ -10697,6 +10697,10 @@
       {
         "date": "2026-11-29 14:18:33",
         "price": 34.1
+      },
+      {
+        "date": "2026-11-29 20:38:45",
+        "price": 32.94
       }
     ],
     "pending_drop": null
@@ -11563,16 +11567,6 @@
       {
         "date": "2026-11-29 14:18:33",
         "price": 99.99
-      }
-    ],
-    "pending_drop": null
-  },
-  "camera a sud": {
-    "current": 26.57,
-    "history": [
-      {
-        "date": "2026-11-29 14:18:33",
-        "price": 26.57
       }
     ],
     "pending_drop": null
