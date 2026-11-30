@@ -1588,7 +1588,7 @@
     "pending_drop": null
   },
   "honky chateau": {
-    "current": 28.27,
+    "current": 35.28,
     "history": [
       {
         "date": "2026-11-05 17:32:35",
@@ -2153,13 +2153,13 @@
       {
         "date": "2026-11-30 23:29:16",
         "price": 35.28
+      },
+      {
+        "date": "2026-12-01 00:08:54",
+        "price": 35.28
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-11-30 23:39:12",
-      "old_price": 35.28,
-      "new_price": 28.27
-    }
+    "pending_drop": null
   },
   "l ornamento delle cose secondarie nero": {
     "current": 26.8,
@@ -10960,7 +10960,7 @@
     "pending_drop": null
   },
   "reggatta de blanc": {
-    "current": 28.09,
+    "current": 29.38,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
@@ -10989,6 +10989,10 @@
       {
         "date": "2026-11-30 23:39:12",
         "price": 28.09
+      },
+      {
+        "date": "2026-12-01 00:08:54",
+        "price": 29.38
       }
     ],
     "pending_drop": null
@@ -12162,7 +12166,7 @@
     "pending_drop": null
   },
   "interpol": {
-    "current": 38.11,
+    "current": 49.52,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
@@ -12191,13 +12195,13 @@
       {
         "date": "2026-11-30 23:29:16",
         "price": 49.52
+      },
+      {
+        "date": "2026-12-01 00:08:54",
+        "price": 49.52
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-11-30 23:39:12",
-      "old_price": 49.52,
-      "new_price": 38.11
-    }
+    "pending_drop": null
   },
   "rebetiko gymnastas": {
     "current": 99.99,
