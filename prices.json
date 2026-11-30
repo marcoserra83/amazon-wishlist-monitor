@@ -10824,7 +10824,7 @@
     "pending_drop": null
   },
   "s m": {
-    "current": 68.57,
+    "current": 65.54,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
@@ -10837,6 +10837,10 @@
       {
         "date": "2026-11-30 15:18:10",
         "price": 68.57
+      },
+      {
+        "date": "2026-11-30 15:47:51",
+        "price": 65.54
       }
     ],
     "pending_drop": null
@@ -10962,7 +10966,7 @@
     "pending_drop": null
   },
   "appetite for destruction": {
-    "current": 25.42,
+    "current": 26.91,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
@@ -10975,6 +10979,10 @@
       {
         "date": "2026-11-30 15:18:10",
         "price": 25.42
+      },
+      {
+        "date": "2026-11-30 15:47:51",
+        "price": 26.91
       }
     ],
     "pending_drop": null
