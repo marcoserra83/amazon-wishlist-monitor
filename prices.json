@@ -10082,7 +10082,7 @@
     "pending_drop": null
   },
   "like clockwork": {
-    "current": 27.28,
+    "current": 30.69,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
@@ -10091,6 +10091,10 @@
       {
         "date": "2026-11-30 10:28:50",
         "price": 27.28
+      },
+      {
+        "date": "2026-11-30 12:58:52",
+        "price": 30.69
       }
     ],
     "pending_drop": null
