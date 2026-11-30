@@ -4810,7 +4810,7 @@
     "pending_drop": null
   },
   "cosa faremo da grandi": {
-    "current": 26.34,
+    "current": 26.65,
     "history": [
       {
         "date": "2026-11-05 17:32:35",
@@ -5571,6 +5571,10 @@
       {
         "date": "2026-11-30 07:58:26",
         "price": 26.34
+      },
+      {
+        "date": "2026-11-30 09:58:27",
+        "price": 26.65
       }
     ],
     "pending_drop": null
@@ -9072,7 +9076,7 @@
     "pending_drop": null
   },
   "songs of a lost world": {
-    "current": 27.11,
+    "current": 35.97,
     "history": [
       {
         "date": "2026-11-05 17:32:35",
@@ -9829,19 +9833,27 @@
       {
         "date": "2026-11-30 07:58:26",
         "price": 27.11
+      },
+      {
+        "date": "2026-11-30 09:58:27",
+        "price": 35.97
       }
     ],
     "pending_drop": null
   },
   "hot fuzz": {
-    "current": 27.88,
+    "current": 24.99,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
         "price": 27.88
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-11-30 09:58:27",
+      "old_price": 27.88,
+      "new_price": 24.99
+    }
   },
   "love over gold": {
     "current": 29.38,
@@ -9904,11 +9916,15 @@
     "pending_drop": null
   },
   "follow the leader": {
-    "current": 20.39,
+    "current": 24.99,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
         "price": 20.39
+      },
+      {
+        "date": "2026-11-30 09:58:27",
+        "price": 24.99
       }
     ],
     "pending_drop": null
@@ -9984,11 +10000,15 @@
     "pending_drop": null
   },
   "greatest hits": {
-    "current": 23.33,
+    "current": 28.99,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
         "price": 23.33
+      },
+      {
+        "date": "2026-11-30 09:58:27",
+        "price": 28.99
       }
     ],
     "pending_drop": null
@@ -10014,21 +10034,29 @@
     "pending_drop": null
   },
   "a funk odyssey": {
-    "current": 28.89,
+    "current": 34.99,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
         "price": 28.89
+      },
+      {
+        "date": "2026-11-30 09:58:27",
+        "price": 34.99
       }
     ],
     "pending_drop": null
   },
   "synkronized": {
-    "current": 22.1,
+    "current": 24.99,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
         "price": 22.1
+      },
+      {
+        "date": "2026-11-30 09:58:27",
+        "price": 24.99
       }
     ],
     "pending_drop": null
@@ -10044,11 +10072,15 @@
     "pending_drop": null
   },
   "yield": {
-    "current": 20.39,
+    "current": 24.99,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
         "price": 20.39
+      },
+      {
+        "date": "2026-11-30 09:58:27",
+        "price": 24.99
       }
     ],
     "pending_drop": null
@@ -10154,11 +10186,15 @@
     "pending_drop": null
   },
   "money for nothing": {
-    "current": 31.73,
+    "current": 34.32,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
         "price": 31.73
+      },
+      {
+        "date": "2026-11-30 09:58:27",
+        "price": 34.32
       }
     ],
     "pending_drop": null
@@ -10234,11 +10270,15 @@
     "pending_drop": null
   },
   "out of time": {
-    "current": 21.56,
+    "current": 22.54,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
         "price": 21.56
+      },
+      {
+        "date": "2026-11-30 09:58:27",
+        "price": 22.54
       }
     ],
     "pending_drop": null
@@ -10314,11 +10354,15 @@
     "pending_drop": null
   },
   "kill em all": {
-    "current": 27.16,
+    "current": 32.95,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
         "price": 27.16
+      },
+      {
+        "date": "2026-11-30 09:58:27",
+        "price": 32.95
       }
     ],
     "pending_drop": null
@@ -10354,21 +10398,29 @@
     "pending_drop": null
   },
   "master of puppets": {
-    "current": 29.31,
+    "current": 29.69,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
         "price": 29.31
+      },
+      {
+        "date": "2026-11-30 09:58:27",
+        "price": 29.69
       }
     ],
     "pending_drop": null
   },
   "mezzanine": {
-    "current": 34.19,
+    "current": 35.99,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
         "price": 34.19
+      },
+      {
+        "date": "2026-11-30 09:58:27",
+        "price": 35.99
       }
     ],
     "pending_drop": null
