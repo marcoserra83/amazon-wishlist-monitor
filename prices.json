@@ -1636,7 +1636,7 @@
     "pending_drop": null
   },
   "honky chateau": {
-    "current": 35.28,
+    "current": 28.27,
     "history": [
       {
         "date": "2026-11-05 17:32:35",
@@ -2207,7 +2207,11 @@
         "price": 35.28
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-01 14:08:13",
+      "old_price": 35.28,
+      "new_price": 28.27
+    }
   },
   "l ornamento delle cose secondarie nero": {
     "current": 26.8,
@@ -4678,7 +4682,7 @@
     "pending_drop": null
   },
   "fear of the dawn": {
-    "current": 28.98,
+    "current": 25.0,
     "history": [
       {
         "date": "2026-11-05 17:32:35",
@@ -5065,7 +5069,11 @@
         "price": 28.98
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-01 14:08:13",
+      "old_price": 28.98,
+      "new_price": 25.0
+    }
   },
   "entering heaven alive": {
     "current": 28.43,
@@ -12366,7 +12374,7 @@
     "pending_drop": null
   },
   "good bye lenin": {
-    "current": 34.22,
+    "current": 32.94,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
@@ -12427,6 +12435,10 @@
       {
         "date": "2026-12-01 13:47:37",
         "price": 34.22
+      },
+      {
+        "date": "2026-12-01 14:08:13",
+        "price": 32.94
       }
     ],
     "pending_drop": null
@@ -12926,7 +12938,7 @@
     "pending_drop": null
   },
   "metallica": {
-    "current": 34.9,
+    "current": 37.95,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
@@ -12983,6 +12995,10 @@
       {
         "date": "2026-12-01 11:58:33",
         "price": 34.9
+      },
+      {
+        "date": "2026-12-01 14:08:13",
+        "price": 37.95
       }
     ],
     "pending_drop": null
