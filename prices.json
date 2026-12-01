@@ -12748,7 +12748,7 @@
     "pending_drop": null
   },
   "led zeppelin iv": {
-    "current": 23.12,
+    "current": 25.9,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
@@ -12797,6 +12797,10 @@
       {
         "date": "2026-12-01 05:58:07",
         "price": 23.12
+      },
+      {
+        "date": "2026-12-01 06:27:17",
+        "price": 25.9
       }
     ],
     "pending_drop": null
