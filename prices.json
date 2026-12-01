@@ -10992,7 +10992,7 @@
     }
   },
   "synkronized": {
-    "current": 20.48,
+    "current": 31.34,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
@@ -11029,13 +11029,13 @@
       {
         "date": "2026-12-01 00:38:37",
         "price": 24.99
+      },
+      {
+        "date": "2026-12-01 01:28:25",
+        "price": 31.34
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-01 01:18:12",
-      "old_price": 24.99,
-      "new_price": 20.48
-    }
+    "pending_drop": null
   },
   "emergency on planet earth": {
     "current": 30.1,
