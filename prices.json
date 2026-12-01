@@ -13112,7 +13112,7 @@
     "pending_drop": null
   },
   "back in": {
-    "current": 20.72,
+    "current": 23.31,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
@@ -13157,6 +13157,10 @@
       {
         "date": "2026-12-01 03:48:27",
         "price": 20.72
+      },
+      {
+        "date": "2026-12-01 04:37:40",
+        "price": 23.31
       }
     ],
     "pending_drop": null
