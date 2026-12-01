@@ -12352,7 +12352,7 @@
     "pending_drop": null
   },
   "morning view": {
-    "current": 41.1,
+    "current": 42.05,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
@@ -12405,6 +12405,10 @@
       {
         "date": "2026-12-01 06:39:07",
         "price": 41.1
+      },
+      {
+        "date": "2026-12-01 06:58:28",
+        "price": 42.05
       }
     ],
     "pending_drop": null
@@ -12694,7 +12698,7 @@
     "pending_drop": null
   },
   "metallica": {
-    "current": 37.95,
+    "current": 34.9,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
@@ -12749,7 +12753,11 @@
         "price": 37.95
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-01 06:58:28",
+      "old_price": 37.95,
+      "new_price": 34.9
+    }
   },
   "led zeppelin iv": {
     "current": 25.9,
