@@ -1668,7 +1668,7 @@
     }
   },
   "honky chateau": {
-    "current": 35.28,
+    "current": 35.59,
     "history": [
       {
         "date": "2026-11-05 17:32:35",
@@ -2253,6 +2253,10 @@
       {
         "date": "2026-12-01 17:58:02",
         "price": 35.28
+      },
+      {
+        "date": "2026-12-01 18:48:11",
+        "price": 35.59
       }
     ],
     "pending_drop": null
@@ -13900,7 +13904,7 @@
     }
   },
   "led zeppelin iii": {
-    "current": 25.89,
+    "current": 28.13,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
@@ -13965,13 +13969,13 @@
       {
         "date": "2026-12-01 17:07:57",
         "price": 31.58
+      },
+      {
+        "date": "2026-12-01 18:48:11",
+        "price": 28.13
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-01 17:58:02",
-      "old_price": 31.58,
-      "new_price": 25.89
-    }
+    "pending_drop": null
   },
   "reload": {
     "current": 35.84,
