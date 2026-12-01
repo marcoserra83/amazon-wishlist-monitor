@@ -8078,7 +8078,7 @@
     "pending_drop": null
   },
   "amputechture": {
-    "current": 42.42,
+    "current": 41.95,
     "history": [
       {
         "date": "2026-11-05 17:32:35",
@@ -8899,13 +8899,13 @@
       {
         "date": "2026-12-01 16:58:08",
         "price": 58.69
+      },
+      {
+        "date": "2026-12-01 17:38:18",
+        "price": 41.95
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-01 17:07:57",
-      "old_price": 58.69,
-      "new_price": 42.42
-    }
+    "pending_drop": null
   },
   "adore": {
     "current": 46.95,
@@ -13912,7 +13912,7 @@
     "pending_drop": null
   },
   "s m": {
-    "current": 65.54,
+    "current": 69.25,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
@@ -13981,6 +13981,10 @@
       {
         "date": "2026-12-01 17:07:57",
         "price": 65.54
+      },
+      {
+        "date": "2026-12-01 17:38:18",
+        "price": 69.25
       }
     ],
     "pending_drop": null
