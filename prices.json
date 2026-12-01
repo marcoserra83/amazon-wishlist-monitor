@@ -12846,7 +12846,7 @@
     }
   },
   "master of puppets": {
-    "current": 26.07,
+    "current": 27.66,
     "history": [
       {
         "date": "2026-11-30 09:38:05",
@@ -12891,13 +12891,13 @@
       {
         "date": "2026-12-01 02:38:27",
         "price": 29.69
+      },
+      {
+        "date": "2026-12-01 03:38:42",
+        "price": 27.66
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-01 03:27:57",
-      "old_price": 29.69,
-      "new_price": 26.07
-    }
+    "pending_drop": null
   },
   "mezzanine": {
     "current": 29.5,
