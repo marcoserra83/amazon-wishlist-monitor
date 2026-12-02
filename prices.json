@@ -11424,7 +11424,7 @@
     "pending_drop": null
   },
   "money for nothing": {
-    "current": 40.99,
+    "current": 38.61,
     "history": [
       {
         "date": "2026-12-02 03:57:39",
@@ -11435,7 +11435,11 @@
         "price": 40.99
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-02 09:27:40",
+      "old_price": 40.99,
+      "new_price": 38.61
+    }
   },
   "good bye lenin": {
     "current": 34.22,
@@ -11572,7 +11576,7 @@
     "pending_drop": null
   },
   "metallica": {
-    "current": 34.9,
+    "current": 37.95,
     "history": [
       {
         "date": "2026-12-02 03:57:39",
@@ -11581,13 +11585,13 @@
       {
         "date": "2026-12-02 04:38:23",
         "price": 37.95
+      },
+      {
+        "date": "2026-12-02 09:27:40",
+        "price": 37.95
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-02 08:08:36",
-      "old_price": 37.95,
-      "new_price": 34.9
-    }
+    "pending_drop": null
   },
   "led zeppelin iv": {
     "current": 25.9,
