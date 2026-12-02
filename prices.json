@@ -4906,7 +4906,7 @@
     "pending_drop": null
   },
   "fear of the dawn": {
-    "current": 28.98,
+    "current": 29.27,
     "history": [
       {
         "date": "2026-11-05 17:32:35",
@@ -5315,6 +5315,10 @@
       {
         "date": "2026-12-01 22:57:57",
         "price": 28.98
+      },
+      {
+        "date": "2026-12-02 12:08:16",
+        "price": 29.27
       }
     ],
     "pending_drop": null
@@ -11042,11 +11046,15 @@
     "pending_drop": null
   },
   "love over gold": {
-    "current": 29.38,
+    "current": 31.14,
     "history": [
       {
         "date": "2026-12-02 11:18:26",
         "price": 29.38
+      },
+      {
+        "date": "2026-12-02 12:08:16",
+        "price": 31.14
       }
     ],
     "pending_drop": null
@@ -11654,7 +11662,7 @@
     "pending_drop": null
   },
   "light grenades": {
-    "current": 44.58,
+    "current": 37.99,
     "history": [
       {
         "date": "2026-12-02 03:57:39",
@@ -11673,10 +11681,14 @@
         "price": 44.58
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-02 12:08:16",
+      "old_price": 44.58,
+      "new_price": 37.99
+    }
   },
   "morning view": {
-    "current": 31.86,
+    "current": 32.14,
     "history": [
       {
         "date": "2026-12-02 03:57:39",
@@ -11689,13 +11701,13 @@
       {
         "date": "2026-12-02 10:38:31",
         "price": 38.63
+      },
+      {
+        "date": "2026-12-02 12:08:16",
+        "price": 32.14
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-02 11:18:26",
-      "old_price": 38.63,
-      "new_price": 31.86
-    }
+    "pending_drop": null
   },
   "marauder": {
     "current": 28.42,
