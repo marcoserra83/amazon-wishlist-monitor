@@ -12086,7 +12086,7 @@
     "pending_drop": null
   },
   "out of time": {
-    "current": 22.54,
+    "current": 25.36,
     "history": [
       {
         "date": "2026-12-02 15:18:40",
@@ -12103,6 +12103,10 @@
       {
         "date": "2026-12-02 18:57:36",
         "price": 22.54
+      },
+      {
+        "date": "2026-12-02 20:57:25",
+        "price": 25.36
       }
     ],
     "pending_drop": null
@@ -12470,11 +12474,15 @@
     "pending_drop": null
   },
   "anime salve": {
-    "current": 24.4,
+    "current": 25.99,
     "history": [
       {
         "date": "2026-12-02 18:57:36",
         "price": 24.4
+      },
+      {
+        "date": "2026-12-02 20:57:25",
+        "price": 25.99
       }
     ],
     "pending_drop": null
@@ -12584,7 +12592,7 @@
     "pending_drop": null
   },
   "heroes": {
-    "current": 28.72,
+    "current": 32.31,
     "history": [
       {
         "date": "2026-12-02 15:18:40",
@@ -12601,6 +12609,10 @@
       {
         "date": "2026-12-02 18:57:36",
         "price": 28.72
+      },
+      {
+        "date": "2026-12-02 20:57:25",
+        "price": 32.31
       }
     ],
     "pending_drop": null
