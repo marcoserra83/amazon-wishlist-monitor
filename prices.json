@@ -11662,7 +11662,7 @@
     "pending_drop": null
   },
   "light grenades": {
-    "current": 37.99,
+    "current": 44.58,
     "history": [
       {
         "date": "2026-12-02 03:57:39",
@@ -11679,13 +11679,13 @@
       {
         "date": "2026-12-02 11:18:26",
         "price": 44.58
+      },
+      {
+        "date": "2026-12-02 13:58:28",
+        "price": 44.58
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-02 12:08:16",
-      "old_price": 44.58,
-      "new_price": 37.99
-    }
+    "pending_drop": null
   },
   "morning view": {
     "current": 32.14,
@@ -11890,7 +11890,7 @@
     "pending_drop": null
   },
   "s m": {
-    "current": 70.85,
+    "current": 65.54,
     "history": [
       {
         "date": "2026-12-02 03:57:39",
@@ -11909,7 +11909,11 @@
         "price": 70.85
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-02 13:58:28",
+      "old_price": 70.85,
+      "new_price": 65.54
+    }
   },
   "kill em all": {
     "current": 32.95,
