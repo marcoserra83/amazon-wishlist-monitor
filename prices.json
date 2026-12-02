@@ -15634,11 +15634,15 @@
     "pending_drop": null
   },
   "camera a sud": {
-    "current": 29.52,
+    "current": 33.21,
     "history": [
       {
         "date": "2026-12-02 00:58:17",
         "price": 29.52
+      },
+      {
+        "date": "2026-12-02 02:17:14",
+        "price": 33.21
       }
     ],
     "pending_drop": null
