@@ -6306,7 +6306,7 @@
     "pending_drop": null
   },
   "mainstream": {
-    "current": 29.52,
+    "current": 33.21,
     "history": [
       {
         "date": "2026-11-22 03:27:22",
@@ -6755,6 +6755,10 @@
       {
         "date": "2026-12-02 18:57:36",
         "price": 29.52
+      },
+      {
+        "date": "2026-12-02 21:28:05",
+        "price": 33.21
       }
     ],
     "pending_drop": null
@@ -12618,7 +12622,7 @@
     "pending_drop": null
   },
   "the rise and fall of ziggy stardust": {
-    "current": 23.12,
+    "current": 26.01,
     "history": [
       {
         "date": "2026-12-02 15:18:40",
@@ -12635,6 +12639,10 @@
       {
         "date": "2026-12-02 18:57:36",
         "price": 23.12
+      },
+      {
+        "date": "2026-12-02 21:28:05",
+        "price": 26.01
       }
     ],
     "pending_drop": null
