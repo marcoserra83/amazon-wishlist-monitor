@@ -12342,7 +12342,7 @@
     "pending_drop": null
   },
   "yield": {
-    "current": 24.99,
+    "current": 25.22,
     "history": [
       {
         "date": "2026-12-02 15:18:40",
@@ -12379,6 +12379,10 @@
       {
         "date": "2026-12-03 08:08:51",
         "price": 24.99
+      },
+      {
+        "date": "2026-12-03 09:48:47",
+        "price": 25.22
       }
     ],
     "pending_drop": null
