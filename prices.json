@@ -6848,7 +6848,7 @@
     "pending_drop": null
   },
   "relax": {
-    "current": 21.63,
+    "current": 30.15,
     "history": [
       {
         "date": "2026-11-05 17:32:35",
@@ -7725,6 +7725,10 @@
       {
         "date": "2026-12-03 02:38:02",
         "price": 21.63
+      },
+      {
+        "date": "2026-12-03 03:37:55",
+        "price": 30.15
       }
     ],
     "pending_drop": null
