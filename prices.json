@@ -11464,7 +11464,7 @@
     "pending_drop": null
   },
   "hot fuzz": {
-    "current": 24.99,
+    "current": 26.18,
     "history": [
       {
         "date": "2026-12-02 15:18:40",
@@ -11533,6 +11533,10 @@
       {
         "date": "2026-12-03 08:08:51",
         "price": 24.99
+      },
+      {
+        "date": "2026-12-03 10:18:31",
+        "price": 26.18
       }
     ],
     "pending_drop": null
