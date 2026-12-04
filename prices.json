@@ -7316,7 +7316,7 @@
     }
   },
   "guest star bill evans alone together": {
-    "current": 22.6,
+    "current": 20.6,
     "history": [
       {
         "date": "2026-12-04 00:08:21",
@@ -7339,11 +7339,7 @@
         "price": 27.57
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-04 07:08:20",
-      "old_price": 27.57,
-      "new_price": 22.6
-    }
+    "pending_drop": null
   },
   "fabrizio de andre": {
     "current": 23.76,
