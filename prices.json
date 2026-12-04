@@ -1,50 +1,40 @@
 {
-  "entering heaven alive": {
-    "current": 28.66,
+  "star nero": {
+    "current": 40.95,
     "history": [
       {
-        "date": "2026-12-04 16:23:19",
-        "price": 28.66
+        "date": "2026-12-04 17:03:00",
+        "price": 40.95
       }
     ],
     "pending_drop": null
   },
-  "die": {
-    "current": 69.99,
+  "l ornamento delle cose secondarie nero": {
+    "current": 26.8,
     "history": [
       {
-        "date": "2026-12-04 16:23:19",
-        "price": 69.99
+        "date": "2026-12-04 17:03:00",
+        "price": 26.8
       }
     ],
     "pending_drop": null
   },
-  "evergreen e altre canzoni": {
-    "current": 33.21,
+  "cosa faremo da grandi": {
+    "current": 29.98,
     "history": [
       {
-        "date": "2026-12-04 16:43:06",
-        "price": 33.21
+        "date": "2026-12-04 17:03:00",
+        "price": 29.98
       }
     ],
     "pending_drop": null
   },
-  "amputechture": {
-    "current": 41.95,
+  "resta vile maschio dove vai": {
+    "current": 40.0,
     "history": [
       {
-        "date": "2026-12-04 16:43:06",
-        "price": 41.95
-      }
-    ],
-    "pending_drop": null
-  },
-  "fear of music": {
-    "current": 33.1,
-    "history": [
-      {
-        "date": "2026-12-04 16:43:06",
-        "price": 33.1
+        "date": "2026-12-04 17:03:00",
+        "price": 40.0
       }
     ],
     "pending_drop": null
@@ -59,36 +49,22 @@
     ],
     "pending_drop": null
   },
-  "blood sugar sex magik": {
-    "current": 37.5,
+  "new adventures in hi fi": {
+    "current": 49.95,
     "history": [
       {
-        "date": "2026-12-04 16:43:06",
-        "price": 37.5
+        "date": "2026-12-04 17:03:00",
+        "price": 49.95
       }
     ],
     "pending_drop": null
   },
-  "the ballad of darren": {
-    "current": 25.9,
+  "like clockwork": {
+    "current": 30.69,
     "history": [
       {
-        "date": "2026-12-04 14:43:16",
-        "price": 25.9
-      },
-      {
-        "date": "2026-12-04 15:42:56",
-        "price": 25.9
-      }
-    ],
-    "pending_drop": null
-  },
-  "greatest hits": {
-    "current": 31.25,
-    "history": [
-      {
-        "date": "2026-12-04 16:43:06",
-        "price": 31.25
+        "date": "2026-12-04 17:03:00",
+        "price": 30.69
       }
     ],
     "pending_drop": null
@@ -103,42 +79,22 @@
     ],
     "pending_drop": null
   },
-  "a funk odyssey": {
-    "current": 34.99,
+  "emergency on planet earth": {
+    "current": 36.72,
     "history": [
       {
-        "date": "2026-12-04 16:23:19",
-        "price": 34.99
+        "date": "2026-12-04 17:03:00",
+        "price": 36.72
       }
     ],
     "pending_drop": null
   },
-  "synkronized": {
-    "current": 30.0,
+  "playing the angel": {
+    "current": 23.6,
     "history": [
       {
-        "date": "2026-12-04 16:43:06",
-        "price": 30.0
-      }
-    ],
-    "pending_drop": null
-  },
-  "yield": {
-    "current": 25.22,
-    "history": [
-      {
-        "date": "2026-12-04 16:43:06",
-        "price": 25.22
-      }
-    ],
-    "pending_drop": null
-  },
-  "swing in the films of woody allen": {
-    "current": 29.62,
-    "history": [
-      {
-        "date": "2026-12-04 16:43:06",
-        "price": 29.62
+        "date": "2026-12-04 17:03:00",
+        "price": 23.6
       }
     ],
     "pending_drop": null
@@ -163,6 +119,16 @@
     ],
     "pending_drop": null
   },
+  "hatful of hollow": {
+    "current": 25.9,
+    "history": [
+      {
+        "date": "2026-12-04 17:03:00",
+        "price": 25.9
+      }
+    ],
+    "pending_drop": null
+  },
   "ixnay on the hombre": {
     "current": 56.43,
     "history": [
@@ -173,16 +139,22 @@
     ],
     "pending_drop": null
   },
-  "the beautiful people toronto broadcast 1998 more double vinyl": {
-    "current": 33.5,
+  "ignition": {
+    "current": 22.27,
     "history": [
       {
-        "date": "2026-12-04 15:38:37",
-        "price": 27.46
-      },
+        "date": "2026-12-04 17:03:00",
+        "price": 22.27
+      }
+    ],
+    "pending_drop": null
+  },
+  "light grenades": {
+    "current": 37.99,
+    "history": [
       {
-        "date": "2026-12-04 15:42:56",
-        "price": 33.5
+        "date": "2026-12-04 17:03:00",
+        "price": 37.99
       }
     ],
     "pending_drop": null
@@ -207,12 +179,42 @@
     ],
     "pending_drop": null
   },
-  "metallica": {
-    "current": 37.95,
+  "vol 3 the subliminal verses violet": {
+    "current": 52.4,
     "history": [
       {
-        "date": "2026-12-04 16:43:06",
-        "price": 37.95
+        "date": "2026-12-04 17:03:00",
+        "price": 52.4
+      }
+    ],
+    "pending_drop": null
+  },
+  "sleeping with ghosts": {
+    "current": 24.5,
+    "history": [
+      {
+        "date": "2026-12-04 17:03:00",
+        "price": 24.5
+      }
+    ],
+    "pending_drop": null
+  },
+  "our love to admire": {
+    "current": 30.69,
+    "history": [
+      {
+        "date": "2026-12-04 17:03:00",
+        "price": 30.69
+      }
+    ],
+    "pending_drop": null
+  },
+  "led zeppelin iv": {
+    "current": 25.9,
+    "history": [
+      {
+        "date": "2026-12-04 17:03:00",
+        "price": 25.9
       }
     ],
     "pending_drop": null
@@ -241,22 +243,12 @@
     ],
     "pending_drop": null
   },
-  "master of puppets": {
-    "current": 35.87,
+  "back in": {
+    "current": 23.31,
     "history": [
       {
-        "date": "2026-12-04 16:43:06",
-        "price": 35.87
-      }
-    ],
-    "pending_drop": null
-  },
-  "guest star bill evans alone together": {
-    "current": 25.13,
-    "history": [
-      {
-        "date": "2026-12-04 16:43:06",
-        "price": 25.13
+        "date": "2026-12-04 17:03:00",
+        "price": 23.31
       }
     ],
     "pending_drop": null
@@ -281,22 +273,12 @@
     ],
     "pending_drop": null
   },
-  "soft parade": {
-    "current": 27.95,
+  "the rise and fall of ziggy stardust": {
+    "current": 26.01,
     "history": [
       {
-        "date": "2026-12-04 16:43:06",
-        "price": 27.95
-      }
-    ],
-    "pending_drop": null
-  },
-  "ghosteen": {
-    "current": 27.92,
-    "history": [
-      {
-        "date": "2026-12-04 16:23:19",
-        "price": 27.92
+        "date": "2026-12-04 17:03:00",
+        "price": 26.01
       }
     ],
     "pending_drop": null
