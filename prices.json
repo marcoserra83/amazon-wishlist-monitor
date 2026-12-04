@@ -1,170 +1,286 @@
 {
-  "innerspeaker": {
-    "current": 19.6,
+  "star nero": {
+    "current": 40.95,
     "history": [
       {
-        "date": "2026-12-04 12:23:01",
-        "price": 19.6
+        "date": "2026-12-04 12:33:12",
+        "price": 40.95
       }
     ],
     "pending_drop": null
   },
-  "amputechture": {
-    "current": 34.39,
+  "vauxhall i definitive": {
+    "current": 26.74,
     "history": [
       {
-        "date": "2026-12-04 12:23:01",
-        "price": 34.39
+        "date": "2026-12-04 12:33:12",
+        "price": 26.74
+      }
+    ],
+    "pending_drop": null
+  },
+  "boarding house reach": {
+    "current": 39.78,
+    "history": [
+      {
+        "date": "2026-12-04 12:33:12",
+        "price": 39.78
+      }
+    ],
+    "pending_drop": null
+  },
+  "fear of the dawn": {
+    "current": 29.27,
+    "history": [
+      {
+        "date": "2026-12-04 12:33:12",
+        "price": 29.27
+      }
+    ],
+    "pending_drop": null
+  },
+  "die": {
+    "current": 69.99,
+    "history": [
+      {
+        "date": "2026-12-04 12:33:12",
+        "price": 69.99
+      }
+    ],
+    "pending_drop": null
+  },
+  "relax": {
+    "current": 30.15,
+    "history": [
+      {
+        "date": "2026-12-04 12:33:12",
+        "price": 30.15
       }
     ],
     "pending_drop": null
   },
   "songs of a lost world": {
-    "current": 28.5,
+    "current": 34.77,
     "history": [
       {
         "date": "2026-12-04 12:23:01",
         "price": 28.5
+      },
+      {
+        "date": "2026-12-04 12:33:12",
+        "price": 34.77
       }
     ],
     "pending_drop": null
   },
-  "naked": {
-    "current": 29.43,
+  "hot fuzz": {
+    "current": 26.18,
     "history": [
       {
-        "date": "2026-12-04 12:23:01",
-        "price": 29.43
+        "date": "2026-12-04 12:33:12",
+        "price": 26.18
       }
     ],
     "pending_drop": null
   },
-  "up": {
-    "current": 34.39,
+  "new adventures in hi fi": {
+    "current": 49.95,
     "history": [
       {
-        "date": "2026-12-04 12:23:01",
-        "price": 34.39
+        "date": "2026-12-04 12:33:12",
+        "price": 49.95
       }
     ],
     "pending_drop": null
   },
-  "blood sugar sex magik": {
-    "current": 30.74,
+  "riot on a empty street": {
+    "current": 47.61,
     "history": [
       {
-        "date": "2026-12-04 12:12:52",
-        "price": 30.74
+        "date": "2026-12-04 12:33:12",
+        "price": 47.61
       }
     ],
     "pending_drop": null
   },
-  "synkronized": {
-    "current": 31.34,
+  "like clockwork": {
+    "current": 30.69,
     "history": [
       {
-        "date": "2026-12-04 12:23:01",
-        "price": 31.34
+        "date": "2026-12-04 12:33:12",
+        "price": 30.69
       }
     ],
     "pending_drop": null
   },
-  "reggatta de blanc": {
-    "current": 27.07,
+  "bleach ed": {
+    "current": 24.75,
     "history": [
       {
-        "date": "2026-12-04 12:23:01",
-        "price": 27.07
+        "date": "2026-12-04 12:33:12",
+        "price": 24.75
       }
     ],
     "pending_drop": null
   },
-  "hatful of hollow": {
-    "current": 21.23,
+  "greatest hits": {
+    "current": 31.25,
     "history": [
       {
-        "date": "2026-12-04 12:02:54",
-        "price": 21.23
+        "date": "2026-12-04 12:33:12",
+        "price": 31.25
       }
     ],
     "pending_drop": null
   },
-  "marauder": {
-    "current": 23.3,
+  "top": {
+    "current": 29.38,
     "history": [
       {
-        "date": "2026-12-04 12:23:01",
-        "price": 23.3
+        "date": "2026-12-04 12:33:12",
+        "price": 29.38
+      }
+    ],
+    "pending_drop": null
+  },
+  "ignition": {
+    "current": 22.27,
+    "history": [
+      {
+        "date": "2026-12-04 12:33:12",
+        "price": 22.27
+      }
+    ],
+    "pending_drop": null
+  },
+  "good bye lenin": {
+    "current": 34.21,
+    "history": [
+      {
+        "date": "2026-12-04 12:33:12",
+        "price": 34.21
       }
     ],
     "pending_drop": null
   },
   "vol 3 the subliminal verses violet": {
-    "current": 42.95,
+    "current": 52.4,
     "history": [
       {
         "date": "2026-12-04 12:12:52",
         "price": 42.95
+      },
+      {
+        "date": "2026-12-04 12:33:12",
+        "price": 52.4
+      }
+    ],
+    "pending_drop": null
+  },
+  "sleeping with ghosts": {
+    "current": 24.5,
+    "history": [
+      {
+        "date": "2026-12-04 12:33:12",
+        "price": 24.5
       }
     ],
     "pending_drop": null
   },
   "our love to admire": {
-    "current": 25.16,
+    "current": 30.69,
     "history": [
       {
         "date": "2026-12-04 12:23:01",
         "price": 25.16
+      },
+      {
+        "date": "2026-12-04 12:33:12",
+        "price": 30.69
       }
     ],
     "pending_drop": null
   },
-  "kill em all": {
-    "current": 27.01,
+  "led zeppelin iv": {
+    "current": 25.9,
     "history": [
       {
-        "date": "2026-12-04 12:23:01",
-        "price": 27.01
+        "date": "2026-12-04 12:33:12",
+        "price": 25.9
+      }
+    ],
+    "pending_drop": null
+  },
+  "reload": {
+    "current": 43.73,
+    "history": [
+      {
+        "date": "2026-12-04 12:33:12",
+        "price": 43.73
+      }
+    ],
+    "pending_drop": null
+  },
+  "s m": {
+    "current": 69.97,
+    "history": [
+      {
+        "date": "2026-12-04 12:33:12",
+        "price": 69.97
+      }
+    ],
+    "pending_drop": null
+  },
+  "s m2 box": {
+    "current": 83.9,
+    "history": [
+      {
+        "date": "2026-12-04 12:33:12",
+        "price": 83.9
+      }
+    ],
+    "pending_drop": null
+  },
+  "load": {
+    "current": 46.95,
+    "history": [
+      {
+        "date": "2026-12-04 12:33:12",
+        "price": 46.95
+      }
+    ],
+    "pending_drop": null
+  },
+  "and justice for all": {
+    "current": 43.73,
+    "history": [
+      {
+        "date": "2026-12-04 12:33:12",
+        "price": 43.73
       }
     ],
     "pending_drop": null
   },
   "master of puppets": {
-    "current": 29.4,
+    "current": 35.87,
     "history": [
       {
         "date": "2026-12-04 12:12:52",
         "price": 29.4
+      },
+      {
+        "date": "2026-12-04 12:33:12",
+        "price": 35.87
       }
     ],
     "pending_drop": null
   },
-  "appetite for destruction": {
-    "current": 24.51,
+  "interpol": {
+    "current": 37.27,
     "history": [
       {
-        "date": "2026-12-04 12:12:52",
-        "price": 24.51
-      }
-    ],
-    "pending_drop": null
-  },
-  "ghosteen": {
-    "current": 22.89,
-    "history": [
-      {
-        "date": "2026-12-04 12:02:54",
-        "price": 22.89
-      }
-    ],
-    "pending_drop": null
-  },
-  "heroes": {
-    "current": 26.48,
-    "history": [
-      {
-        "date": "2026-12-04 12:12:52",
-        "price": 26.48
+        "date": "2026-12-04 12:33:12",
+        "price": 37.27
       }
     ],
     "pending_drop": null
