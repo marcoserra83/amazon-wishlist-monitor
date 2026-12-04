@@ -1,10 +1,10 @@
 {
-  "fear of the dawn": {
-    "current": 37.72,
+  "vauxhall i definitive": {
+    "current": 30.26,
     "history": [
       {
-        "date": "2026-12-04 18:12:37",
-        "price": 37.72
+        "date": "2026-12-04 18:22:43",
+        "price": 30.26
       }
     ],
     "pending_drop": null
@@ -19,11 +19,31 @@
     ],
     "pending_drop": null
   },
+  "cosa faremo da grandi": {
+    "current": 24.57,
+    "history": [
+      {
+        "date": "2026-12-04 18:22:43",
+        "price": 24.57
+      }
+    ],
+    "pending_drop": null
+  },
   "mainstream": {
     "current": 27.22,
     "history": [
       {
         "date": "2026-12-04 18:12:37",
+        "price": 27.22
+      }
+    ],
+    "pending_drop": null
+  },
+  "evergreen e altre canzoni": {
+    "current": 27.22,
+    "history": [
+      {
+        "date": "2026-12-04 18:22:43",
         "price": 27.22
       }
     ],
@@ -49,12 +69,12 @@
     ],
     "pending_drop": null
   },
-  "disco x 180 gr": {
-    "current": 28.88,
+  "follow the leader": {
+    "current": 20.48,
     "history": [
       {
-        "date": "2026-12-04 18:12:37",
-        "price": 28.88
+        "date": "2026-12-04 18:22:43",
+        "price": 20.48
       }
     ],
     "pending_drop": null
@@ -69,22 +89,22 @@
     ],
     "pending_drop": null
   },
-  "bleach ed": {
-    "current": 20.29,
+  "riot on a empty street": {
+    "current": 39.02,
     "history": [
       {
-        "date": "2026-12-04 18:12:37",
-        "price": 20.29
+        "date": "2026-12-04 18:22:43",
+        "price": 39.02
       }
     ],
     "pending_drop": null
   },
-  "dynamite": {
-    "current": 24.2,
+  "yield": {
+    "current": 20.67,
     "history": [
       {
-        "date": "2026-12-04 18:12:37",
-        "price": 24.2
+        "date": "2026-12-04 18:22:43",
+        "price": 20.67
       }
     ],
     "pending_drop": null
@@ -95,16 +115,6 @@
       {
         "date": "2026-12-04 18:03:13",
         "price": 27.07
-      }
-    ],
-    "pending_drop": null
-  },
-  "top": {
-    "current": 24.08,
-    "history": [
-      {
-        "date": "2026-12-04 18:12:37",
-        "price": 24.08
       }
     ],
     "pending_drop": null
@@ -129,82 +139,22 @@
     ],
     "pending_drop": null
   },
-  "ixnay on the hombre": {
-    "current": 46.25,
+  "light grenades": {
+    "current": 36.54,
     "history": [
       {
-        "date": "2026-12-04 18:12:37",
-        "price": 46.25
+        "date": "2026-12-04 18:22:43",
+        "price": 36.54
       }
     ],
     "pending_drop": null
   },
-  "ignition": {
-    "current": 18.25,
+  "led zeppelin iv": {
+    "current": 21.23,
     "history": [
       {
-        "date": "2026-12-04 18:12:37",
-        "price": 18.25
-      }
-    ],
-    "pending_drop": null
-  },
-  "money for nothing": {
-    "current": 31.65,
-    "history": [
-      {
-        "date": "2026-12-04 18:03:13",
-        "price": 31.65
-      }
-    ],
-    "pending_drop": null
-  },
-  "good bye lenin": {
-    "current": 28.04,
-    "history": [
-      {
-        "date": "2026-12-04 18:12:37",
-        "price": 28.04
-      }
-    ],
-    "pending_drop": null
-  },
-  "marauder": {
-    "current": 23.3,
-    "history": [
-      {
-        "date": "2026-12-04 18:12:37",
-        "price": 23.3
-      }
-    ],
-    "pending_drop": null
-  },
-  "vol 3 the subliminal verses violet": {
-    "current": 42.95,
-    "history": [
-      {
-        "date": "2026-12-04 18:12:37",
-        "price": 42.95
-      }
-    ],
-    "pending_drop": null
-  },
-  "out of time": {
-    "current": 20.79,
-    "history": [
-      {
-        "date": "2026-12-04 18:12:37",
-        "price": 20.79
-      }
-    ],
-    "pending_drop": null
-  },
-  "sleeping with ghosts": {
-    "current": 20.08,
-    "history": [
-      {
-        "date": "2026-12-04 18:12:37",
-        "price": 20.08
+        "date": "2026-12-04 18:22:43",
+        "price": 21.23
       }
     ],
     "pending_drop": null
@@ -219,26 +169,6 @@
     ],
     "pending_drop": null
   },
-  "reload": {
-    "current": 35.84,
-    "history": [
-      {
-        "date": "2026-12-04 18:12:37",
-        "price": 35.84
-      }
-    ],
-    "pending_drop": null
-  },
-  "kill em all": {
-    "current": 27.01,
-    "history": [
-      {
-        "date": "2026-12-04 18:12:37",
-        "price": 27.01
-      }
-    ],
-    "pending_drop": null
-  },
   "s m2 box": {
     "current": 68.77,
     "history": [
@@ -249,12 +179,22 @@
     ],
     "pending_drop": null
   },
-  "guest star bill evans alone together": {
-    "current": 20.6,
+  "appetite for destruction": {
+    "current": 24.51,
     "history": [
       {
-        "date": "2026-12-04 18:12:37",
-        "price": 20.6
+        "date": "2026-12-04 18:22:43",
+        "price": 24.51
+      }
+    ],
+    "pending_drop": null
+  },
+  "soft parade": {
+    "current": 22.91,
+    "history": [
+      {
+        "date": "2026-12-04 18:22:43",
+        "price": 22.91
       }
     ],
     "pending_drop": null
