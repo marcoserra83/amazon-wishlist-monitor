@@ -7211,32 +7211,6 @@
       "new_price": 35.84
     }
   },
-  "master of puppets": {
-    "current": 29.4,
-    "history": [
-      {
-        "date": "2026-12-04 00:08:21",
-        "price": 35.87
-      },
-      {
-        "date": "2026-12-04 03:27:52",
-        "price": 35.87
-      },
-      {
-        "date": "2026-12-04 04:38:07",
-        "price": 35.87
-      },
-      {
-        "date": "2026-12-04 06:18:23",
-        "price": 35.87
-      }
-    ],
-    "pending_drop": {
-      "first_seen": "2026-12-04 07:08:20",
-      "old_price": 35.87,
-      "new_price": 29.4
-    }
-  },
   "mezzanine": {
     "current": 29.5,
     "history": [
@@ -7261,32 +7235,6 @@
       "first_seen": "2026-12-04 07:08:20",
       "old_price": 35.99,
       "new_price": 29.5
-    }
-  },
-  "appetite for destruction": {
-    "current": 24.51,
-    "history": [
-      {
-        "date": "2026-12-04 00:08:21",
-        "price": 29.9
-      },
-      {
-        "date": "2026-12-04 03:27:52",
-        "price": 29.9
-      },
-      {
-        "date": "2026-12-04 04:38:07",
-        "price": 29.9
-      },
-      {
-        "date": "2026-12-04 06:18:23",
-        "price": 29.9
-      }
-    ],
-    "pending_drop": {
-      "first_seen": "2026-12-04 07:08:20",
-      "old_price": 29.9,
-      "new_price": 24.51
     }
   },
   "back in": {
@@ -7315,32 +7263,6 @@
       "new_price": 19.11
     }
   },
-  "guest star bill evans alone together": {
-    "current": 20.6,
-    "history": [
-      {
-        "date": "2026-12-04 00:08:21",
-        "price": 25.13
-      },
-      {
-        "date": "2026-12-04 03:27:52",
-        "price": 25.13
-      },
-      {
-        "date": "2026-12-04 04:38:07",
-        "price": 25.13
-      },
-      {
-        "date": "2026-12-04 06:18:23",
-        "price": 25.13
-      },
-      {
-        "date": "2026-12-04 06:47:48",
-        "price": 27.57
-      }
-    ],
-    "pending_drop": null
-  },
   "fabrizio de andre": {
     "current": 23.76,
     "history": [
@@ -7365,58 +7287,6 @@
       "first_seen": "2026-12-04 07:08:20",
       "old_price": 28.99,
       "new_price": 23.76
-    }
-  },
-  "interpol": {
-    "current": 49.98,
-    "history": [
-      {
-        "date": "2026-12-04 00:08:21",
-        "price": 37.27
-      },
-      {
-        "date": "2026-12-04 03:18:10",
-        "price": 49.98
-      },
-      {
-        "date": "2026-12-04 04:18:09",
-        "price": 49.98
-      },
-      {
-        "date": "2026-12-04 05:48:23",
-        "price": 49.98
-      },
-      {
-        "date": "2026-12-04 07:08:20",
-        "price": 49.98
-      }
-    ],
-    "pending_drop": null
-  },
-  "soft parade": {
-    "current": 22.91,
-    "history": [
-      {
-        "date": "2026-12-04 00:08:21",
-        "price": 27.95
-      },
-      {
-        "date": "2026-12-04 03:27:52",
-        "price": 27.95
-      },
-      {
-        "date": "2026-12-04 04:38:07",
-        "price": 27.95
-      },
-      {
-        "date": "2026-12-04 06:18:23",
-        "price": 27.95
-      }
-    ],
-    "pending_drop": {
-      "first_seen": "2026-12-04 07:08:20",
-      "old_price": 27.95,
-      "new_price": 22.91
     }
   },
   "ghosteen": {
