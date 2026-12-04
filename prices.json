@@ -6466,11 +6466,15 @@
     }
   },
   "swing in the films of woody allen": {
-    "current": 30.15,
+    "current": 29.62,
     "history": [
       {
         "date": "2026-12-04 06:18:23",
         "price": 30.15
+      },
+      {
+        "date": "2026-12-04 06:47:48",
+        "price": 29.62
       }
     ],
     "pending_drop": null
@@ -7144,7 +7148,7 @@
     "pending_drop": null
   },
   "guest star bill evans alone together": {
-    "current": 25.13,
+    "current": 27.57,
     "history": [
       {
         "date": "2026-12-04 00:08:21",
@@ -7161,6 +7165,10 @@
       {
         "date": "2026-12-04 06:18:23",
         "price": 25.13
+      },
+      {
+        "date": "2026-12-04 06:47:48",
+        "price": 27.57
       }
     ],
     "pending_drop": null
