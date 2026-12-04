@@ -1,47 +1,13 @@
 {
-  "star nero": {
-    "current": 33.57,
+  "l ornamento delle cose secondarie nero": {
+    "current": 21.97,
     "history": [
       {
-        "date": "2026-12-04 18:52:53",
-        "price": 33.57
+        "date": "2026-12-04 19:22:18",
+        "price": 21.97
       }
     ],
     "pending_drop": null
-  },
-  "honky chateau gold": {
-    "current": 30.1,
-    "history": [
-      {
-        "date": "2026-12-04 19:08:44",
-        "price": 30.1
-      }
-    ],
-    "pending_drop": null
-  },
-  "innerspeaker": {
-    "current": 19.6,
-    "history": [
-      {
-        "date": "2026-12-04 19:08:44",
-        "price": 19.6
-      }
-    ],
-    "pending_drop": null
-  },
-  "vauxhall i definitive": {
-    "current": 30.26,
-    "history": [
-      {
-        "date": "2026-12-04 19:08:44",
-        "price": 34.2
-      }
-    ],
-    "pending_drop": {
-      "first_seen": "2026-12-04 19:13:19",
-      "old_price": 34.2,
-      "new_price": 30.26
-    }
   },
   "boarding house reach": {
     "current": 39.78,
@@ -53,32 +19,22 @@
     ],
     "pending_drop": null
   },
-  "cosa faremo da grandi": {
-    "current": 24.57,
+  "entering heaven alive": {
+    "current": 28.66,
     "history": [
       {
-        "date": "2026-12-04 19:08:44",
-        "price": 24.57
+        "date": "2026-12-04 19:22:18",
+        "price": 28.66
       }
     ],
     "pending_drop": null
   },
-  "un du": {
-    "current": 33.2,
+  "songs of a lost world": {
+    "current": 28.5,
     "history": [
       {
-        "date": "2026-12-04 19:13:19",
-        "price": 33.2
-      }
-    ],
-    "pending_drop": null
-  },
-  "tracy chapman talkin about a revolution": {
-    "current": 63.31,
-    "history": [
-      {
-        "date": "2026-12-04 19:08:44",
-        "price": 63.31
+        "date": "2026-12-04 19:22:18",
+        "price": 28.5
       }
     ],
     "pending_drop": null
@@ -111,86 +67,12 @@
     ],
     "pending_drop": null
   },
-  "follow the leader": {
-    "current": 20.48,
-    "history": [
-      {
-        "date": "2026-12-04 19:08:44",
-        "price": 20.48
-      }
-    ],
-    "pending_drop": null
-  },
-  "up": {
-    "current": 34.39,
-    "history": [
-      {
-        "date": "2026-12-04 19:08:44",
-        "price": 34.39
-      }
-    ],
-    "pending_drop": null
-  },
-  "new adventures in hi fi": {
-    "current": 49.95,
-    "history": [
-      {
-        "date": "2026-12-04 19:08:44",
-        "price": 49.95
-      }
-    ],
-    "pending_drop": null
-  },
-  "riot on a empty street": {
-    "current": 39.02,
-    "history": [
-      {
-        "date": "2026-12-04 19:08:44",
-        "price": 45.88
-      }
-    ],
-    "pending_drop": {
-      "first_seen": "2026-12-04 19:13:19",
-      "old_price": 45.88,
-      "new_price": 39.02
-    }
-  },
-  "bleach ed": {
-    "current": 20.29,
-    "history": [
-      {
-        "date": "2026-12-04 19:08:44",
-        "price": 20.29
-      }
-    ],
-    "pending_drop": null
-  },
   "greatest hits": {
     "current": 23.76,
     "history": [
       {
         "date": "2026-12-04 19:08:44",
         "price": 23.76
-      }
-    ],
-    "pending_drop": null
-  },
-  "a funk odyssey": {
-    "current": 28.68,
-    "history": [
-      {
-        "date": "2026-12-04 18:52:53",
-        "price": 28.68
-      }
-    ],
-    "pending_drop": null
-  },
-  "synkronized": {
-    "current": 31.34,
-    "history": [
-      {
-        "date": "2026-12-04 19:08:44",
-        "price": 31.34
       }
     ],
     "pending_drop": null
@@ -215,106 +97,42 @@
     ],
     "pending_drop": null
   },
-  "ixnay on the hombre": {
-    "current": 46.25,
+  "the queen is dead": {
+    "current": 23.24,
     "history": [
       {
-        "date": "2026-12-04 18:52:53",
-        "price": 46.25
-      },
-      {
-        "date": "2026-12-04 19:08:44",
-        "price": 44.07
-      },
-      {
-        "date": "2026-12-04 19:13:19",
-        "price": 46.25
+        "date": "2026-12-04 19:22:18",
+        "price": 23.24
       }
     ],
     "pending_drop": null
   },
-  "money for nothing": {
-    "current": 31.65,
+  "good bye lenin": {
+    "current": 28.04,
     "history": [
       {
-        "date": "2026-12-04 19:08:44",
-        "price": 31.65
+        "date": "2026-12-04 19:22:18",
+        "price": 28.04
       }
     ],
     "pending_drop": null
   },
-  "light grenades": {
-    "current": 36.54,
+  "morning view": {
+    "current": 33.84,
     "history": [
       {
-        "date": "2026-12-04 18:52:53",
-        "price": 36.54
+        "date": "2026-12-04 19:22:18",
+        "price": 33.84
       }
     ],
     "pending_drop": null
   },
-  "out of time": {
-    "current": 20.79,
+  "vol 3 the subliminal verses violet": {
+    "current": 42.95,
     "history": [
       {
-        "date": "2026-12-04 19:08:44",
-        "price": 20.79
-      }
-    ],
-    "pending_drop": null
-  },
-  "sleeping with ghosts": {
-    "current": 20.08,
-    "history": [
-      {
-        "date": "2026-12-04 18:52:53",
-        "price": 20.08
-      }
-    ],
-    "pending_drop": null
-  },
-  "metallica": {
-    "current": 31.11,
-    "history": [
-      {
-        "date": "2026-12-04 18:38:49",
-        "price": 31.11
-      },
-      {
-        "date": "2026-12-04 18:42:49",
-        "price": 37.95
-      }
-    ],
-    "pending_drop": {
-      "first_seen": "2026-12-04 18:52:53",
-      "old_price": 37.95,
-      "new_price": 31.11
-    }
-  },
-  "reload": {
-    "current": 35.84,
-    "history": [
-      {
-        "date": "2026-12-04 18:38:49",
-        "price": 35.84
-      },
-      {
-        "date": "2026-12-04 18:42:49",
-        "price": 43.73
-      }
-    ],
-    "pending_drop": {
-      "first_seen": "2026-12-04 18:52:53",
-      "old_price": 43.73,
-      "new_price": 35.84
-    }
-  },
-  "s m": {
-    "current": 57.35,
-    "history": [
-      {
-        "date": "2026-12-04 19:08:44",
-        "price": 57.35
+        "date": "2026-12-04 19:22:18",
+        "price": 42.95
       }
     ],
     "pending_drop": null
@@ -335,6 +153,46 @@
       {
         "date": "2026-12-04 18:52:53",
         "price": 38.48
+      }
+    ],
+    "pending_drop": null
+  },
+  "master of puppets": {
+    "current": 29.4,
+    "history": [
+      {
+        "date": "2026-12-04 19:22:18",
+        "price": 29.4
+      }
+    ],
+    "pending_drop": null
+  },
+  "appetite for destruction": {
+    "current": 24.51,
+    "history": [
+      {
+        "date": "2026-12-04 19:22:18",
+        "price": 24.51
+      }
+    ],
+    "pending_drop": null
+  },
+  "fabrizio de andre": {
+    "current": 23.76,
+    "history": [
+      {
+        "date": "2026-12-04 19:22:18",
+        "price": 23.76
+      }
+    ],
+    "pending_drop": null
+  },
+  "soft parade": {
+    "current": 22.91,
+    "history": [
+      {
+        "date": "2026-12-04 19:22:18",
+        "price": 22.91
       }
     ],
     "pending_drop": null
