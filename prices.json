@@ -1,190 +1,216 @@
 {
+  "star nero": {
+    "current": 40.95,
+    "history": [
+      {
+        "date": "2026-12-04 22:32:57",
+        "price": 40.95
+      }
+    ],
+    "pending_drop": null
+  },
+  "honky chateau gold": {
+    "current": 36.72,
+    "history": [
+      {
+        "date": "2026-12-04 22:32:57",
+        "price": 36.72
+      }
+    ],
+    "pending_drop": null
+  },
   "vauxhall i definitive": {
-    "current": 30.26,
+    "current": 26.74,
     "history": [
       {
         "date": "2026-12-04 21:58:14",
         "price": 34.2
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-04 22:03:07",
-      "old_price": 34.2,
-      "new_price": 30.26
-    }
+    "pending_drop": null
   },
-  "fear of the dawn": {
-    "current": 37.72,
+  "entering heaven alive": {
+    "current": 28.66,
     "history": [
       {
-        "date": "2026-12-04 21:42:53",
-        "price": 37.72
-      },
-      {
-        "date": "2026-12-04 22:03:07",
-        "price": 37.72
+        "date": "2026-12-04 22:32:57",
+        "price": 28.66
       }
     ],
     "pending_drop": null
   },
-  "songs of a lost world": {
-    "current": 29.55,
+  "resta vile maschio dove vai": {
+    "current": 40.0,
     "history": [
       {
-        "date": "2026-12-04 21:58:14",
-        "price": 24.67
-      },
-      {
-        "date": "2026-12-04 22:03:07",
-        "price": 29.55
+        "date": "2026-12-04 22:32:57",
+        "price": 40.0
       }
     ],
     "pending_drop": null
   },
-  "tracy chapman talkin about a revolution": {
-    "current": 63.31,
+  "hot fuzz": {
+    "current": 26.18,
     "history": [
       {
-        "date": "2026-12-04 21:58:14",
-        "price": 63.31
+        "date": "2026-12-04 22:32:57",
+        "price": 26.18
       }
     ],
     "pending_drop": null
   },
-  "naked": {
-    "current": 29.43,
+  "love over gold": {
+    "current": 31.14,
     "history": [
       {
-        "date": "2026-12-04 21:42:53",
-        "price": 29.43
-      },
-      {
-        "date": "2026-12-04 21:58:14",
-        "price": 30.89
-      },
-      {
-        "date": "2026-12-04 22:03:07",
-        "price": 29.43
+        "date": "2026-12-04 22:32:57",
+        "price": 31.14
       }
     ],
     "pending_drop": null
   },
-  "follow the leader": {
-    "current": 20.48,
+  "up": {
+    "current": 41.95,
     "history": [
       {
-        "date": "2026-12-04 21:58:14",
-        "price": 20.48
+        "date": "2026-12-04 22:32:57",
+        "price": 41.95
       }
     ],
     "pending_drop": null
   },
-  "riot on a empty street": {
-    "current": 39.02,
+  "bleach ed": {
+    "current": 24.75,
     "history": [
       {
-        "date": "2026-12-04 21:58:14",
-        "price": 45.88
-      }
-    ],
-    "pending_drop": {
-      "first_seen": "2026-12-04 22:03:07",
-      "old_price": 45.88,
-      "new_price": 39.02
-    }
-  },
-  "synkronized": {
-    "current": 31.34,
-    "history": [
-      {
-        "date": "2026-12-04 21:58:14",
-        "price": 31.34
+        "date": "2026-12-04 22:32:57",
+        "price": 24.75
       }
     ],
     "pending_drop": null
   },
-  "tici canzoni urgenti": {
-    "current": 26.97,
+  "dynamite": {
+    "current": 29.52,
     "history": [
       {
-        "date": "2026-12-04 21:42:53",
-        "price": 26.97
+        "date": "2026-12-04 22:32:57",
+        "price": 29.52
       }
     ],
     "pending_drop": null
   },
-  "ignition": {
-    "current": 18.25,
+  "a funk odyssey": {
+    "current": 34.99,
     "history": [
       {
-        "date": "2026-12-04 21:58:14",
-        "price": 18.25
+        "date": "2026-12-04 22:32:57",
+        "price": 34.99
       }
     ],
     "pending_drop": null
   },
-  "morning view": {
-    "current": 33.84,
+  "emergency on planet earth": {
+    "current": 36.72,
     "history": [
       {
-        "date": "2026-12-04 21:33:11",
-        "price": 32.14
-      },
-      {
-        "date": "2026-12-04 21:42:53",
-        "price": 33.84
-      },
-      {
-        "date": "2026-12-04 21:58:14",
-        "price": 38.63
-      }
-    ],
-    "pending_drop": {
-      "first_seen": "2026-12-04 22:03:07",
-      "old_price": 38.63,
-      "new_price": 33.84
-    }
-  },
-  "vol 3 the subliminal verses violet": {
-    "current": 42.95,
-    "history": [
-      {
-        "date": "2026-12-04 21:42:53",
-        "price": 42.95
-      },
-      {
-        "date": "2026-12-04 21:58:14",
-        "price": 48.34
-      }
-    ],
-    "pending_drop": {
-      "first_seen": "2026-12-04 22:03:07",
-      "old_price": 48.34,
-      "new_price": 42.95
-    }
-  },
-  "led zeppelin iv": {
-    "current": 21.23,
-    "history": [
-      {
-        "date": "2026-12-04 21:58:14",
-        "price": 21.23
+        "date": "2026-12-04 22:32:57",
+        "price": 36.72
       }
     ],
     "pending_drop": null
   },
-  "master of puppets": {
-    "current": 29.4,
+  "playing the angel": {
+    "current": 23.6,
     "history": [
       {
-        "date": "2026-12-04 21:58:14",
-        "price": 29.4
+        "date": "2026-12-04 22:32:57",
+        "price": 23.6
+      }
+    ],
+    "pending_drop": null
+  },
+  "top": {
+    "current": 29.38,
+    "history": [
+      {
+        "date": "2026-12-04 22:32:57",
+        "price": 29.38
+      }
+    ],
+    "pending_drop": null
+  },
+  "good bye lenin": {
+    "current": 34.21,
+    "history": [
+      {
+        "date": "2026-12-04 22:32:57",
+        "price": 34.21
+      }
+    ],
+    "pending_drop": null
+  },
+  "the beautiful people toronto broadcast 1998 more double vinyl": {
+    "current": 33.5,
+    "history": [
+      {
+        "date": "2026-12-04 22:32:57",
+        "price": 33.5
+      }
+    ],
+    "pending_drop": null
+  },
+  "sleeping with ghosts": {
+    "current": 24.5,
+    "history": [
+      {
+        "date": "2026-12-04 22:32:57",
+        "price": 24.5
+      }
+    ],
+    "pending_drop": null
+  },
+  "metallica": {
+    "current": 37.95,
+    "history": [
+      {
+        "date": "2026-12-04 22:32:57",
+        "price": 37.95
+      }
+    ],
+    "pending_drop": null
+  },
+  "s m2 box": {
+    "current": 83.9,
+    "history": [
+      {
+        "date": "2026-12-04 22:32:57",
+        "price": 83.9
+      }
+    ],
+    "pending_drop": null
+  },
+  "mezzanine": {
+    "current": 35.99,
+    "history": [
+      {
+        "date": "2026-12-04 22:32:57",
+        "price": 35.99
+      }
+    ],
+    "pending_drop": null
+  },
+  "guest star bill evans alone together": {
+    "current": 25.13,
+    "history": [
+      {
+        "date": "2026-12-04 22:32:57",
+        "price": 25.13
       }
     ],
     "pending_drop": null
   },
   "interpol": {
-    "current": 49.95,
+    "current": 37.83,
     "history": [
       {
         "date": "2026-12-04 21:33:11",
@@ -195,26 +221,10 @@
         "price": 49.95
       }
     ],
-    "pending_drop": null
-  },
-  "heroes": {
-    "current": 26.48,
-    "history": [
-      {
-        "date": "2026-12-04 21:42:53",
-        "price": 26.48
-      }
-    ],
-    "pending_drop": null
-  },
-  "the rise and fall of ziggy stardust": {
-    "current": 21.32,
-    "history": [
-      {
-        "date": "2026-12-04 21:58:14",
-        "price": 21.32
-      }
-    ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-04 22:32:57",
+      "old_price": 49.95,
+      "new_price": 37.83
+    }
   }
 }
