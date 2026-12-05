@@ -1,34 +1,10 @@
 {
-  "honky chateau gold": {
-    "current": 36.72,
+  "boarding house reach": {
+    "current": 39.78,
     "history": [
       {
-        "date": "2026-12-05 05:42:55",
-        "price": 36.72
-      }
-    ],
-    "pending_drop": null
-  },
-  "honky chateau": {
-    "current": 35.59,
-    "history": [
-      {
-        "date": "2026-12-05 05:22:46",
-        "price": 35.59
-      }
-    ],
-    "pending_drop": null
-  },
-  "l ornamento delle cose secondarie nero": {
-    "current": 26.8,
-    "history": [
-      {
-        "date": "2026-12-05 05:33:04",
-        "price": 21.97
-      },
-      {
-        "date": "2026-12-05 05:42:55",
-        "price": 26.8
+        "date": "2026-12-05 05:53:36",
+        "price": 39.78
       }
     ],
     "pending_drop": null
@@ -57,6 +33,66 @@
     ],
     "pending_drop": null
   },
+  "die": {
+    "current": 69.99,
+    "history": [
+      {
+        "date": "2026-12-05 05:53:36",
+        "price": 69.99
+      }
+    ],
+    "pending_drop": null
+  },
+  "cosa faremo da grandi": {
+    "current": 29.98,
+    "history": [
+      {
+        "date": "2026-12-05 05:53:36",
+        "price": 29.98
+      }
+    ],
+    "pending_drop": null
+  },
+  "relax": {
+    "current": 30.15,
+    "history": [
+      {
+        "date": "2026-12-05 05:53:36",
+        "price": 30.15
+      }
+    ],
+    "pending_drop": null
+  },
+  "evergreen e altre canzoni": {
+    "current": 33.21,
+    "history": [
+      {
+        "date": "2026-12-05 05:53:36",
+        "price": 33.21
+      }
+    ],
+    "pending_drop": null
+  },
+  "amputechture": {
+    "current": 41.95,
+    "history": [
+      {
+        "date": "2026-12-05 05:53:36",
+        "price": 41.95
+      }
+    ],
+    "pending_drop": null
+  },
+  "adore": {
+    "current": 46.95,
+    "history": [
+      {
+        "date": "2026-12-05 05:53:36",
+        "price": 46.95
+      }
+    ],
+    "pending_drop": null
+  },
   "un du": {
     "current": 40.5,
     "history": [
@@ -71,12 +107,12 @@
     ],
     "pending_drop": null
   },
-  "love over gold": {
-    "current": 31.14,
+  "disco x 180 gr": {
+    "current": 35.23,
     "history": [
       {
-        "date": "2026-12-05 05:42:55",
-        "price": 31.14
+        "date": "2026-12-05 05:53:36",
+        "price": 35.23
       }
     ],
     "pending_drop": null
@@ -91,12 +127,32 @@
     ],
     "pending_drop": null
   },
+  "naked": {
+    "current": 28.76,
+    "history": [
+      {
+        "date": "2026-12-05 05:53:36",
+        "price": 28.76
+      }
+    ],
+    "pending_drop": null
+  },
   "follow the leader": {
     "current": 24.99,
     "history": [
       {
         "date": "2026-12-05 05:42:55",
         "price": 24.99
+      }
+    ],
+    "pending_drop": null
+  },
+  "up": {
+    "current": 41.95,
+    "history": [
+      {
+        "date": "2026-12-05 05:53:36",
+        "price": 41.95
       }
     ],
     "pending_drop": null
@@ -115,22 +171,12 @@
     ],
     "pending_drop": null
   },
-  "riot on a empty street": {
-    "current": 47.61,
+  "bleach ed": {
+    "current": 24.75,
     "history": [
       {
-        "date": "2026-12-05 05:42:55",
-        "price": 47.61
-      }
-    ],
-    "pending_drop": null
-  },
-  "like clockwork": {
-    "current": 30.69,
-    "history": [
-      {
-        "date": "2026-12-05 05:42:55",
-        "price": 30.69
+        "date": "2026-12-05 05:53:36",
+        "price": 24.75
       }
     ],
     "pending_drop": null
@@ -145,6 +191,16 @@
     ],
     "pending_drop": null
   },
+  "greatest hits": {
+    "current": 28.99,
+    "history": [
+      {
+        "date": "2026-12-05 05:53:36",
+        "price": 28.99
+      }
+    ],
+    "pending_drop": null
+  },
   "dynamite": {
     "current": 29.52,
     "history": [
@@ -155,70 +211,32 @@
     ],
     "pending_drop": null
   },
-  "yield": {
-    "current": 25.22,
+  "synkronized": {
+    "current": 30.0,
     "history": [
       {
-        "date": "2026-12-05 05:42:55",
-        "price": 25.22
+        "date": "2026-12-05 05:53:36",
+        "price": 30.0
       }
     ],
     "pending_drop": null
   },
-  "playing the angel": {
-    "current": 23.6,
+  "emergency on planet earth": {
+    "current": 36.72,
     "history": [
       {
-        "date": "2026-12-05 05:33:04",
-        "price": 19.34
-      },
-      {
-        "date": "2026-12-05 05:42:55",
-        "price": 23.6
+        "date": "2026-12-05 05:53:36",
+        "price": 36.72
       }
     ],
     "pending_drop": null
   },
-  "reggatta de blanc": {
-    "current": 33.03,
+  "tici canzoni urgenti": {
+    "current": 32.9,
     "history": [
       {
-        "date": "2026-12-05 05:42:55",
-        "price": 33.03
-      }
-    ],
-    "pending_drop": null
-  },
-  "hatful of hollow": {
-    "current": 25.9,
-    "history": [
-      {
-        "date": "2026-12-05 05:42:55",
-        "price": 25.9
-      }
-    ],
-    "pending_drop": null
-  },
-  "the queen is dead": {
-    "current": 24.8,
-    "history": [
-      {
-        "date": "2026-12-05 05:42:55",
-        "price": 24.8
-      }
-    ],
-    "pending_drop": null
-  },
-  "ixnay on the hombre": {
-    "current": 48.99,
-    "history": [
-      {
-        "date": "2026-12-05 05:33:04",
-        "price": 46.25
-      },
-      {
-        "date": "2026-12-05 05:42:55",
-        "price": 48.99
+        "date": "2026-12-05 05:53:36",
+        "price": 32.9
       }
     ],
     "pending_drop": null
@@ -233,42 +251,32 @@
     ],
     "pending_drop": null
   },
-  "good bye lenin": {
-    "current": 34.21,
+  "sleeping with ghosts": {
+    "current": 24.5,
     "history": [
       {
-        "date": "2026-12-05 05:42:55",
-        "price": 34.21
+        "date": "2026-12-05 05:53:36",
+        "price": 24.5
       }
     ],
     "pending_drop": null
   },
-  "vol 3 the subliminal verses violet": {
-    "current": 52.4,
+  "metallica": {
+    "current": 37.95,
     "history": [
       {
-        "date": "2026-12-05 05:42:55",
-        "price": 52.4
+        "date": "2026-12-05 05:53:36",
+        "price": 37.95
       }
     ],
     "pending_drop": null
   },
-  "our love to admire": {
-    "current": 30.69,
+  "led zeppelin iii": {
+    "current": 32.1,
     "history": [
       {
-        "date": "2026-12-05 05:42:55",
-        "price": 30.69
-      }
-    ],
-    "pending_drop": null
-  },
-  "led zeppelin iv": {
-    "current": 25.9,
-    "history": [
-      {
-        "date": "2026-12-05 05:42:55",
-        "price": 25.9
+        "date": "2026-12-05 05:53:36",
+        "price": 32.1
       }
     ],
     "pending_drop": null
@@ -287,16 +295,6 @@
     ],
     "pending_drop": null
   },
-  "kill em all": {
-    "current": 32.95,
-    "history": [
-      {
-        "date": "2026-12-05 05:42:55",
-        "price": 32.95
-      }
-    ],
-    "pending_drop": null
-  },
   "load": {
     "current": 46.95,
     "history": [
@@ -307,26 +305,42 @@
     ],
     "pending_drop": null
   },
-  "mezzanine": {
-    "current": 33.99,
+  "and justice for all": {
+    "current": 43.73,
     "history": [
       {
-        "date": "2026-12-05 05:33:04",
-        "price": 27.86
-      },
-      {
-        "date": "2026-12-05 05:42:55",
-        "price": 33.99
+        "date": "2026-12-05 05:53:36",
+        "price": 43.73
       }
     ],
     "pending_drop": null
   },
-  "guest star bill evans alone together": {
-    "current": 25.07,
+  "master of puppets": {
+    "current": 35.87,
     "history": [
       {
-        "date": "2026-12-05 05:42:55",
-        "price": 25.07
+        "date": "2026-12-05 05:53:36",
+        "price": 35.87
+      }
+    ],
+    "pending_drop": null
+  },
+  "appetite for destruction": {
+    "current": 29.9,
+    "history": [
+      {
+        "date": "2026-12-05 05:53:36",
+        "price": 29.9
+      }
+    ],
+    "pending_drop": null
+  },
+  "anime salve": {
+    "current": 25.99,
+    "history": [
+      {
+        "date": "2026-12-05 05:53:36",
+        "price": 25.99
       }
     ],
     "pending_drop": null
@@ -337,6 +351,16 @@
       {
         "date": "2026-12-05 05:42:55",
         "price": 28.99
+      }
+    ],
+    "pending_drop": null
+  },
+  "rebetiko gymnastas": {
+    "current": 99.99,
+    "history": [
+      {
+        "date": "2026-12-05 05:53:36",
+        "price": 99.99
       }
     ],
     "pending_drop": null
@@ -365,16 +389,6 @@
       {
         "date": "2026-12-05 05:42:55",
         "price": 27.92
-      }
-    ],
-    "pending_drop": null
-  },
-  "the rise and fall of ziggy stardust": {
-    "current": 26.01,
-    "history": [
-      {
-        "date": "2026-12-05 05:42:55",
-        "price": 26.01
       }
     ],
     "pending_drop": null
