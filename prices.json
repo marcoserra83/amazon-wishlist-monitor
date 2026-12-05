@@ -1,14 +1,4 @@
 {
-  "star nero": {
-    "current": 40.95,
-    "history": [
-      {
-        "date": "2026-12-05 08:42:53",
-        "price": 40.95
-      }
-    ],
-    "pending_drop": null
-  },
   "vauxhall i definitive": {
     "current": 26.74,
     "history": [
@@ -19,22 +9,32 @@
     ],
     "pending_drop": null
   },
-  "boarding house reach": {
-    "current": 39.78,
+  "entering heaven alive": {
+    "current": 28.79,
     "history": [
       {
-        "date": "2026-12-05 08:42:53",
-        "price": 39.78
+        "date": "2026-12-05 09:13:03",
+        "price": 28.79
       }
     ],
     "pending_drop": null
   },
-  "fear of the dawn": {
-    "current": 29.27,
+  "die": {
+    "current": 69.99,
     "history": [
       {
-        "date": "2026-12-05 07:53:06",
-        "price": 29.27
+        "date": "2026-12-05 09:13:03",
+        "price": 69.99
+      }
+    ],
+    "pending_drop": null
+  },
+  "resta vile maschio dove vai": {
+    "current": 40.0,
+    "history": [
+      {
+        "date": "2026-12-05 09:13:03",
+        "price": 40.0
       }
     ],
     "pending_drop": null
@@ -49,62 +49,42 @@
     ],
     "pending_drop": null
   },
-  "adore": {
-    "current": 46.95,
+  "hot fuzz": {
+    "current": 26.18,
     "history": [
       {
-        "date": "2026-12-05 08:33:20",
-        "price": 46.95
+        "date": "2026-12-05 09:13:03",
+        "price": 26.18
       }
     ],
     "pending_drop": null
   },
-  "tracy chapman talkin about a revolution": {
-    "current": 55.98,
+  "disco x 180 gr": {
+    "current": 35.23,
     "history": [
       {
-        "date": "2026-12-05 08:42:53",
-        "price": 55.98
+        "date": "2026-12-05 09:13:03",
+        "price": 35.23
       }
     ],
     "pending_drop": null
   },
-  "fear of music": {
-    "current": 33.1,
+  "remain in light": {
+    "current": 26.01,
     "history": [
       {
-        "date": "2026-12-05 08:33:20",
-        "price": 33.1
+        "date": "2026-12-05 09:13:03",
+        "price": 26.01
       }
     ],
     "pending_drop": null
   },
-  "naked": {
-    "current": 28.76,
+  "the ballad of darren": {
+    "current": 25.9,
     "history": [
       {
-        "date": "2026-12-05 08:33:20",
-        "price": 28.76
-      }
-    ],
-    "pending_drop": null
-  },
-  "riot on a empty street": {
-    "current": 47.61,
-    "history": [
-      {
-        "date": "2026-12-05 08:33:20",
-        "price": 47.61
-      }
-    ],
-    "pending_drop": null
-  },
-  "like clockwork": {
-    "current": 30.69,
-    "history": [
-      {
-        "date": "2026-12-05 08:42:53",
-        "price": 30.69
+        "date": "2026-12-05 09:13:03",
+        "price": 25.9
       }
     ],
     "pending_drop": null
@@ -143,12 +123,12 @@
     ],
     "pending_drop": null
   },
-  "emergency on planet earth": {
-    "current": 36.72,
+  "yield": {
+    "current": 25.22,
     "history": [
       {
-        "date": "2026-12-05 08:33:20",
-        "price": 36.72
+        "date": "2026-12-05 09:13:03",
+        "price": 25.22
       }
     ],
     "pending_drop": null
@@ -193,22 +173,12 @@
     ],
     "pending_drop": null
   },
-  "ixnay on the hombre": {
-    "current": 48.99,
+  "the queen is dead": {
+    "current": 24.8,
     "history": [
       {
-        "date": "2026-12-05 08:42:53",
-        "price": 48.99
-      }
-    ],
-    "pending_drop": null
-  },
-  "money for nothing": {
-    "current": 38.61,
-    "history": [
-      {
-        "date": "2026-12-05 07:53:06",
-        "price": 38.61
+        "date": "2026-12-05 09:13:03",
+        "price": 24.8
       }
     ],
     "pending_drop": null
@@ -223,12 +193,12 @@
     ],
     "pending_drop": null
   },
-  "marauder": {
-    "current": 28.42,
+  "vol 3 the subliminal verses violet": {
+    "current": 52.4,
     "history": [
       {
-        "date": "2026-12-05 08:42:53",
-        "price": 28.42
+        "date": "2026-12-05 09:13:03",
+        "price": 52.4
       }
     ],
     "pending_drop": null
@@ -247,22 +217,22 @@
     ],
     "pending_drop": null
   },
-  "our love to admire": {
-    "current": 30.69,
+  "sleeping with ghosts": {
+    "current": 24.5,
     "history": [
       {
-        "date": "2026-12-05 08:42:53",
-        "price": 30.69
+        "date": "2026-12-05 09:13:03",
+        "price": 24.5
       }
     ],
     "pending_drop": null
   },
-  "reload": {
-    "current": 43.73,
+  "kill em all": {
+    "current": 32.95,
     "history": [
       {
-        "date": "2026-12-05 08:33:20",
-        "price": 43.73
+        "date": "2026-12-05 09:13:03",
+        "price": 32.95
       }
     ],
     "pending_drop": null
@@ -277,42 +247,32 @@
     ],
     "pending_drop": null
   },
-  "and justice for all": {
-    "current": 43.73,
+  "mezzanine": {
+    "current": 33.99,
     "history": [
       {
-        "date": "2026-12-05 07:53:06",
-        "price": 43.73
+        "date": "2026-12-05 09:13:03",
+        "price": 33.99
       }
     ],
     "pending_drop": null
   },
-  "back in": {
-    "current": 23.31,
+  "appetite for destruction": {
+    "current": 29.9,
     "history": [
       {
-        "date": "2026-12-05 08:42:53",
-        "price": 23.31
+        "date": "2026-12-05 09:13:03",
+        "price": 29.9
       }
     ],
     "pending_drop": null
   },
-  "guest star bill evans alone together": {
-    "current": 25.07,
+  "fabrizio de andre": {
+    "current": 28.99,
     "history": [
       {
-        "date": "2026-12-05 08:42:53",
-        "price": 25.07
-      }
-    ],
-    "pending_drop": null
-  },
-  "interpol": {
-    "current": 37.83,
-    "history": [
-      {
-        "date": "2026-12-05 08:33:20",
-        "price": 37.83
+        "date": "2026-12-05 09:13:03",
+        "price": 28.99
       }
     ],
     "pending_drop": null
