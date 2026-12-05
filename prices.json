@@ -1,40 +1,30 @@
 {
-  "star nero": {
-    "current": 33.57,
+  "innerspeaker": {
+    "current": 19.6,
     "history": [
       {
-        "date": "2026-12-05 02:52:11",
-        "price": 33.57
+        "date": "2026-12-05 03:02:48",
+        "price": 19.6
       }
     ],
     "pending_drop": null
   },
-  "honky chateau gold": {
-    "current": 30.1,
+  "cosa faremo da grandi": {
+    "current": 24.57,
     "history": [
       {
-        "date": "2026-12-05 02:28:22",
-        "price": 30.1
+        "date": "2026-12-05 03:02:48",
+        "price": 24.57
       }
     ],
     "pending_drop": null
   },
-  "entering heaven alive": {
-    "current": 28.66,
+  "mainstream": {
+    "current": 27.22,
     "history": [
       {
-        "date": "2026-12-05 02:42:32",
-        "price": 28.66
-      }
-    ],
-    "pending_drop": null
-  },
-  "relax": {
-    "current": 24.71,
-    "history": [
-      {
-        "date": "2026-12-05 02:42:32",
-        "price": 24.71
+        "date": "2026-12-05 03:02:48",
+        "price": 27.22
       }
     ],
     "pending_drop": null
@@ -49,26 +39,6 @@
     ],
     "pending_drop": null
   },
-  "adore": {
-    "current": 38.48,
-    "history": [
-      {
-        "date": "2026-12-05 02:52:11",
-        "price": 38.48
-      }
-    ],
-    "pending_drop": null
-  },
-  "fear of music": {
-    "current": 27.13,
-    "history": [
-      {
-        "date": "2026-12-05 02:52:11",
-        "price": 27.13
-      }
-    ],
-    "pending_drop": null
-  },
   "naked": {
     "current": 29.43,
     "history": [
@@ -79,132 +49,62 @@
     ],
     "pending_drop": null
   },
-  "follow the leader": {
-    "current": 20.48,
-    "history": [
-      {
-        "date": "2026-12-05 02:42:32",
-        "price": 20.48
-      }
-    ],
-    "pending_drop": null
-  },
-  "up": {
-    "current": 34.39,
-    "history": [
-      {
-        "date": "2026-12-05 02:52:11",
-        "price": 34.39
-      }
-    ],
-    "pending_drop": null
-  },
-  "new adventures in hi fi": {
-    "current": 49.95,
-    "history": [
-      {
-        "date": "2026-12-05 02:52:11",
-        "price": 49.95
-      }
-    ],
-    "pending_drop": null
-  },
-  "synkronized": {
-    "current": 31.34,
-    "history": [
-      {
-        "date": "2026-12-05 02:52:11",
-        "price": 31.34
-      }
-    ],
-    "pending_drop": null
-  },
-  "emergency on planet earth": {
-    "current": 30.1,
-    "history": [
-      {
-        "date": "2026-12-05 02:52:11",
-        "price": 30.1
-      }
-    ],
-    "pending_drop": null
-  },
-  "yield": {
-    "current": 20.67,
-    "history": [
-      {
-        "date": "2026-12-05 02:28:22",
-        "price": 20.67
-      }
-    ],
-    "pending_drop": null
-  },
-  "hatful of hollow": {
+  "the ballad of darren": {
     "current": 21.23,
     "history": [
       {
-        "date": "2026-12-05 02:52:11",
+        "date": "2026-12-05 03:02:48",
         "price": 21.23
       }
     ],
     "pending_drop": null
   },
-  "money for nothing": {
-    "current": 31.65,
+  "dynamite": {
+    "current": 24.2,
     "history": [
       {
-        "date": "2026-12-05 02:52:11",
-        "price": 31.65
+        "date": "2026-12-05 03:02:48",
+        "price": 24.2
       }
     ],
     "pending_drop": null
   },
-  "light grenades": {
-    "current": 36.54,
+  "the beautiful people toronto broadcast 1998 more double vinyl": {
+    "current": 27.46,
     "history": [
       {
-        "date": "2026-12-05 02:42:32",
-        "price": 36.54
+        "date": "2026-12-05 03:02:48",
+        "price": 27.46
       }
     ],
     "pending_drop": null
   },
-  "led zeppelin iv": {
-    "current": 21.23,
+  "our love to admire": {
+    "current": 25.16,
     "history": [
       {
-        "date": "2026-12-05 02:52:11",
-        "price": 21.23
+        "date": "2026-12-05 03:02:48",
+        "price": 25.16
       }
     ],
     "pending_drop": null
   },
-  "reload": {
-    "current": 35.84,
+  "kill em all": {
+    "current": 27.01,
     "history": [
       {
-        "date": "2026-12-05 02:52:11",
-        "price": 35.84
+        "date": "2026-12-05 03:02:48",
+        "price": 27.01
       }
     ],
     "pending_drop": null
   },
-  "back in": {
-    "current": 19.11,
+  "load": {
+    "current": 38.48,
     "history": [
       {
-        "date": "2026-12-05 02:52:11",
-        "price": 19.11
-      }
-    ],
-    "pending_drop": null
-  },
-  "the rise and fall of ziggy stardust": {
-    "current": 21.32,
-    "history": [
-      {
-        "date": "2026-12-05 02:42:32",
-        "price": 21.32
+        "date": "2026-12-05 03:02:48",
+        "price": 38.48
       }
     ],
     "pending_drop": null
