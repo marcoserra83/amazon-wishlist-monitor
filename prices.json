@@ -1,30 +1,20 @@
 {
-  "star nero": {
-    "current": 33.57,
-    "history": [
-      {
-        "date": "2026-12-05 03:53:05",
-        "price": 33.57
-      }
-    ],
-    "pending_drop": null
-  },
-  "honky chateau gold": {
-    "current": 30.1,
-    "history": [
-      {
-        "date": "2026-12-05 04:03:04",
-        "price": 30.1
-      }
-    ],
-    "pending_drop": null
-  },
   "boarding house reach": {
     "current": 39.78,
     "history": [
       {
         "date": "2026-12-05 04:03:04",
         "price": 39.78
+      }
+    ],
+    "pending_drop": null
+  },
+  "fear of the dawn": {
+    "current": 37.72,
+    "history": [
+      {
+        "date": "2026-12-05 04:12:38",
+        "price": 37.72
       }
     ],
     "pending_drop": null
@@ -39,22 +29,22 @@
     ],
     "pending_drop": null
   },
-  "fear of music": {
-    "current": 27.13,
+  "amputechture": {
+    "current": 34.39,
     "history": [
       {
-        "date": "2026-12-05 04:03:04",
-        "price": 27.13
+        "date": "2026-12-05 04:12:38",
+        "price": 34.39
       }
     ],
     "pending_drop": null
   },
-  "naked": {
-    "current": 29.43,
+  "disco x 180 gr": {
+    "current": 28.88,
     "history": [
       {
-        "date": "2026-12-05 04:03:04",
-        "price": 29.43
+        "date": "2026-12-05 04:12:38",
+        "price": 28.88
       }
     ],
     "pending_drop": null
@@ -69,22 +59,52 @@
     ],
     "pending_drop": null
   },
+  "blood sugar sex magik": {
+    "current": 30.74,
+    "history": [
+      {
+        "date": "2026-12-05 04:12:38",
+        "price": 30.74
+      }
+    ],
+    "pending_drop": null
+  },
+  "synkronized": {
+    "current": 31.34,
+    "history": [
+      {
+        "date": "2026-12-05 04:12:38",
+        "price": 31.34
+      }
+    ],
+    "pending_drop": null
+  },
+  "emergency on planet earth": {
+    "current": 30.1,
+    "history": [
+      {
+        "date": "2026-12-05 04:12:38",
+        "price": 30.1
+      }
+    ],
+    "pending_drop": null
+  },
+  "playing the angel": {
+    "current": 19.34,
+    "history": [
+      {
+        "date": "2026-12-05 04:12:38",
+        "price": 19.34
+      }
+    ],
+    "pending_drop": null
+  },
   "tici canzoni urgenti": {
     "current": 26.97,
     "history": [
       {
         "date": "2026-12-05 04:03:04",
         "price": 26.97
-      }
-    ],
-    "pending_drop": null
-  },
-  "top": {
-    "current": 24.08,
-    "history": [
-      {
-        "date": "2026-12-05 04:03:04",
-        "price": 24.08
       }
     ],
     "pending_drop": null
@@ -99,32 +119,32 @@
     ],
     "pending_drop": null
   },
-  "good bye lenin": {
-    "current": 28.04,
+  "morning view": {
+    "current": 33.84,
     "history": [
       {
-        "date": "2026-12-05 04:03:04",
-        "price": 28.04
+        "date": "2026-12-05 04:12:38",
+        "price": 33.84
       }
     ],
     "pending_drop": null
   },
-  "vol 3 the subliminal verses violet": {
-    "current": 42.95,
+  "out of time": {
+    "current": 20.79,
     "history": [
       {
-        "date": "2026-12-05 04:03:04",
-        "price": 42.95
+        "date": "2026-12-05 04:12:38",
+        "price": 20.79
       }
     ],
     "pending_drop": null
   },
-  "led zeppelin iv": {
-    "current": 21.23,
+  "sleeping with ghosts": {
+    "current": 20.08,
     "history": [
       {
-        "date": "2026-12-05 04:03:04",
-        "price": 21.23
+        "date": "2026-12-05 04:12:38",
+        "price": 20.08
       }
     ],
     "pending_drop": null
@@ -139,22 +159,22 @@
     ],
     "pending_drop": null
   },
-  "s m2 box": {
-    "current": 68.77,
-    "history": [
-      {
-        "date": "2026-12-05 04:03:04",
-        "price": 68.77
-      }
-    ],
-    "pending_drop": null
-  },
   "master of puppets": {
     "current": 29.4,
     "history": [
       {
         "date": "2026-12-05 04:03:04",
         "price": 29.4
+      }
+    ],
+    "pending_drop": null
+  },
+  "guest star bill evans alone together": {
+    "current": 20.55,
+    "history": [
+      {
+        "date": "2026-12-05 04:12:38",
+        "price": 20.55
       }
     ],
     "pending_drop": null
@@ -169,12 +189,22 @@
     ],
     "pending_drop": null
   },
-  "heroes": {
-    "current": 26.48,
+  "soft parade": {
+    "current": 22.91,
     "history": [
       {
-        "date": "2026-12-05 04:03:04",
-        "price": 26.48
+        "date": "2026-12-05 04:12:38",
+        "price": 22.91
+      }
+    ],
+    "pending_drop": null
+  },
+  "the rise and fall of ziggy stardust": {
+    "current": 21.32,
+    "history": [
+      {
+        "date": "2026-12-05 04:12:38",
+        "price": 21.32
       }
     ],
     "pending_drop": null
