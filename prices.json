@@ -19,22 +19,32 @@
     ],
     "pending_drop": null
   },
-  "amputechture": {
-    "current": 34.39,
+  "entering heaven alive": {
+    "current": 28.66,
     "history": [
       {
-        "date": "2026-12-05 02:28:22",
-        "price": 34.39
+        "date": "2026-12-05 02:42:32",
+        "price": 28.66
       }
     ],
     "pending_drop": null
   },
-  "un du": {
-    "current": 33.2,
+  "cosa faremo da grandi": {
+    "current": 24.57,
     "history": [
       {
-        "date": "2026-12-05 02:28:22",
-        "price": 33.2
+        "date": "2026-12-05 02:42:32",
+        "price": 24.57
+      }
+    ],
+    "pending_drop": null
+  },
+  "relax": {
+    "current": 24.71,
+    "history": [
+      {
+        "date": "2026-12-05 02:42:32",
+        "price": 24.71
       }
     ],
     "pending_drop": null
@@ -63,32 +73,22 @@
     ],
     "pending_drop": null
   },
-  "up": {
-    "current": 34.39,
+  "follow the leader": {
+    "current": 20.48,
     "history": [
       {
-        "date": "2026-12-05 02:28:22",
-        "price": 34.39
+        "date": "2026-12-05 02:42:32",
+        "price": 20.48
       }
     ],
     "pending_drop": null
   },
-  "new adventures in hi fi": {
-    "current": 49.95,
+  "the ballad of darren": {
+    "current": 21.23,
     "history": [
       {
-        "date": "2026-12-05 02:28:22",
-        "price": 49.95
-      }
-    ],
-    "pending_drop": null
-  },
-  "bleach ed": {
-    "current": 20.29,
-    "history": [
-      {
-        "date": "2026-12-05 02:28:22",
-        "price": 20.29
+        "date": "2026-12-05 02:42:32",
+        "price": 21.23
       }
     ],
     "pending_drop": null
@@ -123,16 +123,6 @@
     ],
     "pending_drop": null
   },
-  "reggatta de blanc": {
-    "current": 27.07,
-    "history": [
-      {
-        "date": "2026-12-05 02:28:22",
-        "price": 27.07
-      }
-    ],
-    "pending_drop": null
-  },
   "tici canzoni urgenti": {
     "current": 26.97,
     "history": [
@@ -143,50 +133,42 @@
     ],
     "pending_drop": null
   },
-  "the queen is dead": {
-    "current": 23.24,
+  "light grenades": {
+    "current": 36.54,
     "history": [
       {
-        "date": "2026-12-05 02:28:22",
-        "price": 23.24
+        "date": "2026-12-05 02:42:32",
+        "price": 36.54
       }
     ],
     "pending_drop": null
   },
-  "ignition": {
-    "current": 18.25,
+  "marauder": {
+    "current": 23.3,
     "history": [
       {
-        "date": "2026-12-05 02:02:54",
-        "price": 22.27
+        "date": "2026-12-05 02:42:32",
+        "price": 23.3
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-05 02:28:22",
-      "old_price": 22.27,
-      "new_price": 18.25
-    }
+    "pending_drop": null
   },
-  "morning view": {
-    "current": 33.84,
+  "vol 3 the subliminal verses violet": {
+    "current": 42.95,
     "history": [
       {
-        "date": "2026-12-05 02:28:22",
-        "price": 38.63
+        "date": "2026-12-05 02:42:32",
+        "price": 42.95
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-05 02:32:47",
-      "old_price": 38.63,
-      "new_price": 33.84
-    }
+    "pending_drop": null
   },
-  "our love to admire": {
-    "current": 25.16,
+  "out of time": {
+    "current": 20.79,
     "history": [
       {
-        "date": "2026-12-05 02:28:22",
-        "price": 25.16
+        "date": "2026-12-05 02:42:32",
+        "price": 20.79
       }
     ],
     "pending_drop": null
@@ -201,22 +183,32 @@
     ],
     "pending_drop": null
   },
-  "mezzanine": {
-    "current": 29.5,
+  "load": {
+    "current": 38.48,
     "history": [
       {
-        "date": "2026-12-05 02:28:22",
-        "price": 29.5
+        "date": "2026-12-05 02:42:32",
+        "price": 38.48
       }
     ],
     "pending_drop": null
   },
-  "guest star bill evans alone together": {
-    "current": 20.6,
+  "heroes": {
+    "current": 26.48,
     "history": [
       {
-        "date": "2026-12-05 02:28:22",
-        "price": 20.6
+        "date": "2026-12-05 02:42:32",
+        "price": 26.48
+      }
+    ],
+    "pending_drop": null
+  },
+  "the rise and fall of ziggy stardust": {
+    "current": 21.32,
+    "history": [
+      {
+        "date": "2026-12-05 02:42:32",
+        "price": 21.32
       }
     ],
     "pending_drop": null
