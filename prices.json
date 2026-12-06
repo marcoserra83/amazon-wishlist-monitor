@@ -3068,7 +3068,7 @@
     "pending_drop": null
   },
   "guest star bill evans alone together": {
-    "current": 25.07,
+    "current": 27.57,
     "history": [
       {
         "date": "2026-12-05 15:28:16",
@@ -3105,6 +3105,10 @@
       {
         "date": "2026-12-06 02:38:39",
         "price": 25.07
+      },
+      {
+        "date": "2026-12-06 06:58:11",
+        "price": 27.57
       }
     ],
     "pending_drop": null
