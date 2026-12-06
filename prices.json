@@ -1502,7 +1502,7 @@
     }
   },
   "bleach ed": {
-    "current": 20.29,
+    "current": 21.3,
     "history": [
       {
         "date": "2026-12-06 08:58:20",
@@ -1527,13 +1527,13 @@
       {
         "date": "2026-12-06 16:18:25",
         "price": 24.75
+      },
+      {
+        "date": "2026-12-06 18:48:02",
+        "price": 21.3
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-06 18:39:13",
-      "old_price": 24.75,
-      "new_price": 20.29
-    }
+    "pending_drop": null
   },
   "the ballad of darren": {
     "current": 21.23,
