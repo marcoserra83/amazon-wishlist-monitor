@@ -2148,7 +2148,7 @@
     "pending_drop": null
   },
   "soft parade": {
-    "current": 22.91,
+    "current": 23.73,
     "history": [
       {
         "date": "2026-12-06 08:58:20",
@@ -2161,13 +2161,13 @@
       {
         "date": "2026-12-06 12:28:15",
         "price": 27.95
+      },
+      {
+        "date": "2026-12-06 13:18:46",
+        "price": 23.73
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-06 12:37:44",
-      "old_price": 27.95,
-      "new_price": 22.91
-    }
+    "pending_drop": null
   },
   "ghosteen": {
     "current": 22.89,
