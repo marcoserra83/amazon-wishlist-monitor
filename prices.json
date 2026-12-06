@@ -1114,7 +1114,7 @@
     "pending_drop": null
   },
   "disco x 180 gr": {
-    "current": 35.23,
+    "current": 29.9,
     "history": [
       {
         "date": "2026-12-06 08:58:20",
@@ -1141,7 +1141,11 @@
         "price": 35.23
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-06 16:58:40",
+      "old_price": 35.23,
+      "new_price": 29.9
+    }
   },
   "tracy chapman talkin about a revolution": {
     "current": 55.98,
