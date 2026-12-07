@@ -2684,11 +2684,15 @@
     "pending_drop": null
   },
   "s m": {
-    "current": 57.53,
+    "current": 67.37,
     "history": [
       {
         "date": "2026-12-07 21:07:58",
         "price": 57.53
+      },
+      {
+        "date": "2026-12-07 22:17:43",
+        "price": 67.37
       }
     ],
     "pending_drop": null
