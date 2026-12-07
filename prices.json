@@ -2016,7 +2016,7 @@
     "pending_drop": null
   },
   "good bye lenin": {
-    "current": 34.2,
+    "current": 34.22,
     "history": [
       {
         "date": "2026-12-07 11:48:16",
@@ -2025,6 +2025,10 @@
       {
         "date": "2026-12-07 12:47:46",
         "price": 34.2
+      },
+      {
+        "date": "2026-12-07 13:08:45",
+        "price": 34.22
       }
     ],
     "pending_drop": null
