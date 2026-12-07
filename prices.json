@@ -4952,7 +4952,7 @@
     "pending_drop": null
   },
   "substance": {
-    "current": 39.5,
+    "current": 39.72,
     "history": [
       {
         "date": "2026-12-06 18:58:41",
@@ -4981,13 +4981,13 @@
       {
         "date": "2026-12-07 06:28:16",
         "price": 59.85
+      },
+      {
+        "date": "2026-12-07 07:07:39",
+        "price": 39.72
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-07 06:38:22",
-      "old_price": 59.85,
-      "new_price": 39.5
-    }
+    "pending_drop": null
   },
   "heroes": {
     "current": 32.31,
