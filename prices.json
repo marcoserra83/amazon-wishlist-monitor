@@ -2148,7 +2148,7 @@
     "pending_drop": null
   },
   "dynamite": {
-    "current": 29.52,
+    "current": 34.99,
     "history": [
       {
         "date": "2026-12-07 11:48:16",
@@ -2169,6 +2169,10 @@
       {
         "date": "2026-12-07 17:28:31",
         "price": 29.52
+      },
+      {
+        "date": "2026-12-07 19:08:38",
+        "price": 34.99
       }
     ],
     "pending_drop": null
