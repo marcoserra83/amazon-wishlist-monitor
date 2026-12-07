@@ -5026,7 +5026,7 @@
     "pending_drop": null
   },
   "interpol": {
-    "current": 38.4,
+    "current": 47.47,
     "history": [
       {
         "date": "2026-12-06 08:58:20",
@@ -5083,13 +5083,13 @@
       {
         "date": "2026-12-07 09:08:43",
         "price": 49.95
+      },
+      {
+        "date": "2026-12-07 10:08:35",
+        "price": 47.47
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-07 09:18:31",
-      "old_price": 49.95,
-      "new_price": 38.4
-    }
+    "pending_drop": null
   },
   "rebetiko gymnastas": {
     "current": 99.99,
@@ -5240,7 +5240,7 @@
     "pending_drop": null
   },
   "substance": {
-    "current": 39.72,
+    "current": 39.5,
     "history": [
       {
         "date": "2026-12-06 18:58:41",
@@ -5277,13 +5277,13 @@
       {
         "date": "2026-12-07 09:08:43",
         "price": 59.85
+      },
+      {
+        "date": "2026-12-07 10:08:35",
+        "price": 39.5
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-07 09:18:31",
-      "old_price": 59.85,
-      "new_price": 39.72
-    }
+    "pending_drop": null
   },
   "heroes": {
     "current": 32.31,
