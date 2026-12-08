@@ -1858,7 +1858,7 @@
     "pending_drop": null
   },
   "ixnay on the hombre": {
-    "current": 52.94,
+    "current": 57.11,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -1879,6 +1879,10 @@
       {
         "date": "2026-12-08 07:48:16",
         "price": 52.94
+      },
+      {
+        "date": "2026-12-08 08:57:40",
+        "price": 57.11
       }
     ],
     "pending_drop": null
