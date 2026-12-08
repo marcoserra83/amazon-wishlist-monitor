@@ -1422,7 +1422,7 @@
     "pending_drop": null
   },
   "songs of a lost world": {
-    "current": 37.97,
+    "current": 35.12,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -1473,7 +1473,11 @@
         "price": 37.97
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-08 22:38:34",
+      "old_price": 37.97,
+      "new_price": 35.12
+    }
   },
   "un du": {
     "current": 40.5,
