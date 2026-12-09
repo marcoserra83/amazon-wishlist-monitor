@@ -1494,7 +1494,7 @@
     }
   },
   "songs of a lost world": {
-    "current": 27.08,
+    "current": 26.52,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -1547,13 +1547,13 @@
       {
         "date": "2026-12-09 01:08:36",
         "price": 35.12
+      },
+      {
+        "date": "2026-12-09 07:18:19",
+        "price": 26.52
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-09 06:48:28",
-      "old_price": 35.12,
-      "new_price": 27.08
-    }
+    "pending_drop": null
   },
   "un du": {
     "current": 33.2,
@@ -2186,7 +2186,7 @@
     }
   },
   "riot on a empty street": {
-    "current": 45.75,
+    "current": 45.82,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -2299,6 +2299,10 @@
       {
         "date": "2026-12-09 06:48:28",
         "price": 45.75
+      },
+      {
+        "date": "2026-12-09 07:18:19",
+        "price": 45.82
       }
     ],
     "pending_drop": null
