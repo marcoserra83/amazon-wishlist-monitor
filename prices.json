@@ -1294,7 +1294,7 @@
     "pending_drop": null
   },
   "fear of the dawn": {
-    "current": 25.0,
+    "current": 29.27,
     "history": [
       {
         "date": "2026-12-05 10:18:28",
@@ -1395,13 +1395,13 @@
       {
         "date": "2026-12-09 21:39:06",
         "price": 29.27
+      },
+      {
+        "date": "2026-12-10 00:18:46",
+        "price": 29.27
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-09 22:28:34",
-      "old_price": 29.27,
-      "new_price": 25.0
-    }
+    "pending_drop": null
   },
   "entering heaven alive": {
     "current": 28.79,
@@ -8018,7 +8018,7 @@
     "pending_drop": null
   },
   "interpol": {
-    "current": 37.55,
+    "current": 47.47,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -8083,13 +8083,13 @@
       {
         "date": "2026-12-09 21:39:06",
         "price": 47.47
+      },
+      {
+        "date": "2026-12-10 00:18:46",
+        "price": 47.47
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-09 22:28:34",
-      "old_price": 47.47,
-      "new_price": 37.55
-    }
+    "pending_drop": null
   },
   "rebetiko gymnastas": {
     "current": 99.99,
