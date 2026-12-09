@@ -1788,11 +1788,15 @@
     }
   },
   "love over gold": {
-    "current": 31.14,
+    "current": 32.85,
     "history": [
       {
         "date": "2026-12-09 11:48:23",
         "price": 31.14
+      },
+      {
+        "date": "2026-12-09 12:27:52",
+        "price": 32.85
       }
     ],
     "pending_drop": null
