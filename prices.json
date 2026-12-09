@@ -6132,11 +6132,15 @@
     "pending_drop": null
   },
   "star": {
-    "current": 205.02,
+    "current": 206.03,
     "history": [
       {
         "date": "2026-12-09 22:28:34",
         "price": 205.02
+      },
+      {
+        "date": "2026-12-09 22:57:54",
+        "price": 206.03
       }
     ],
     "pending_drop": null
