@@ -3470,7 +3470,7 @@
     }
   },
   "riot on a empty street": {
-    "current": 45.82,
+    "current": 45.7,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -3691,6 +3691,10 @@
       {
         "date": "2026-12-10 07:08:56",
         "price": 45.82
+      },
+      {
+        "date": "2026-12-10 07:18:22",
+        "price": 45.7
       }
     ],
     "pending_drop": null
@@ -4950,7 +4954,7 @@
     }
   },
   "la matematica dei rami": {
-    "current": 20.61,
+    "current": 19.64,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -5059,6 +5063,10 @@
       {
         "date": "2026-12-10 07:08:56",
         "price": 20.61
+      },
+      {
+        "date": "2026-12-10 07:18:22",
+        "price": 19.64
       }
     ],
     "pending_drop": null
