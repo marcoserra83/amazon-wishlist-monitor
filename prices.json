@@ -7920,7 +7920,7 @@
     "pending_drop": null
   },
   "interpol": {
-    "current": 47.47,
+    "current": 37.55,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -7991,7 +7991,11 @@
         "price": 47.47
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-10 01:08:44",
+      "old_price": 47.47,
+      "new_price": 37.55
+    }
   },
   "rebetiko gymnastas": {
     "current": 99.99,
