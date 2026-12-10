@@ -7258,7 +7258,7 @@
     "pending_drop": null
   },
   "star": {
-    "current": 206.03,
+    "current": 236.48,
     "history": [
       {
         "date": "2026-12-09 22:28:34",
@@ -7267,6 +7267,10 @@
       {
         "date": "2026-12-09 22:57:54",
         "price": 206.03
+      },
+      {
+        "date": "2026-12-10 16:37:56",
+        "price": 236.48
       }
     ],
     "pending_drop": null
@@ -9821,6 +9825,16 @@
       {
         "date": "2026-12-10 14:57:54",
         "price": 28.95
+      }
+    ],
+    "pending_drop": null
+  },
+  "morrison hotel": {
+    "current": 34.32,
+    "history": [
+      {
+        "date": "2026-12-10 16:37:56",
+        "price": 34.32
       }
     ],
     "pending_drop": null
