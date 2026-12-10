@@ -3308,11 +3308,15 @@
     "pending_drop": null
   },
   "interpol": {
-    "current": 37.55,
+    "current": 47.48,
     "history": [
       {
         "date": "2026-12-10 21:37:43",
         "price": 37.55
+      },
+      {
+        "date": "2026-12-10 23:37:22",
+        "price": 47.48
       }
     ],
     "pending_drop": null
