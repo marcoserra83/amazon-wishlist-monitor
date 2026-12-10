@@ -2864,7 +2864,7 @@
     "pending_drop": null
   },
   "tracy chapman talkin about a revolution": {
-    "current": 59.15,
+    "current": 59.83,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -3017,6 +3017,10 @@
       {
         "date": "2026-12-10 14:57:54",
         "price": 59.15
+      },
+      {
+        "date": "2026-12-10 17:08:45",
+        "price": 59.83
       }
     ],
     "pending_drop": null
@@ -5584,14 +5588,18 @@
     }
   },
   "swing in the films of woody allen": {
-    "current": 29.67,
+    "current": 25.99,
     "history": [
       {
         "date": "2026-12-10 14:57:54",
         "price": 29.67
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-10 17:08:45",
+      "old_price": 29.67,
+      "new_price": 25.99
+    }
   },
   "tici canzoni urgenti": {
     "current": 32.9,
