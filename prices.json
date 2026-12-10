@@ -3372,11 +3372,15 @@
     "pending_drop": null
   },
   "substance": {
-    "current": 39.86,
+    "current": 40.75,
     "history": [
       {
         "date": "2026-12-10 21:37:43",
         "price": 39.86
+      },
+      {
+        "date": "2026-12-11 00:07:52",
+        "price": 40.75
       }
     ],
     "pending_drop": null
