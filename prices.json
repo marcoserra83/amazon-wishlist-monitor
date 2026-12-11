@@ -3202,7 +3202,7 @@
     "pending_drop": null
   },
   "follow the leader": {
-    "current": 20.39,
+    "current": 24.99,
     "history": [
       {
         "date": "2026-12-10 21:37:43",
@@ -3235,6 +3235,10 @@
       {
         "date": "2026-12-11 12:28:08",
         "price": 20.39
+      },
+      {
+        "date": "2026-12-11 17:38:39",
+        "price": 24.99
       }
     ],
     "pending_drop": null
@@ -3510,7 +3514,7 @@
     "pending_drop": null
   },
   "greatest hits": {
-    "current": 23.33,
+    "current": 27.45,
     "history": [
       {
         "date": "2026-12-10 21:37:43",
@@ -3543,6 +3547,10 @@
       {
         "date": "2026-12-11 12:28:08",
         "price": 23.33
+      },
+      {
+        "date": "2026-12-11 17:38:39",
+        "price": 27.45
       }
     ],
     "pending_drop": null
@@ -3596,7 +3604,7 @@
     "pending_drop": null
   },
   "a funk odyssey": {
-    "current": 28.89,
+    "current": 34.99,
     "history": [
       {
         "date": "2026-12-10 21:37:43",
@@ -3629,12 +3637,16 @@
       {
         "date": "2026-12-11 12:28:08",
         "price": 28.89
+      },
+      {
+        "date": "2026-12-11 17:38:39",
+        "price": 34.99
       }
     ],
     "pending_drop": null
   },
   "synkronized": {
-    "current": 22.1,
+    "current": 25.9,
     "history": [
       {
         "date": "2026-12-10 21:37:43",
@@ -3667,6 +3679,10 @@
       {
         "date": "2026-12-11 12:28:08",
         "price": 22.1
+      },
+      {
+        "date": "2026-12-11 17:38:39",
+        "price": 25.9
       }
     ],
     "pending_drop": null
@@ -3710,7 +3726,7 @@
     "pending_drop": null
   },
   "yield": {
-    "current": 20.39,
+    "current": 25.22,
     "history": [
       {
         "date": "2026-12-10 21:37:43",
@@ -3743,6 +3759,10 @@
       {
         "date": "2026-12-11 12:28:08",
         "price": 20.39
+      },
+      {
+        "date": "2026-12-11 17:38:39",
+        "price": 25.22
       }
     ],
     "pending_drop": null
@@ -4990,7 +5010,7 @@
     "pending_drop": null
   },
   "back in": {
-    "current": 20.27,
+    "current": 23.31,
     "history": [
       {
         "date": "2026-12-10 21:37:43",
@@ -5023,6 +5043,10 @@
       {
         "date": "2026-12-11 12:28:08",
         "price": 20.27
+      },
+      {
+        "date": "2026-12-11 17:38:39",
+        "price": 23.31
       }
     ],
     "pending_drop": null
