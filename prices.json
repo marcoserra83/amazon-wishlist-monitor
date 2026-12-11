@@ -4794,11 +4794,15 @@
     "pending_drop": null
   },
   "anime salve": {
-    "current": 25.99,
+    "current": 27.45,
     "history": [
       {
         "date": "2026-12-11 10:18:15",
         "price": 25.99
+      },
+      {
+        "date": "2026-12-11 11:18:19",
+        "price": 27.45
       }
     ],
     "pending_drop": null
