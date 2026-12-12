@@ -3806,7 +3806,7 @@
     }
   },
   "songs of a lost world": {
-    "current": 35.99,
+    "current": 35.97,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -4059,6 +4059,10 @@
       {
         "date": "2026-12-12 23:37:47",
         "price": 35.99
+      },
+      {
+        "date": "2026-12-12 23:58:17",
+        "price": 35.97
       }
     ],
     "pending_drop": null
@@ -4690,11 +4694,15 @@
     "pending_drop": null
   },
   "new adventures in hi fi": {
-    "current": 50.45,
+    "current": 50.46,
     "history": [
       {
         "date": "2026-12-12 05:08:18",
         "price": 50.45
+      },
+      {
+        "date": "2026-12-12 23:58:17",
+        "price": 50.46
       }
     ],
     "pending_drop": null
