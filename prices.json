@@ -5292,14 +5292,18 @@
     "pending_drop": null
   },
   "morrison hotel": {
-    "current": 34.32,
+    "current": 20.06,
     "history": [
       {
         "date": "2026-12-12 05:08:18",
         "price": 34.32
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-12 11:08:43",
+      "old_price": 34.32,
+      "new_price": 20.06
+    }
   },
   "ghosteen": {
     "current": 27.92,
@@ -5362,7 +5366,7 @@
     }
   },
   "heroes": {
-    "current": 31.99,
+    "current": 32.29,
     "history": [
       {
         "date": "2026-12-12 05:08:18",
@@ -5387,6 +5391,10 @@
       {
         "date": "2026-12-12 10:17:31",
         "price": 31.99
+      },
+      {
+        "date": "2026-12-12 11:08:43",
+        "price": 32.29
       }
     ],
     "pending_drop": null
