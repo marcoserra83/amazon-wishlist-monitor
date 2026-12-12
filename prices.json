@@ -3758,11 +3758,15 @@
     "pending_drop": null
   },
   "new adventures in hi fi": {
-    "current": 49.95,
+    "current": 50.45,
     "history": [
       {
         "date": "2026-12-11 18:57:54",
         "price": 49.95
+      },
+      {
+        "date": "2026-12-12 03:07:54",
+        "price": 50.45
       }
     ],
     "pending_drop": null
@@ -3894,7 +3898,7 @@
     "pending_drop": null
   },
   "bleach ed": {
-    "current": 25.99,
+    "current": 27.5,
     "history": [
       {
         "date": "2026-12-11 18:57:54",
@@ -3923,6 +3927,10 @@
       {
         "date": "2026-12-12 02:48:08",
         "price": 25.99
+      },
+      {
+        "date": "2026-12-12 03:07:54",
+        "price": 27.5
       }
     ],
     "pending_drop": null
