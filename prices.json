@@ -4322,7 +4322,7 @@
     "pending_drop": null
   },
   "ixnay on the hombre": {
-    "current": 48.99,
+    "current": 51.08,
     "history": [
       {
         "date": "2026-12-12 02:38:07",
@@ -4331,6 +4331,10 @@
       {
         "date": "2026-12-12 02:48:08",
         "price": 48.99
+      },
+      {
+        "date": "2026-12-12 03:37:38",
+        "price": 51.08
       }
     ],
     "pending_drop": null
@@ -4720,11 +4724,15 @@
     "pending_drop": null
   },
   "interpol": {
-    "current": 47.96,
+    "current": 48.03,
     "history": [
       {
         "date": "2026-12-12 02:38:07",
         "price": 47.96
+      },
+      {
+        "date": "2026-12-12 03:37:38",
+        "price": 48.03
       }
     ],
     "pending_drop": null
