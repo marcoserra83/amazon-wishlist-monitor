@@ -3668,7 +3668,7 @@
     }
   },
   "tracy chapman talkin about a revolution": {
-    "current": 50.75,
+    "current": 58.4,
     "history": [
       {
         "date": "2026-12-12 05:08:18",
@@ -3721,6 +3721,10 @@
       {
         "date": "2026-12-12 12:38:20",
         "price": 50.75
+      },
+      {
+        "date": "2026-12-12 12:58:06",
+        "price": 58.4
       }
     ],
     "pending_drop": null
@@ -5378,7 +5382,7 @@
     }
   },
   "load": {
-    "current": 38.48,
+    "current": 39.3,
     "history": [
       {
         "date": "2026-12-12 05:08:18",
@@ -5407,13 +5411,13 @@
       {
         "date": "2026-12-12 11:47:45",
         "price": 46.95
+      },
+      {
+        "date": "2026-12-12 12:58:06",
+        "price": 39.3
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-12 12:38:20",
-      "old_price": 46.95,
-      "new_price": 38.48
-    }
+    "pending_drop": null
   },
   "and justice for all": {
     "current": 40.32,
