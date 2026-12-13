@@ -5310,7 +5310,7 @@
     "pending_drop": null
   },
   "tracy chapman talkin about a revolution": {
-    "current": 51.77,
+    "current": 58.07,
     "history": [
       {
         "date": "2026-12-12 05:08:18",
@@ -5571,6 +5571,10 @@
       {
         "date": "2026-12-13 21:38:34",
         "price": 51.77
+      },
+      {
+        "date": "2026-12-13 22:58:23",
+        "price": 58.07
       }
     ],
     "pending_drop": null
@@ -6874,7 +6878,7 @@
     "pending_drop": null
   },
   "bleach ed": {
-    "current": 27.5,
+    "current": 24.75,
     "history": [
       {
         "date": "2026-12-12 05:08:18",
@@ -7009,7 +7013,11 @@
         "price": 27.5
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-13 22:58:23",
+      "old_price": 27.5,
+      "new_price": 24.75
+    }
   },
   "the ballad of darren": {
     "current": 25.9,
