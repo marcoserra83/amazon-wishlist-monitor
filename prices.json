@@ -5162,11 +5162,15 @@
     }
   },
   "love over gold": {
-    "current": 31.14,
+    "current": 32.86,
     "history": [
       {
         "date": "2026-12-13 21:38:34",
         "price": 31.14
+      },
+      {
+        "date": "2026-12-13 23:18:48",
+        "price": 32.86
       }
     ],
     "pending_drop": null
@@ -11526,7 +11530,7 @@
     "pending_drop": null
   },
   "fabrizio de andre": {
-    "current": 29.17,
+    "current": 29.66,
     "history": [
       {
         "date": "2026-12-12 15:18:13",
@@ -11623,6 +11627,10 @@
       {
         "date": "2026-12-13 21:38:34",
         "price": 29.17
+      },
+      {
+        "date": "2026-12-13 23:18:48",
+        "price": 29.66
       }
     ],
     "pending_drop": null
