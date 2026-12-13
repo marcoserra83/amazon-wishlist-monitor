@@ -7356,7 +7356,7 @@
     "pending_drop": null
   },
   "light grenades": {
-    "current": 37.99,
+    "current": 32.14,
     "history": [
       {
         "date": "2026-12-12 15:18:13",
@@ -7463,7 +7463,11 @@
         "price": 37.99
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-13 08:48:18",
+      "old_price": 37.99,
+      "new_price": 32.14
+    }
   },
   "morning view": {
     "current": 41.1,
