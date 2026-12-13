@@ -7266,7 +7266,7 @@
     "pending_drop": null
   },
   "morning view": {
-    "current": 39.84,
+    "current": 40.44,
     "history": [
       {
         "date": "2026-12-12 15:18:13",
@@ -7319,6 +7319,10 @@
       {
         "date": "2026-12-13 06:09:01",
         "price": 39.84
+      },
+      {
+        "date": "2026-12-13 06:28:16",
+        "price": 40.44
       }
     ],
     "pending_drop": null
