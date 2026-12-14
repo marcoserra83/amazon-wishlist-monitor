@@ -5666,11 +5666,15 @@
     }
   },
   "love over gold": {
-    "current": 32.86,
+    "current": 33.05,
     "history": [
       {
         "date": "2026-12-14 16:49:19",
         "price": 32.86
+      },
+      {
+        "date": "2026-12-14 17:08:44",
+        "price": 33.05
       }
     ],
     "pending_drop": null
@@ -5694,7 +5698,7 @@
     "pending_drop": null
   },
   "tracy chapman talkin about a revolution": {
-    "current": 58.07,
+    "current": 57.61,
     "history": [
       {
         "date": "2026-12-14 15:28:59",
@@ -5715,6 +5719,10 @@
       {
         "date": "2026-12-14 16:49:19",
         "price": 58.07
+      },
+      {
+        "date": "2026-12-14 17:08:44",
+        "price": 57.61
       }
     ],
     "pending_drop": null
@@ -6076,7 +6084,7 @@
     "pending_drop": null
   },
   "la matematica dei rami": {
-    "current": 17.06,
+    "current": 18.56,
     "history": [
       {
         "date": "2026-12-14 15:28:59",
@@ -6089,13 +6097,13 @@
       {
         "date": "2026-12-14 16:38:39",
         "price": 19.64
+      },
+      {
+        "date": "2026-12-14 17:08:44",
+        "price": 18.56
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-14 16:49:19",
-      "old_price": 19.64,
-      "new_price": 17.06
-    }
+    "pending_drop": null
   },
   "swing in the films of woody allen": {
     "current": 25.99,
