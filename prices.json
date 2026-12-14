@@ -6890,7 +6890,7 @@
     }
   },
   "the beautiful people toronto broadcast 1998 more double vinyl": {
-    "current": 27.46,
+    "current": 30.61,
     "history": [
       {
         "date": "2026-12-14 18:28:02",
@@ -6911,13 +6911,13 @@
       {
         "date": "2026-12-14 22:48:43",
         "price": 33.5
+      },
+      {
+        "date": "2026-12-15 00:09:31",
+        "price": 30.61
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-14 23:58:10",
-      "old_price": 33.5,
-      "new_price": 27.46
-    }
+    "pending_drop": null
   },
   "light grenades": {
     "current": 38.63,
