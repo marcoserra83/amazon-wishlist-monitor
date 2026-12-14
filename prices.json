@@ -4014,7 +4014,7 @@
     "pending_drop": null
   },
   "evergreen e altre canzoni": {
-    "current": 33.21,
+    "current": 34.99,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -4351,6 +4351,10 @@
       {
         "date": "2026-12-14 11:04:10",
         "price": 33.21
+      },
+      {
+        "date": "2026-12-14 11:48:20",
+        "price": 34.99
       }
     ],
     "pending_drop": null
