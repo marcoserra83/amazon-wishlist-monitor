@@ -6424,7 +6424,7 @@
     "pending_drop": null
   },
   "riot on a empty street": {
-    "current": 46.25,
+    "current": 43.46,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -6459,7 +6459,11 @@
         "price": 46.25
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-15 07:18:05",
+      "old_price": 46.25,
+      "new_price": 43.46
+    }
   },
   "like clockwork": {
     "current": 25.16,
@@ -7658,11 +7662,15 @@
     }
   },
   "morrison hotel": {
-    "current": 34.32,
+    "current": 37.91,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
         "price": 34.32
+      },
+      {
+        "date": "2026-12-15 07:18:05",
+        "price": 37.91
       }
     ],
     "pending_drop": null
