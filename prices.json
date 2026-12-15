@@ -6912,7 +6912,7 @@
     "pending_drop": null
   },
   "riot on a empty street": {
-    "current": 43.46,
+    "current": 38.46,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -6967,11 +6967,7 @@
         "price": 47.14
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-15 15:28:29",
-      "old_price": 47.14,
-      "new_price": 43.46
-    }
+    "pending_drop": null
   },
   "like clockwork": {
     "current": 25.16,
@@ -7710,7 +7706,7 @@
     }
   },
   "ixnay on the hombre": {
-    "current": 47.49,
+    "current": 51.41,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -7747,13 +7743,13 @@
       {
         "date": "2026-12-15 14:17:35",
         "price": 59.85
+      },
+      {
+        "date": "2026-12-15 16:08:55",
+        "price": 51.41
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-15 15:28:29",
-      "old_price": 59.85,
-      "new_price": 47.49
-    }
+    "pending_drop": null
   },
   "ignition": {
     "current": 18.25,
@@ -8512,7 +8508,7 @@
     }
   },
   "s m": {
-    "current": 55.51,
+    "current": 54.85,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -8549,13 +8545,13 @@
       {
         "date": "2026-12-15 14:17:35",
         "price": 67.72
+      },
+      {
+        "date": "2026-12-15 16:08:55",
+        "price": 54.85
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-15 15:28:29",
-      "old_price": 67.72,
-      "new_price": 55.51
-    }
+    "pending_drop": null
   },
   "kill em all": {
     "current": 27.83,
