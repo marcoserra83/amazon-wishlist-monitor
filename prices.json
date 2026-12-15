@@ -6220,14 +6220,18 @@
     "pending_drop": null
   },
   "la matematica dei rami": {
-    "current": 33.28,
+    "current": 17.06,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
         "price": 33.28
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-15 02:08:24",
+      "old_price": 33.28,
+      "new_price": 17.06
+    }
   },
   "swing in the films of woody allen": {
     "current": 25.99,
@@ -6429,6 +6433,16 @@
     ],
     "pending_drop": null
   },
+  "festival session 2 bonus tracks": {
+    "current": 52.42,
+    "history": [
+      {
+        "date": "2026-12-15 02:08:24",
+        "price": 52.42
+      }
+    ],
+    "pending_drop": null
+  },
   "reload": {
     "current": 43.73,
     "history": [
@@ -6560,11 +6574,15 @@
     "pending_drop": null
   },
   "interpol": {
-    "current": 35.31,
+    "current": 35.57,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
         "price": 35.31
+      },
+      {
+        "date": "2026-12-15 02:08:24",
+        "price": 35.57
       }
     ],
     "pending_drop": null
