@@ -7506,7 +7506,7 @@
     }
   },
   "morning view": {
-    "current": 39.85,
+    "current": 39.99,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -7567,6 +7567,10 @@
       {
         "date": "2026-12-15 10:58:11",
         "price": 39.85
+      },
+      {
+        "date": "2026-12-15 11:38:12",
+        "price": 39.99
       }
     ],
     "pending_drop": null
@@ -8434,7 +8438,7 @@
     "pending_drop": null
   },
   "substance": {
-    "current": 39.86,
+    "current": 37.26,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -8493,7 +8497,11 @@
         "price": 39.86
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-15 11:38:12",
+      "old_price": 39.86,
+      "new_price": 37.26
+    }
   },
   "heroes": {
     "current": 32.31,
