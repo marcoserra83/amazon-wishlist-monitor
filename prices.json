@@ -6722,14 +6722,18 @@
     }
   },
   "love over gold": {
-    "current": 33.05,
+    "current": 31.13,
     "history": [
       {
         "date": "2026-12-15 21:08:33",
         "price": 33.05
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-15 21:48:14",
+      "old_price": 33.05,
+      "new_price": 31.13
+    }
   },
   "disco x 180 gr": {
     "current": 29.9,
@@ -9262,7 +9266,7 @@
     "pending_drop": null
   },
   "s m": {
-    "current": 66.92,
+    "current": 66.24,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -9323,6 +9327,10 @@
       {
         "date": "2026-12-15 21:08:33",
         "price": 66.92
+      },
+      {
+        "date": "2026-12-15 21:48:14",
+        "price": 66.24
       }
     ],
     "pending_drop": null
