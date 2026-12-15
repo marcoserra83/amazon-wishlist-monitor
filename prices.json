@@ -6222,7 +6222,7 @@
     "pending_drop": null
   },
   "songs of a lost world": {
-    "current": 27.4,
+    "current": 27.27,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -6671,13 +6671,13 @@
       {
         "date": "2026-12-15 21:08:33",
         "price": 38.9
+      },
+      {
+        "date": "2026-12-15 22:28:00",
+        "price": 27.27
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-15 22:18:13",
-      "old_price": 38.9,
-      "new_price": 27.4
-    }
+    "pending_drop": null
   },
   "hot fuzz": {
     "current": 30.12,
