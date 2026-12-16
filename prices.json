@@ -4202,7 +4202,7 @@
     "pending_drop": null
   },
   "mainstream": {
-    "current": 33.21,
+    "current": 41.81,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -4647,6 +4647,10 @@
       {
         "date": "2026-12-16 07:48:23",
         "price": 33.21
+      },
+      {
+        "date": "2026-12-16 07:57:38",
+        "price": 41.81
       }
     ],
     "pending_drop": null
