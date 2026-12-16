@@ -4362,7 +4362,7 @@
     "pending_drop": null
   },
   "mainstream": {
-    "current": 41.81,
+    "current": 35.31,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -4833,7 +4833,11 @@
         "price": 41.81
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-16 11:58:23",
+      "old_price": 41.81,
+      "new_price": 35.31
+    }
   },
   "relax": {
     "current": 30.15,
@@ -7334,14 +7338,18 @@
     "pending_drop": null
   },
   "love over gold": {
-    "current": 33.05,
+    "current": 31.13,
     "history": [
       {
         "date": "2026-12-16 11:17:41",
         "price": 33.05
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-16 11:58:23",
+      "old_price": 33.05,
+      "new_price": 31.13
+    }
   },
   "disco x 180 gr": {
     "current": 29.9,
@@ -9842,7 +9850,7 @@
     "pending_drop": null
   },
   "ixnay on the hombre": {
-    "current": 59.99,
+    "current": 51.41,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -9945,7 +9953,11 @@
         "price": 59.99
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-16 11:58:23",
+      "old_price": 59.99,
+      "new_price": 51.41
+    }
   },
   "ignition": {
     "current": 22.27,
@@ -10742,11 +10754,15 @@
     "pending_drop": null
   },
   "vol 3 the subliminal verses violet": {
-    "current": 48.31,
+    "current": 53.84,
     "history": [
       {
         "date": "2026-12-16 11:17:41",
         "price": 48.31
+      },
+      {
+        "date": "2026-12-16 11:58:23",
+        "price": 53.84
       }
     ],
     "pending_drop": null
@@ -11462,7 +11478,7 @@
     "pending_drop": null
   },
   "s m": {
-    "current": 66.24,
+    "current": 66.46,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -11587,6 +11603,10 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 66.24
+      },
+      {
+        "date": "2026-12-16 11:58:23",
+        "price": 66.46
       }
     ],
     "pending_drop": null
@@ -12978,7 +12998,7 @@
     "pending_drop": null
   },
   "substance": {
-    "current": 39.86,
+    "current": 37.25,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -13169,7 +13189,11 @@
         "price": 39.86
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-16 11:58:23",
+      "old_price": 39.86,
+      "new_price": 37.25
+    }
   },
   "heroes": {
     "current": 32.31,
