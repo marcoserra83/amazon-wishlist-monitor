@@ -9738,7 +9738,7 @@
     "pending_drop": null
   },
   "s m": {
-    "current": 66.24,
+    "current": 66.92,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -9823,6 +9823,10 @@
       {
         "date": "2026-12-16 01:28:19",
         "price": 66.24
+      },
+      {
+        "date": "2026-12-16 02:18:08",
+        "price": 66.92
       }
     ],
     "pending_drop": null
@@ -10432,7 +10436,7 @@
     "pending_drop": null
   },
   "fabrizio de andre": {
-    "current": 29.9,
+    "current": 29.17,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -10501,6 +10505,10 @@
       {
         "date": "2026-12-16 01:28:19",
         "price": 29.9
+      },
+      {
+        "date": "2026-12-16 02:18:08",
+        "price": 29.17
       }
     ],
     "pending_drop": null
