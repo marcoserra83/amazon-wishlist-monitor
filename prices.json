@@ -7566,7 +7566,7 @@
     "pending_drop": null
   },
   "hot fuzz": {
-    "current": 27.88,
+    "current": 21.93,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -7689,7 +7689,11 @@
         "price": 27.88
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-16 21:28:42",
+      "old_price": 27.88,
+      "new_price": 21.93
+    }
   },
   "love over gold": {
     "current": 31.13,
@@ -11964,7 +11968,7 @@
     "pending_drop": null
   },
   "vol 3 the subliminal verses violet": {
-    "current": 47.62,
+    "current": 48.31,
     "history": [
       {
         "date": "2026-12-16 11:17:41",
@@ -11985,6 +11989,10 @@
       {
         "date": "2026-12-16 19:28:26",
         "price": 47.62
+      },
+      {
+        "date": "2026-12-16 21:28:42",
+        "price": 48.31
       }
     ],
     "pending_drop": null
