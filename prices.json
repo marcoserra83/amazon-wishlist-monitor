@@ -1,6 +1,6 @@
 {
   "star nero": {
-    "current": 33.57,
+    "current": 40.95,
     "history": [
       {
         "date": "2026-12-05 10:18:28",
@@ -581,16 +581,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 40.95
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 40.95
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 40.95,
-      "new_price": 33.57
-    }
+    "pending_drop": null
   },
   "honky chateau gold": {
-    "current": 30.1,
+    "current": 36.72,
     "history": [
       {
         "date": "2026-12-05 10:18:28",
@@ -1171,16 +1171,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 36.72
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 36.72
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 36.72,
-      "new_price": 30.1
-    }
+    "pending_drop": null
   },
   "honky chateau": {
-    "current": 49.59,
+    "current": 28.27,
     "history": [
       {
         "date": "2026-12-05 10:18:28",
@@ -1735,10 +1735,14 @@
         "price": 49.59
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-16 13:27:48",
+      "old_price": 49.59,
+      "new_price": 28.27
+    }
   },
   "l ornamento delle cose secondarie nero": {
-    "current": 24.71,
+    "current": 30.15,
     "history": [
       {
         "date": "2026-12-05 10:18:28",
@@ -2323,16 +2327,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 30.15
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 30.15
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 30.15,
-      "new_price": 24.71
-    }
+    "pending_drop": null
   },
   "innerspeaker": {
-    "current": 22.05,
+    "current": 26.9,
     "history": [
       {
         "date": "2026-12-05 10:18:28",
@@ -2913,16 +2917,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 26.9
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 26.9
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 26.9,
-      "new_price": 22.05
-    }
+    "pending_drop": null
   },
   "vauxhall i definitive": {
-    "current": 34.2,
+    "current": 26.74,
     "history": [
       {
         "date": "2026-12-05 07:53:06",
@@ -3509,7 +3513,11 @@
         "price": 34.2
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-16 13:27:48",
+      "old_price": 34.2,
+      "new_price": 26.74
+    }
   },
   "boarding house reach": {
     "current": 39.78,
@@ -3522,7 +3530,7 @@
     "pending_drop": null
   },
   "fear of the dawn": {
-    "current": 29.27,
+    "current": 25.0,
     "history": [
       {
         "date": "2026-12-05 10:18:28",
@@ -3877,7 +3885,11 @@
         "price": 29.27
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-16 13:27:48",
+      "old_price": 29.27,
+      "new_price": 25.0
+    }
   },
   "entering heaven alive": {
     "current": 29.06,
@@ -3897,8 +3909,18 @@
     ],
     "pending_drop": null
   },
+  "die": {
+    "current": 69.99,
+    "history": [
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 69.99
+      }
+    ],
+    "pending_drop": null
+  },
   "cosa faremo da grandi": {
-    "current": 24.57,
+    "current": 29.98,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -4363,16 +4385,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 29.98
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 29.98
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 29.98,
-      "new_price": 24.57
-    }
+    "pending_drop": null
   },
   "mainstream": {
-    "current": 28.94,
+    "current": 35.31,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -4841,12 +4863,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 41.81
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 35.31
       }
     ],
     "pending_drop": null
   },
   "relax": {
-    "current": 24.71,
+    "current": 30.15,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -5311,16 +5337,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 30.15
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 30.15
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 30.15,
-      "new_price": 24.71
-    }
+    "pending_drop": null
   },
   "evergreen e altre canzoni": {
-    "current": 28.68,
+    "current": 34.99,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -5789,16 +5815,26 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 34.99
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 34.99
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 34.99,
-      "new_price": 28.68
-    }
+    "pending_drop": null
+  },
+  "resta vile maschio dove vai": {
+    "current": 40.0,
+    "history": [
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 40.0
+      }
+    ],
+    "pending_drop": null
   },
   "amputechture": {
-    "current": 34.39,
+    "current": 41.95,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -6263,16 +6299,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 41.95
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 41.95
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 41.95,
-      "new_price": 34.39
-    }
+    "pending_drop": null
   },
   "adore": {
-    "current": 51.52,
+    "current": 47.95,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -6743,10 +6779,14 @@
         "price": 51.52
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-16 13:27:48",
+      "old_price": 51.52,
+      "new_price": 47.95
+    }
   },
   "songs of a lost world": {
-    "current": 26.96,
+    "current": 38.9,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -7243,16 +7283,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 38.9
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 38.9
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 38.9,
-      "new_price": 26.96
-    }
+    "pending_drop": null
   },
   "hot fuzz": {
-    "current": 22.85,
+    "current": 27.88,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -7345,16 +7385,26 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 27.88
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 27.88
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 27.88,
-      "new_price": 22.85
-    }
+    "pending_drop": null
+  },
+  "love over gold": {
+    "current": 31.13,
+    "history": [
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 31.13
+      }
+    ],
+    "pending_drop": null
   },
   "disco x 180 gr": {
-    "current": 24.51,
+    "current": 29.9,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -7447,16 +7497,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 29.9
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 29.9
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 29.9,
-      "new_price": 24.51
-    }
+    "pending_drop": null
   },
   "tracy chapman talkin about a revolution": {
-    "current": 58.33,
+    "current": 55.97,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -7637,12 +7687,16 @@
       {
         "date": "2026-12-16 13:18:04",
         "price": 58.33
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 55.97
       }
     ],
     "pending_drop": null
   },
   "fear of music": {
-    "current": 27.13,
+    "current": 33.1,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -7735,16 +7789,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 33.1
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 33.1
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 33.1,
-      "new_price": 27.13
-    }
+    "pending_drop": null
   },
   "naked": {
-    "current": 30.89,
+    "current": 28.76,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -7843,10 +7897,14 @@
         "price": 30.89
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-16 13:27:48",
+      "old_price": 30.89,
+      "new_price": 28.76
+    }
   },
   "remain in light": {
-    "current": 22.94,
+    "current": 27.99,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -7939,16 +7997,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 27.99
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 27.99
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 27.99,
-      "new_price": 22.94
-    }
+    "pending_drop": null
   },
   "follow the leader": {
-    "current": 20.48,
+    "current": 24.99,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -8041,16 +8099,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 24.99
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 24.99
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 24.99,
-      "new_price": 20.48
-    }
+    "pending_drop": null
   },
   "up": {
-    "current": 35.2,
+    "current": 42.95,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -8143,13 +8201,13 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 42.95
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 42.95
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 42.95,
-      "new_price": 35.2
-    }
+    "pending_drop": null
   },
   "new adventures in hi fi": {
     "current": 50.46,
@@ -8162,7 +8220,7 @@
     "pending_drop": null
   },
   "blood sugar sex magik": {
-    "current": 27.19,
+    "current": 33.17,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -8259,16 +8317,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 33.17
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 33.17
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 33.17,
-      "new_price": 27.19
-    }
+    "pending_drop": null
   },
   "riot on a empty street": {
-    "current": 43.46,
+    "current": 46.92,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -8377,16 +8435,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 46.92
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 46.92
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 46.92,
-      "new_price": 43.46
-    }
+    "pending_drop": null
   },
   "like clockwork": {
-    "current": 25.16,
+    "current": 30.69,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -8479,16 +8537,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 30.69
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 30.69
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 30.69,
-      "new_price": 25.16
-    }
+    "pending_drop": null
   },
   "bleach ed": {
-    "current": 20.29,
+    "current": 24.75,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -8581,16 +8639,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 24.75
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 24.75
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 24.75,
-      "new_price": 20.29
-    }
+    "pending_drop": null
   },
   "the ballad of darren": {
-    "current": 21.23,
+    "current": 25.9,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -8683,16 +8741,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 25.9
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 25.9
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 25.9,
-      "new_price": 21.23
-    }
+    "pending_drop": null
   },
   "greatest hits": {
-    "current": 23.76,
+    "current": 28.99,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -8785,16 +8843,26 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 28.99
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 28.99
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 28.99,
-      "new_price": 23.76
-    }
+    "pending_drop": null
+  },
+  "octahedron": {
+    "current": 56.35,
+    "history": [
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 56.35
+      }
+    ],
+    "pending_drop": null
   },
   "dynamite": {
-    "current": 28.68,
+    "current": 34.99,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -8887,16 +8955,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 34.99
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 34.99
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 34.99,
-      "new_price": 28.68
-    }
+    "pending_drop": null
   },
   "a funk odyssey": {
-    "current": 28.68,
+    "current": 34.99,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -8989,16 +9057,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 34.99
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 34.99
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 34.99,
-      "new_price": 28.68
-    }
+    "pending_drop": null
   },
   "synkronized": {
-    "current": 34.55,
+    "current": 30.0,
     "history": [
       {
         "date": "2026-12-16 11:17:41",
@@ -9009,10 +9077,14 @@
         "price": 34.55
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-16 13:27:48",
+      "old_price": 34.55,
+      "new_price": 30.0
+    }
   },
   "emergency on planet earth": {
-    "current": 33.86,
+    "current": 41.31,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -9105,16 +9177,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 41.31
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 41.31
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 41.31,
-      "new_price": 33.86
-    }
+    "pending_drop": null
   },
   "yield": {
-    "current": 20.67,
+    "current": 25.22,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -9207,16 +9279,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 25.22
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 25.22
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 25.22,
-      "new_price": 20.67
-    }
+    "pending_drop": null
   },
   "playing the angel": {
-    "current": 19.34,
+    "current": 23.6,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -9309,16 +9381,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 23.6
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 23.6
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 23.6,
-      "new_price": 19.34
-    }
+    "pending_drop": null
   },
   "reggatta de blanc": {
-    "current": 23.02,
+    "current": 28.09,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -9411,16 +9483,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 28.09
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 28.09
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 28.09,
-      "new_price": 23.02
-    }
+    "pending_drop": null
   },
   "la matematica dei rami": {
-    "current": 19.64,
+    "current": 17.06,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -9519,10 +9591,14 @@
         "price": 19.64
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-16 13:27:48",
+      "old_price": 19.64,
+      "new_price": 17.06
+    }
   },
   "swing in the films of woody allen": {
-    "current": 32.15,
+    "current": 25.99,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -9621,10 +9697,14 @@
         "price": 32.15
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-16 13:27:48",
+      "old_price": 32.15,
+      "new_price": 25.99
+    }
   },
   "tici canzoni urgenti": {
-    "current": 26.97,
+    "current": 32.9,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -9717,16 +9797,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 32.9
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 32.9
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 32.9,
-      "new_price": 26.97
-    }
+    "pending_drop": null
   },
   "hatful of hollow": {
-    "current": 21.23,
+    "current": 25.9,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -9819,16 +9899,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 25.9
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 25.9
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 25.9,
-      "new_price": 21.23
-    }
+    "pending_drop": null
   },
   "the queen is dead": {
-    "current": 23.24,
+    "current": 28.35,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -9921,16 +10001,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 24.8
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 28.35
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 24.8,
-      "new_price": 23.24
-    }
+    "pending_drop": null
   },
   "ixnay on the hombre": {
-    "current": 48.99,
+    "current": 59.77,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -10035,16 +10115,16 @@
       {
         "date": "2026-12-16 12:18:10",
         "price": 59.61
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 59.77
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 59.61,
-      "new_price": 48.99
-    }
+    "pending_drop": null
   },
   "ignition": {
-    "current": 18.25,
+    "current": 22.27,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -10137,16 +10217,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 22.27
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 22.27
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 22.27,
-      "new_price": 18.25
-    }
+    "pending_drop": null
   },
   "money for nothing": {
-    "current": 31.65,
+    "current": 38.61,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -10239,16 +10319,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 38.61
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 38.61
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 38.61,
-      "new_price": 31.65
-    }
+    "pending_drop": null
   },
   "good bye lenin": {
-    "current": 27.93,
+    "current": 34.18,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -10341,16 +10421,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 34.18
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 34.18
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 34.18,
-      "new_price": 27.93
-    }
+    "pending_drop": null
   },
   "the beautiful people toronto broadcast 1998 more double vinyl": {
-    "current": 30.61,
+    "current": 37.34,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -10443,16 +10523,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 37.34
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 37.34
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 37.34,
-      "new_price": 30.61
-    }
+    "pending_drop": null
   },
   "light grenades": {
-    "current": 38.63,
+    "current": 32.14,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -10551,10 +10631,14 @@
         "price": 38.63
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-16 13:27:48",
+      "old_price": 38.63,
+      "new_price": 32.14
+    }
   },
   "morning view": {
-    "current": 41.33,
+    "current": 39.99,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -10755,12 +10839,16 @@
       {
         "date": "2026-12-16 13:18:04",
         "price": 41.33
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 39.99
       }
     ],
     "pending_drop": null
   },
   "marauder": {
-    "current": 23.3,
+    "current": 28.42,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -10853,13 +10941,13 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 28.42
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 28.42
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 28.42,
-      "new_price": 23.3
-    }
+    "pending_drop": null
   },
   "vol 3 the subliminal verses violet": {
     "current": 53.84,
@@ -10890,7 +10978,7 @@
     }
   },
   "out of time": {
-    "current": 20.79,
+    "current": 25.36,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -10983,16 +11071,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 25.36
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 25.36
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 25.36,
-      "new_price": 20.79
-    }
+    "pending_drop": null
   },
   "sleeping with ghosts": {
-    "current": 18.07,
+    "current": 22.05,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -11085,16 +11173,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 22.05
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 22.05
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 22.05,
-      "new_price": 18.07
-    }
+    "pending_drop": null
   },
   "our love to admire": {
-    "current": 25.16,
+    "current": 30.69,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -11187,16 +11275,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 30.69
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 30.69
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 30.69,
-      "new_price": 25.16
-    }
+    "pending_drop": null
   },
   "metallica": {
-    "current": 31.11,
+    "current": 37.95,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -11289,16 +11377,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 37.95
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 37.95
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 37.95,
-      "new_price": 31.11
-    }
+    "pending_drop": null
   },
   "led zeppelin iv": {
-    "current": 21.23,
+    "current": 25.9,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -11391,16 +11479,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 25.9
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 25.9
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 25.9,
-      "new_price": 21.23
-    }
+    "pending_drop": null
   },
   "led zeppelin iii": {
-    "current": 28.28,
+    "current": 34.5,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -11493,16 +11581,26 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 34.5
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 34.5
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 34.5,
-      "new_price": 28.28
-    }
+    "pending_drop": null
+  },
+  "festival session 2 bonus tracks": {
+    "current": 52.42,
+    "history": [
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 52.42
+      }
+    ],
+    "pending_drop": null
   },
   "reload": {
-    "current": 35.84,
+    "current": 43.73,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -11595,16 +11693,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 43.73
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 43.73
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 43.73,
-      "new_price": 35.84
-    }
+    "pending_drop": null
   },
   "s m": {
-    "current": 54.48,
+    "current": 66.46,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -11733,16 +11831,16 @@
       {
         "date": "2026-12-16 11:58:23",
         "price": 66.46
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 66.46
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 66.46,
-      "new_price": 54.48
-    }
+    "pending_drop": null
   },
   "kill em all": {
-    "current": 27.83,
+    "current": 33.95,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -11835,16 +11933,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 33.95
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 33.95
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 33.95,
-      "new_price": 27.83
-    }
+    "pending_drop": null
   },
   "s m2 box": {
-    "current": 68.77,
+    "current": 83.9,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -11937,16 +12035,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 83.9
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 83.9
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 83.9,
-      "new_price": 68.77
-    }
+    "pending_drop": null
   },
   "load": {
-    "current": 39.3,
+    "current": 47.95,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -12039,16 +12137,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 47.95
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 47.95
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 47.95,
-      "new_price": 39.3
-    }
+    "pending_drop": null
   },
   "and justice for all": {
-    "current": 40.32,
+    "current": 49.19,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -12141,16 +12239,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 49.19
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 49.19
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 49.19,
-      "new_price": 40.32
-    }
+    "pending_drop": null
   },
   "master of puppets": {
-    "current": 29.4,
+    "current": 35.87,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -12243,16 +12341,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 35.87
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 35.87
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 35.87,
-      "new_price": 29.4
-    }
+    "pending_drop": null
   },
   "mezzanine": {
-    "current": 27.86,
+    "current": 33.99,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -12345,16 +12443,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 33.99
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 33.99
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 33.99,
-      "new_price": 27.86
-    }
+    "pending_drop": null
   },
   "appetite for destruction": {
-    "current": 24.51,
+    "current": 29.9,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -12447,16 +12545,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 29.9
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 29.9
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 29.9,
-      "new_price": 24.51
-    }
+    "pending_drop": null
   },
   "back in": {
-    "current": 19.11,
+    "current": 23.31,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -12549,16 +12647,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 23.31
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 23.31
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 23.31,
-      "new_price": 19.11
-    }
+    "pending_drop": null
   },
   "guest star bill evans alone together": {
-    "current": 20.63,
+    "current": 25.17,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -12651,16 +12749,26 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 25.17
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 25.17
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 25.17,
-      "new_price": 20.63
-    }
+    "pending_drop": null
+  },
+  "anime salve": {
+    "current": 27.45,
+    "history": [
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 27.45
+      }
+    ],
+    "pending_drop": null
   },
   "fabrizio de andre": {
-    "current": 23.91,
+    "current": 29.17,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -12765,16 +12873,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 29.17
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 29.17
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 29.17,
-      "new_price": 23.91
-    }
+    "pending_drop": null
   },
   "interpol": {
-    "current": 48.03,
+    "current": 35.05,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -12845,10 +12953,34 @@
         "price": 48.03
       }
     ],
+    "pending_drop": {
+      "first_seen": "2026-12-16 13:27:48",
+      "old_price": 48.03,
+      "new_price": 35.05
+    }
+  },
+  "rebetiko gymnastas": {
+    "current": 99.99,
+    "history": [
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 99.99
+      }
+    ],
+    "pending_drop": null
+  },
+  "camera a sud": {
+    "current": 26.57,
+    "history": [
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 26.57
+      }
+    ],
     "pending_drop": null
   },
   "soft parade": {
-    "current": 34.79,
+    "current": 30.89,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -12947,10 +13079,14 @@
         "price": 34.79
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-16 13:27:48",
+      "old_price": 34.79,
+      "new_price": 30.89
+    }
   },
   "morrison hotel": {
-    "current": 37.91,
+    "current": 32.97,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -13037,10 +13173,14 @@
         "price": 37.91
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-16 13:27:48",
+      "old_price": 37.91,
+      "new_price": 32.97
+    }
   },
   "ghosteen": {
-    "current": 22.89,
+    "current": 27.92,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -13133,16 +13273,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 27.92
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 27.92
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 27.92,
-      "new_price": 22.89
-    }
+    "pending_drop": null
   },
   "substance": {
-    "current": 38.83,
+    "current": 37.25,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -13335,12 +13475,16 @@
       {
         "date": "2026-12-16 13:18:04",
         "price": 38.83
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 37.25
       }
     ],
     "pending_drop": null
   },
   "heroes": {
-    "current": 26.48,
+    "current": 32.31,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -13433,16 +13577,16 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 32.31
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 32.31
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 32.31,
-      "new_price": 26.48
-    }
+    "pending_drop": null
   },
   "the rise and fall of ziggy stardust": {
-    "current": 21.32,
+    "current": 26.01,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -13535,12 +13679,12 @@
       {
         "date": "2026-12-16 11:17:41",
         "price": 26.01
+      },
+      {
+        "date": "2026-12-16 13:27:48",
+        "price": 26.01
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 13:18:04",
-      "old_price": 26.01,
-      "new_price": 21.32
-    }
+    "pending_drop": null
   }
 }
