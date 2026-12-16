@@ -11168,7 +11168,7 @@
     "pending_drop": null
   },
   "soft parade": {
-    "current": 23.73,
+    "current": 34.79,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -11237,13 +11237,13 @@
       {
         "date": "2026-12-16 03:58:00",
         "price": 28.95
+      },
+      {
+        "date": "2026-12-16 04:18:25",
+        "price": 34.79
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-16 04:09:04",
-      "old_price": 28.95,
-      "new_price": 23.73
-    }
+    "pending_drop": null
   },
   "morrison hotel": {
     "current": 37.91,
