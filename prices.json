@@ -6794,7 +6794,7 @@
     }
   },
   "adore": {
-    "current": 39.3,
+    "current": 51.52,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -7307,13 +7307,13 @@
       {
         "date": "2026-12-17 04:08:40",
         "price": 51.52
+      },
+      {
+        "date": "2026-12-17 05:08:47",
+        "price": 51.52
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-17 04:57:47",
-      "old_price": 51.52,
-      "new_price": 39.3
-    }
+    "pending_drop": null
   },
   "songs of a lost world": {
     "current": 26.76,
@@ -9318,7 +9318,7 @@
     "pending_drop": null
   },
   "riot on a empty street": {
-    "current": 45.01,
+    "current": 46.54,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -9511,6 +9511,10 @@
       {
         "date": "2026-12-17 04:57:47",
         "price": 45.01
+      },
+      {
+        "date": "2026-12-17 05:08:47",
+        "price": 46.54
       }
     ],
     "pending_drop": null
@@ -14166,7 +14170,7 @@
     }
   },
   "s m": {
-    "current": 66.24,
+    "current": 57.37,
     "history": [
       {
         "date": "2026-12-15 01:17:59",
@@ -14345,7 +14349,11 @@
         "price": 66.24
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-17 05:08:47",
+      "old_price": 66.24,
+      "new_price": 57.37
+    }
   },
   "kill em all": {
     "current": 27.83,
