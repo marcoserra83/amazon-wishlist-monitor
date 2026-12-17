@@ -8206,11 +8206,15 @@
     "pending_drop": null
   },
   "ixnay on the hombre": {
-    "current": 48.99,
+    "current": 59.77,
     "history": [
       {
         "date": "2026-12-17 06:58:47",
         "price": 48.99
+      },
+      {
+        "date": "2026-12-17 07:08:07",
+        "price": 59.77
       }
     ],
     "pending_drop": null
@@ -8236,11 +8240,15 @@
     "pending_drop": null
   },
   "good bye lenin": {
-    "current": 32.94,
+    "current": 34.18,
     "history": [
       {
         "date": "2026-12-17 06:58:47",
         "price": 32.94
+      },
+      {
+        "date": "2026-12-17 07:08:07",
+        "price": 34.18
       }
     ],
     "pending_drop": null
