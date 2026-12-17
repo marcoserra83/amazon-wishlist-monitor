@@ -8580,7 +8580,7 @@
     "pending_drop": null
   },
   "blood sugar sex magik": {
-    "current": 40.4,
+    "current": 41.19,
     "history": [
       {
         "date": "2026-12-17 06:58:47",
@@ -8613,6 +8613,10 @@
       {
         "date": "2026-12-17 17:18:25",
         "price": 40.4
+      },
+      {
+        "date": "2026-12-17 17:38:42",
+        "price": 41.19
       }
     ],
     "pending_drop": null
