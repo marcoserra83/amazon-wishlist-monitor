@@ -7905,6 +7905,16 @@
     ],
     "pending_drop": null
   },
+  "un du": {
+    "current": 40.5,
+    "history": [
+      {
+        "date": "2026-12-17 05:58:11",
+        "price": 40.5
+      }
+    ],
+    "pending_drop": null
+  },
   "hot fuzz": {
     "current": 21.93,
     "history": [
