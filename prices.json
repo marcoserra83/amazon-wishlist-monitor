@@ -8742,7 +8742,7 @@
     "pending_drop": null
   },
   "greatest hits": {
-    "current": 28.99,
+    "current": 27.45,
     "history": [
       {
         "date": "2026-12-17 06:58:47",
@@ -8773,7 +8773,11 @@
         "price": 28.99
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-17 18:39:10",
+      "old_price": 28.99,
+      "new_price": 27.45
+    }
   },
   "octahedron": {
     "current": 56.35,
@@ -8906,7 +8910,7 @@
     "pending_drop": null
   },
   "yield": {
-    "current": 25.22,
+    "current": 25.9,
     "history": [
       {
         "date": "2026-12-17 06:58:47",
@@ -8935,6 +8939,10 @@
       {
         "date": "2026-12-17 17:18:25",
         "price": 25.22
+      },
+      {
+        "date": "2026-12-17 18:39:10",
+        "price": 25.9
       }
     ],
     "pending_drop": null
@@ -9398,7 +9406,7 @@
     "pending_drop": null
   },
   "morning view": {
-    "current": 39.99,
+    "current": 32.14,
     "history": [
       {
         "date": "2026-12-17 06:58:47",
@@ -9453,7 +9461,11 @@
         "price": 39.99
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-17 18:39:10",
+      "old_price": 39.99,
+      "new_price": 32.14
+    }
   },
   "marauder": {
     "current": 28.42,
