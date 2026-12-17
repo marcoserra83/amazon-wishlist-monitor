@@ -7668,7 +7668,7 @@
     }
   },
   "songs of a lost world": {
-    "current": 33.63,
+    "current": 38.1,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -8241,6 +8241,10 @@
       {
         "date": "2026-12-17 17:18:25",
         "price": 33.63
+      },
+      {
+        "date": "2026-12-17 18:58:08",
+        "price": 38.1
       }
     ],
     "pending_drop": null
@@ -9648,7 +9652,7 @@
     "pending_drop": null
   },
   "metallica": {
-    "current": 38.95,
+    "current": 37.95,
     "history": [
       {
         "date": "2026-12-17 06:58:47",
@@ -9677,6 +9681,10 @@
       {
         "date": "2026-12-17 17:18:25",
         "price": 38.95
+      },
+      {
+        "date": "2026-12-17 18:58:08",
+        "price": 37.95
       }
     ],
     "pending_drop": null
