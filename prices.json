@@ -9200,7 +9200,7 @@
     "pending_drop": null
   },
   "light grenades": {
-    "current": 32.14,
+    "current": 47.13,
     "history": [
       {
         "date": "2026-12-17 06:58:47",
@@ -9225,13 +9225,13 @@
       {
         "date": "2026-12-17 11:28:07",
         "price": 38.63
+      },
+      {
+        "date": "2026-12-17 16:48:07",
+        "price": 47.13
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-17 11:38:34",
-      "old_price": 38.63,
-      "new_price": 32.14
-    }
+    "pending_drop": null
   },
   "morning view": {
     "current": 39.99,
@@ -9724,7 +9724,7 @@
     "pending_drop": null
   },
   "master of puppets": {
-    "current": 35.87,
+    "current": 32.4,
     "history": [
       {
         "date": "2026-12-17 06:58:47",
@@ -9751,7 +9751,11 @@
         "price": 35.87
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-17 16:48:07",
+      "old_price": 35.87,
+      "new_price": 32.4
+    }
   },
   "mezzanine": {
     "current": 33.99,
