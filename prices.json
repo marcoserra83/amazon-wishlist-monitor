@@ -10116,7 +10116,7 @@
     "pending_drop": null
   },
   "heroes": {
-    "current": 33.99,
+    "current": 29.9,
     "history": [
       {
         "date": "2026-12-17 06:58:47",
@@ -10147,7 +10147,11 @@
         "price": 33.99
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-17 13:08:27",
+      "old_price": 33.99,
+      "new_price": 29.9
+    }
   },
   "the rise and fall of ziggy stardust": {
     "current": 26.01,
