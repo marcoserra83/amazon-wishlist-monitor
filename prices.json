@@ -7918,7 +7918,7 @@
     }
   },
   "adore": {
-    "current": 53.77,
+    "current": 39.3,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -8529,7 +8529,11 @@
         "price": 53.77
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-18 15:48:45",
+      "old_price": 53.77,
+      "new_price": 39.3
+    }
   },
   "songs of a lost world": {
     "current": 26.66,
@@ -13396,7 +13400,7 @@
     }
   },
   "s m": {
-    "current": 54.25,
+    "current": 54.36,
     "history": [
       {
         "date": "2026-12-17 20:28:56",
@@ -13465,13 +13469,13 @@
       {
         "date": "2026-12-18 15:27:56",
         "price": 60.02
+      },
+      {
+        "date": "2026-12-18 15:48:45",
+        "price": 54.36
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-18 15:38:40",
-      "old_price": 60.02,
-      "new_price": 54.25
-    }
+    "pending_drop": null
   },
   "kill em all": {
     "current": 27.83,
