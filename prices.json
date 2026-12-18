@@ -13940,7 +13940,7 @@
     }
   },
   "metallica": {
-    "current": 31.11,
+    "current": 31.93,
     "history": [
       {
         "date": "2026-12-17 20:28:56",
@@ -14021,13 +14021,13 @@
       {
         "date": "2026-12-18 19:28:55",
         "price": 37.95
+      },
+      {
+        "date": "2026-12-18 20:28:38",
+        "price": 31.93
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-18 19:58:27",
-      "old_price": 37.95,
-      "new_price": 31.11
-    }
+    "pending_drop": null
   },
   "led zeppelin iv": {
     "current": 21.23,
