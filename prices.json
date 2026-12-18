@@ -3430,7 +3430,7 @@
     "pending_drop": null
   },
   "vauxhall i definitive": {
-    "current": 26.75,
+    "current": 27.07,
     "history": [
       {
         "date": "2026-12-05 07:53:06",
@@ -4115,13 +4115,13 @@
       {
         "date": "2026-12-18 05:09:14",
         "price": 37.76
+      },
+      {
+        "date": "2026-12-18 07:17:39",
+        "price": 27.07
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-18 05:18:52",
-      "old_price": 37.76,
-      "new_price": 26.75
-    }
+    "pending_drop": null
   },
   "fear of the dawn": {
     "current": 25.0,
@@ -10550,7 +10550,7 @@
     "pending_drop": null
   },
   "ixnay on the hombre": {
-    "current": 48.99,
+    "current": 59.77,
     "history": [
       {
         "date": "2026-12-17 06:58:47",
@@ -10575,13 +10575,13 @@
       {
         "date": "2026-12-17 10:38:16",
         "price": 59.77
+      },
+      {
+        "date": "2026-12-18 07:17:39",
+        "price": 59.77
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-17 11:28:07",
-      "old_price": 59.77,
-      "new_price": 48.99
-    }
+    "pending_drop": null
   },
   "ignition": {
     "current": 22.27,
@@ -10786,7 +10786,7 @@
     "pending_drop": null
   },
   "the beautiful people toronto broadcast 1998 more double vinyl": {
-    "current": 37.34,
+    "current": 29.19,
     "history": [
       {
         "date": "2026-12-17 06:58:47",
@@ -10849,7 +10849,11 @@
         "price": 37.34
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-18 07:17:39",
+      "old_price": 37.34,
+      "new_price": 29.19
+    }
   },
   "light grenades": {
     "current": 47.13,
@@ -12040,7 +12044,7 @@
     "pending_drop": null
   },
   "substance": {
-    "current": 35.55,
+    "current": 39.86,
     "history": [
       {
         "date": "2026-12-17 20:28:56",
@@ -12101,6 +12105,10 @@
       {
         "date": "2026-12-18 05:18:52",
         "price": 35.55
+      },
+      {
+        "date": "2026-12-18 07:17:39",
+        "price": 39.86
       }
     ],
     "pending_drop": null
