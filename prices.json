@@ -7966,7 +7966,7 @@
     }
   },
   "adore": {
-    "current": 39.3,
+    "current": 53.77,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -8579,13 +8579,13 @@
       {
         "date": "2026-12-18 15:57:48",
         "price": 47.95
+      },
+      {
+        "date": "2026-12-18 16:48:41",
+        "price": 53.77
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-18 16:09:29",
-      "old_price": 47.95,
-      "new_price": 39.3
-    }
+    "pending_drop": null
   },
   "songs of a lost world": {
     "current": 26.66,
