@@ -12212,7 +12212,7 @@
     }
   },
   "ignition": {
-    "current": 18.25,
+    "current": 21.15,
     "history": [
       {
         "date": "2026-12-17 06:58:47",
@@ -12309,13 +12309,13 @@
       {
         "date": "2026-12-18 15:57:48",
         "price": 22.27
+      },
+      {
+        "date": "2026-12-18 16:18:22",
+        "price": 21.15
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-18 16:09:29",
-      "old_price": 22.27,
-      "new_price": 18.25
-    }
+    "pending_drop": null
   },
   "money for nothing": {
     "current": 31.65,
