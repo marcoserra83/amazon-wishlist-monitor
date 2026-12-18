@@ -5234,7 +5234,7 @@
     }
   },
   "mainstream": {
-    "current": 28.94,
+    "current": 27.22,
     "history": [
       {
         "date": "2026-12-08 00:17:25",
@@ -5813,11 +5813,7 @@
         "price": 35.31
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-18 08:38:55",
-      "old_price": 35.31,
-      "new_price": 28.94
-    }
+    "pending_drop": null
   },
   "relax": {
     "current": 24.71,
