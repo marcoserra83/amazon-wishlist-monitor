@@ -9196,7 +9196,7 @@
     "pending_drop": null
   },
   "hot fuzz": {
-    "current": 21.93,
+    "current": 27.88,
     "history": [
       {
         "date": "2026-12-17 06:58:47",
@@ -9345,6 +9345,10 @@
       {
         "date": "2026-12-18 13:57:56",
         "price": 21.93
+      },
+      {
+        "date": "2026-12-18 14:08:38",
+        "price": 27.88
       }
     ],
     "pending_drop": null
@@ -11228,7 +11232,7 @@
     "pending_drop": null
   },
   "la matematica dei rami": {
-    "current": 23.96,
+    "current": 33.28,
     "history": [
       {
         "date": "2026-12-17 06:58:47",
@@ -11321,6 +11325,10 @@
       {
         "date": "2026-12-18 13:57:56",
         "price": 23.96
+      },
+      {
+        "date": "2026-12-18 14:08:38",
+        "price": 33.28
       }
     ],
     "pending_drop": null
