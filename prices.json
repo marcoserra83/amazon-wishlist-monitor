@@ -7648,7 +7648,7 @@
     "pending_drop": null
   },
   "sleeping with ghosts": {
-    "current": 22.05,
+    "current": 24.5,
     "history": [
       {
         "date": "2026-12-19 05:58:20",
@@ -7693,6 +7693,10 @@
       {
         "date": "2026-12-19 13:57:49",
         "price": 22.05
+      },
+      {
+        "date": "2026-12-19 14:48:32",
+        "price": 24.5
       }
     ],
     "pending_drop": null
