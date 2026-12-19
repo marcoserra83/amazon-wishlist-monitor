@@ -7706,14 +7706,18 @@
     "pending_drop": null
   },
   "kiss me kiss me kiss me": {
-    "current": 30.95,
+    "current": 28.59,
     "history": [
       {
         "date": "2026-12-19 10:57:46",
         "price": 30.95
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-19 11:08:54",
+      "old_price": 30.95,
+      "new_price": 28.59
+    }
   },
   "anime salve": {
     "current": 27.45,
