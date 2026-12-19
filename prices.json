@@ -6981,36 +6981,6 @@
     ],
     "pending_drop": null
   },
-  "fabrizio de andre": {
-    "current": 29.17,
-    "history": [
-      {
-        "date": "2026-12-19 05:58:20",
-        "price": 24.31
-      },
-      {
-        "date": "2026-12-19 06:18:43",
-        "price": 23.91
-      },
-      {
-        "date": "2026-12-19 06:57:47",
-        "price": 29.17
-      },
-      {
-        "date": "2026-12-19 07:37:49",
-        "price": 29.17
-      },
-      {
-        "date": "2026-12-19 08:18:44",
-        "price": 29.17
-      },
-      {
-        "date": "2026-12-19 08:38:24",
-        "price": 29.17
-      }
-    ],
-    "pending_drop": null
-  },
   "interpol": {
     "current": 35.57,
     "history": [
