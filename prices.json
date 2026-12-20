@@ -8410,7 +8410,7 @@
     }
   },
   "interpol": {
-    "current": 48.07,
+    "current": 44.38,
     "history": [
       {
         "date": "2026-12-20 03:48:15",
@@ -8429,7 +8429,11 @@
         "price": 48.07
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-20 10:58:24",
+      "old_price": 48.07,
+      "new_price": 44.38
+    }
   },
   "soft parade": {
     "current": 34.79,
