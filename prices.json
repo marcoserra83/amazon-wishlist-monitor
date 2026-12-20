@@ -7914,7 +7914,7 @@
     }
   },
   "vol 3 the subliminal verses violet": {
-    "current": 53.78,
+    "current": 53.68,
     "history": [
       {
         "date": "2026-12-20 03:48:15",
@@ -7931,6 +7931,10 @@
       {
         "date": "2026-12-20 06:18:39",
         "price": 53.78
+      },
+      {
+        "date": "2026-12-20 11:58:06",
+        "price": 53.68
       }
     ],
     "pending_drop": null
