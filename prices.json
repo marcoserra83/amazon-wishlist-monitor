@@ -3510,11 +3510,15 @@
     "pending_drop": null
   },
   "synkronized": {
-    "current": 25.9,
+    "current": 38.34,
     "history": [
       {
         "date": "2026-12-20 20:09:48",
         "price": 25.9
+      },
+      {
+        "date": "2026-12-20 20:58:51",
+        "price": 38.34
       }
     ],
     "pending_drop": null
