@@ -858,7 +858,7 @@
     }
   },
   "honky chateau gold": {
-    "current": 30.1,
+    "current": 40.18,
     "history": [
       {
         "date": "2026-12-05 10:18:28",
@@ -1711,13 +1711,13 @@
       {
         "date": "2026-12-20 06:28:02",
         "price": 40.18
+      },
+      {
+        "date": "2026-12-20 07:27:42",
+        "price": 40.18
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-20 06:48:51",
-      "old_price": 40.18,
-      "new_price": 30.1
-    }
+    "pending_drop": null
   },
   "honky chateau": {
     "current": 49.51,
