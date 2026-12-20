@@ -7790,7 +7790,7 @@
     "pending_drop": null
   },
   "swing in the films of woody allen": {
-    "current": 32.1,
+    "current": 29.51,
     "history": [
       {
         "date": "2026-12-20 03:48:15",
@@ -7813,7 +7813,11 @@
         "price": 32.1
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-20 15:38:48",
+      "old_price": 32.1,
+      "new_price": 29.51
+    }
   },
   "tici canzoni urgenti": {
     "current": 26.97,
