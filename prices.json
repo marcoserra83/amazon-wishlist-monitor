@@ -862,7 +862,7 @@
     }
   },
   "honky chateau gold": {
-    "current": 30.1,
+    "current": 40.18,
     "history": [
       {
         "date": "2026-12-05 10:18:28",
@@ -1755,13 +1755,13 @@
       {
         "date": "2026-12-20 15:18:56",
         "price": 36.72
+      },
+      {
+        "date": "2026-12-20 15:48:32",
+        "price": 40.18
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-20 15:28:44",
-      "old_price": 36.72,
-      "new_price": 30.1
-    }
+    "pending_drop": null
   },
   "honky chateau": {
     "current": 49.54,
@@ -7790,7 +7790,7 @@
     "pending_drop": null
   },
   "swing in the films of woody allen": {
-    "current": 29.51,
+    "current": 32.1,
     "history": [
       {
         "date": "2026-12-20 03:48:15",
@@ -7811,13 +7811,13 @@
       {
         "date": "2026-12-20 15:28:44",
         "price": 32.1
+      },
+      {
+        "date": "2026-12-20 15:48:32",
+        "price": 32.1
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-20 15:38:48",
-      "old_price": 32.1,
-      "new_price": 29.51
-    }
+    "pending_drop": null
   },
   "tici canzoni urgenti": {
     "current": 26.97,
