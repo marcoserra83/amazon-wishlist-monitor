@@ -5968,7 +5968,7 @@
     "pending_drop": null
   },
   "ixnay on the hombre": {
-    "current": 48.99,
+    "current": 59.32,
     "history": [
       {
         "date": "2026-12-20 20:09:48",
@@ -6017,13 +6017,13 @@
       {
         "date": "2026-12-21 10:48:39",
         "price": 59.32
+      },
+      {
+        "date": "2026-12-21 14:58:20",
+        "price": 59.32
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-21 11:18:48",
-      "old_price": 59.32,
-      "new_price": 48.99
-    }
+    "pending_drop": null
   },
   "ignition": {
     "current": 25.8,
@@ -7422,7 +7422,7 @@
     "pending_drop": null
   },
   "master of puppets": {
-    "current": 33.75,
+    "current": 32.4,
     "history": [
       {
         "date": "2026-12-20 20:09:48",
@@ -7487,6 +7487,10 @@
       {
         "date": "2026-12-21 14:38:27",
         "price": 33.75
+      },
+      {
+        "date": "2026-12-21 14:58:20",
+        "price": 32.4
       }
     ],
     "pending_drop": null
