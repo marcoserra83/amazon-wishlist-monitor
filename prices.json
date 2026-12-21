@@ -4398,7 +4398,7 @@
     "pending_drop": null
   },
   "metallica": {
-    "current": 38.95,
+    "current": 37.95,
     "history": [
       {
         "date": "2026-12-21 20:48:19",
@@ -4407,6 +4407,10 @@
       {
         "date": "2026-12-21 21:38:24",
         "price": 38.95
+      },
+      {
+        "date": "2026-12-21 22:09:15",
+        "price": 37.95
       }
     ],
     "pending_drop": null
