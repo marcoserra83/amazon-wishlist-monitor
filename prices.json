@@ -74,7 +74,7 @@
     }
   },
   "honky chateau gold": {
-    "current": 30.1,
+    "current": 40.18,
     "history": [
       {
         "date": "2026-12-05 10:18:28",
@@ -1075,13 +1075,13 @@
       {
         "date": "2026-12-21 15:59:18",
         "price": 40.18
+      },
+      {
+        "date": "2026-12-21 16:58:06",
+        "price": 40.18
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-21 16:28:53",
-      "old_price": 40.18,
-      "new_price": 30.1
-    }
+    "pending_drop": null
   },
   "honky chateau": {
     "current": 49.54,
@@ -4408,11 +4408,15 @@
     "pending_drop": null
   },
   "emergency on planet earth": {
-    "current": 33.86,
+    "current": 35.57,
     "history": [
       {
         "date": "2026-12-21 16:28:53",
         "price": 33.86
+      },
+      {
+        "date": "2026-12-21 16:58:06",
+        "price": 35.57
       }
     ],
     "pending_drop": null
