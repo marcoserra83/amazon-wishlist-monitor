@@ -4814,7 +4814,7 @@
     "pending_drop": null
   },
   "synkronized": {
-    "current": 38.34,
+    "current": 25.9,
     "history": [
       {
         "date": "2026-12-21 23:58:20",
@@ -4845,7 +4845,11 @@
         "price": 38.34
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-22 07:09:00",
+      "old_price": 38.34,
+      "new_price": 25.9
+    }
   },
   "emergency on planet earth": {
     "current": 43.4,
@@ -6128,7 +6132,7 @@
     }
   },
   "morrison hotel": {
-    "current": 32.97,
+    "current": 37.91,
     "history": [
       {
         "date": "2026-12-21 23:58:20",
@@ -6153,13 +6157,13 @@
       {
         "date": "2026-12-22 05:48:06",
         "price": 37.91
+      },
+      {
+        "date": "2026-12-22 07:09:00",
+        "price": 37.91
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-22 06:29:38",
-      "old_price": 37.91,
-      "new_price": 32.97
-    }
+    "pending_drop": null
   },
   "ghosteen": {
     "current": 27.92,
@@ -6196,7 +6200,7 @@
     "pending_drop": null
   },
   "substance": {
-    "current": 40.75,
+    "current": 39.86,
     "history": [
       {
         "date": "2026-12-21 23:58:20",
@@ -6245,6 +6249,10 @@
       {
         "date": "2026-12-22 06:29:38",
         "price": 40.75
+      },
+      {
+        "date": "2026-12-22 07:09:00",
+        "price": 39.86
       }
     ],
     "pending_drop": null
