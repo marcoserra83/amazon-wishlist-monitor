@@ -5848,14 +5848,18 @@
     }
   },
   "travelling without moving": {
-    "current": 210.99,
+    "current": 158.0,
     "history": [
       {
         "date": "2026-12-23 23:28:29",
         "price": 210.99
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-23 23:47:39",
+      "old_price": 210.99,
+      "new_price": 158.0
+    }
   },
   "tici canzoni urgenti": {
     "current": 32.9,
