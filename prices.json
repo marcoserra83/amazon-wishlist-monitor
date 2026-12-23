@@ -8212,7 +8212,7 @@
     "pending_drop": null
   },
   "heroes": {
-    "current": 27.86,
+    "current": 27.84,
     "history": [
       {
         "date": "2026-12-22 20:28:41",
@@ -8253,6 +8253,10 @@
       {
         "date": "2026-12-23 09:27:55",
         "price": 27.86
+      },
+      {
+        "date": "2026-12-23 09:58:31",
+        "price": 27.84
       }
     ],
     "pending_drop": null
