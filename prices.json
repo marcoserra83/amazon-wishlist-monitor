@@ -4670,7 +4670,7 @@
     }
   },
   "hot fuzz": {
-    "current": 30.51,
+    "current": 29.86,
     "history": [
       {
         "date": "2026-12-23 14:39:08",
@@ -4699,13 +4699,13 @@
       {
         "date": "2026-12-23 20:28:42",
         "price": 35.52
+      },
+      {
+        "date": "2026-12-23 20:48:50",
+        "price": 29.86
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-23 20:39:00",
-      "old_price": 35.52,
-      "new_price": 30.51
-    }
+    "pending_drop": null
   },
   "disco x 180 gr": {
     "current": 24.51,
