@@ -4356,7 +4356,7 @@
     "pending_drop": null
   },
   "hot fuzz": {
-    "current": 35.96,
+    "current": 31.14,
     "history": [
       {
         "date": "2026-12-23 14:39:08",
@@ -4367,7 +4367,11 @@
         "price": 35.96
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-23 16:18:45",
+      "old_price": 35.96,
+      "new_price": 31.14
+    }
   },
   "love over gold": {
     "current": 31.14,
@@ -4394,11 +4398,15 @@
     "pending_drop": null
   },
   "tracy chapman talkin about a revolution": {
-    "current": 57.36,
+    "current": 57.43,
     "history": [
       {
         "date": "2026-12-23 14:39:08",
         "price": 57.36
+      },
+      {
+        "date": "2026-12-23 16:18:45",
+        "price": 57.43
       }
     ],
     "pending_drop": null
