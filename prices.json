@@ -5966,7 +5966,7 @@
     "pending_drop": null
   },
   "emergency on planet earth": {
-    "current": 43.4,
+    "current": 45.9,
     "history": [
       {
         "date": "2026-12-22 20:28:41",
@@ -5995,6 +5995,10 @@
       {
         "date": "2026-12-23 04:27:57",
         "price": 43.4
+      },
+      {
+        "date": "2026-12-23 05:28:18",
+        "price": 45.9
       }
     ],
     "pending_drop": null
