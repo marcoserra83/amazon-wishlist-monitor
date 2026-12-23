@@ -5188,7 +5188,7 @@
     }
   },
   "hot fuzz": {
-    "current": 30.12,
+    "current": 30.51,
     "history": [
       {
         "date": "2026-12-21 23:58:20",
@@ -5277,13 +5277,13 @@
       {
         "date": "2026-12-23 07:27:47",
         "price": 34.61
+      },
+      {
+        "date": "2026-12-23 08:58:16",
+        "price": 30.51
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-23 07:47:49",
-      "old_price": 34.61,
-      "new_price": 30.12
-    }
+    "pending_drop": null
   },
   "disco x 180 gr": {
     "current": 24.51,
@@ -7602,7 +7602,7 @@
     }
   },
   "guest star bill evans alone together": {
-    "current": 22.69,
+    "current": 20.7,
     "history": [
       {
         "date": "2026-12-22 20:28:41",
@@ -7641,11 +7641,7 @@
         "price": 27.68
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-23 07:47:49",
-      "old_price": 27.68,
-      "new_price": 22.69
-    }
+    "pending_drop": null
   },
   "fabrizio de andre": {
     "current": 23.76,
