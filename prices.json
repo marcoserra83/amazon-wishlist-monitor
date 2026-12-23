@@ -174,7 +174,7 @@
     }
   },
   "honky chateau gold": {
-    "current": 30.1,
+    "current": 40.18,
     "history": [
       {
         "date": "2026-12-05 10:18:28",
@@ -1302,6 +1302,10 @@
       },
       {
         "date": "2026-12-23 07:47:49",
+        "price": 40.18
+      },
+      {
+        "date": "2026-12-23 09:39:01",
         "price": 40.18
       }
     ],
@@ -6472,7 +6476,7 @@
     }
   },
   "la matematica dei rami": {
-    "current": 27.29,
+    "current": 27.28,
     "history": [
       {
         "date": "2026-12-22 20:28:41",
@@ -6513,13 +6517,13 @@
       {
         "date": "2026-12-23 09:17:53",
         "price": 33.29
+      },
+      {
+        "date": "2026-12-23 09:39:01",
+        "price": 27.28
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-23 09:27:55",
-      "old_price": 33.29,
-      "new_price": 27.29
-    }
+    "pending_drop": null
   },
   "swing in the films of woody allen": {
     "current": 32.1,
