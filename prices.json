@@ -1940,7 +1940,7 @@
     }
   },
   "vauxhall i definitive": {
-    "current": 34.2,
+    "current": 36.43,
     "history": [
       {
         "date": "2026-12-05 07:53:06",
@@ -3037,6 +3037,10 @@
       {
         "date": "2026-12-24 07:09:14",
         "price": 34.2
+      },
+      {
+        "date": "2026-12-24 08:39:21",
+        "price": 36.43
       }
     ],
     "pending_drop": null
@@ -5174,7 +5178,7 @@
     }
   },
   "hot fuzz": {
-    "current": 30.12,
+    "current": 29.49,
     "history": [
       {
         "date": "2026-12-23 14:39:08",
@@ -5255,13 +5259,13 @@
       {
         "date": "2026-12-24 06:48:12",
         "price": 35.98
+      },
+      {
+        "date": "2026-12-24 08:39:21",
+        "price": 29.49
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-24 07:09:14",
-      "old_price": 35.98,
-      "new_price": 30.12
-    }
+    "pending_drop": null
   },
   "disco x 180 gr": {
     "current": 24.51,
