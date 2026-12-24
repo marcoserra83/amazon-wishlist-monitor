@@ -9948,14 +9948,18 @@
     "pending_drop": null
   },
   "camera a sud": {
-    "current": 33.21,
+    "current": 30.55,
     "history": [
       {
         "date": "2026-12-24 11:28:43",
         "price": 33.21
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-24 12:37:57",
+      "old_price": 33.21,
+      "new_price": 30.55
+    }
   },
   "soft parade": {
     "current": 30.89,
