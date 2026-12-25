@@ -6110,7 +6110,7 @@
     "pending_drop": null
   },
   "tracy chapman talkin about a revolution": {
-    "current": 57.6,
+    "current": 51.72,
     "history": [
       {
         "date": "2026-12-23 14:39:08",
@@ -6125,7 +6125,11 @@
         "price": 57.6
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-25 01:09:13",
+      "old_price": 57.6,
+      "new_price": 51.72
+    }
   },
   "fear of music": {
     "current": 33.1,
@@ -7460,7 +7464,7 @@
     "pending_drop": null
   },
   "a funk odyssey": {
-    "current": 34.99,
+    "current": 36.9,
     "history": [
       {
         "date": "2026-12-23 14:39:08",
@@ -7573,6 +7577,10 @@
       {
         "date": "2026-12-25 00:08:37",
         "price": 34.99
+      },
+      {
+        "date": "2026-12-25 01:09:13",
+        "price": 36.9
       }
     ],
     "pending_drop": null
@@ -8050,7 +8058,7 @@
     "pending_drop": null
   },
   "reggatta de blanc": {
-    "current": 35.98,
+    "current": 34.99,
     "history": [
       {
         "date": "2026-12-23 14:39:08",
@@ -8163,6 +8171,10 @@
       {
         "date": "2026-12-25 00:08:37",
         "price": 35.98
+      },
+      {
+        "date": "2026-12-25 01:09:13",
+        "price": 34.99
       }
     ],
     "pending_drop": null
