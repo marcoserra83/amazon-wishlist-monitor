@@ -1,22 +1,4 @@
 {
-  "honky chateau gold": {
-    "current": 30.1,
-    "history": [
-      {
-        "date": "2026-12-25 16:42:35",
-        "price": 30.1
-      },
-      {
-        "date": "2026-12-25 16:58:33",
-        "price": 40.18
-      }
-    ],
-    "pending_drop": {
-      "first_seen": "2026-12-25 17:03:00",
-      "old_price": 40.18,
-      "new_price": 30.1
-    }
-  },
   "fear of the dawn": {
     "current": 37.72,
     "history": [
@@ -27,22 +9,22 @@
     ],
     "pending_drop": null
   },
-  "mainstream": {
-    "current": 27.22,
+  "relax": {
+    "current": 24.71,
     "history": [
       {
-        "date": "2026-12-25 17:23:10",
-        "price": 27.22
+        "date": "2026-12-25 17:33:34",
+        "price": 24.71
       }
     ],
     "pending_drop": null
   },
-  "songs of a lost world": {
-    "current": 31.12,
+  "evergreen e altre canzoni": {
+    "current": 27.22,
     "history": [
       {
-        "date": "2026-12-25 17:23:10",
-        "price": 31.12
+        "date": "2026-12-25 17:33:34",
+        "price": 27.22
       }
     ],
     "pending_drop": null
@@ -57,12 +39,12 @@
     ],
     "pending_drop": null
   },
-  "remain in light": {
-    "current": 23.69,
+  "follow the leader": {
+    "current": 19.11,
     "history": [
       {
-        "date": "2026-12-25 17:23:10",
-        "price": 23.69
+        "date": "2026-12-25 17:33:34",
+        "price": 19.11
       }
     ],
     "pending_drop": null
@@ -77,22 +59,32 @@
     ],
     "pending_drop": null
   },
-  "riot on a empty street": {
-    "current": 52.51,
+  "like clockwork": {
+    "current": 25.16,
     "history": [
       {
-        "date": "2026-12-25 17:12:45",
-        "price": 52.51
+        "date": "2026-12-25 17:33:34",
+        "price": 25.16
       }
     ],
     "pending_drop": null
   },
-  "dynamite": {
-    "current": 28.68,
+  "greatest hits": {
+    "current": 23.76,
     "history": [
       {
-        "date": "2026-12-25 17:23:10",
-        "price": 28.68
+        "date": "2026-12-25 17:33:34",
+        "price": 23.76
+      }
+    ],
+    "pending_drop": null
+  },
+  "octahedron": {
+    "current": 54.03,
+    "history": [
+      {
+        "date": "2026-12-25 17:33:34",
+        "price": 54.03
       }
     ],
     "pending_drop": null
@@ -107,72 +99,72 @@
     ],
     "pending_drop": null
   },
-  "yield": {
-    "current": 21.23,
+  "reggatta de blanc": {
+    "current": 28.66,
     "history": [
       {
-        "date": "2026-12-25 17:23:10",
-        "price": 21.23
+        "date": "2026-12-25 17:33:34",
+        "price": 28.66
       }
     ],
     "pending_drop": null
   },
-  "la matematica dei rami": {
-    "current": 27.3,
+  "tici canzoni urgenti": {
+    "current": 26.97,
     "history": [
       {
-        "date": "2026-12-25 17:23:10",
-        "price": 27.3
+        "date": "2026-12-25 17:33:34",
+        "price": 26.97
       }
     ],
     "pending_drop": null
   },
-  "swing in the films of woody allen": {
-    "current": 32.11,
+  "the queen is dead": {
+    "current": 21.89,
     "history": [
       {
-        "date": "2026-12-25 17:23:10",
-        "price": 32.11
+        "date": "2026-12-25 17:33:34",
+        "price": 21.89
       }
     ],
     "pending_drop": null
   },
-  "morning view": {
-    "current": 38.63,
+  "ixnay on the hombre": {
+    "current": 40.26,
     "history": [
       {
-        "date": "2026-12-25 17:23:10",
-        "price": 38.63
+        "date": "2026-12-25 17:33:34",
+        "price": 40.26
       }
     ],
     "pending_drop": null
   },
-  "vol 3 the subliminal verses violet": {
-    "current": 54.89,
+  "ignition": {
+    "current": 21.15,
     "history": [
       {
-        "date": "2026-12-25 17:12:45",
-        "price": 54.89
+        "date": "2026-12-25 17:33:34",
+        "price": 21.15
       }
     ],
     "pending_drop": null
   },
-  "metallica": {
-    "current": 31.11,
+  "out of time": {
+    "current": 20.79,
     "history": [
       {
-        "date": "2026-12-25 17:23:10",
-        "price": 31.11
+        "date": "2026-12-25 17:33:34",
+        "price": 20.79
       }
     ],
     "pending_drop": null
   },
-  "led zeppelin iv": {
-    "current": 21.23,
+  "reload": {
+    "current": 35.84,
     "history": [
       {
-        "date": "2026-12-25 17:23:10",
-        "price": 21.23
+        "date": "2026-12-25 17:33:34",
+        "price": 35.84
       }
     ],
     "pending_drop": null
@@ -187,6 +179,26 @@
     ],
     "pending_drop": null
   },
+  "load": {
+    "current": 39.3,
+    "history": [
+      {
+        "date": "2026-12-25 17:33:34",
+        "price": 39.3
+      }
+    ],
+    "pending_drop": null
+  },
+  "and justice for all": {
+    "current": 40.32,
+    "history": [
+      {
+        "date": "2026-12-25 17:33:34",
+        "price": 40.32
+      }
+    ],
+    "pending_drop": null
+  },
   "mezzanine": {
     "current": 29.5,
     "history": [
@@ -197,32 +209,42 @@
     ],
     "pending_drop": null
   },
-  "back in": {
-    "current": 19.11,
+  "fabrizio de andre": {
+    "current": 23.76,
     "history": [
       {
-        "date": "2026-12-25 17:12:45",
-        "price": 19.11
+        "date": "2026-12-25 17:33:34",
+        "price": 23.76
       }
     ],
     "pending_drop": null
   },
-  "interpol": {
-    "current": 44.38,
+  "soft parade": {
+    "current": 30.26,
     "history": [
       {
-        "date": "2026-12-25 17:23:10",
-        "price": 44.38
+        "date": "2026-12-25 17:33:34",
+        "price": 30.26
       }
     ],
     "pending_drop": null
   },
-  "the rise and fall of ziggy stardust": {
-    "current": 21.32,
+  "substance": {
+    "current": 39.86,
     "history": [
       {
-        "date": "2026-12-25 17:12:45",
-        "price": 21.32
+        "date": "2026-12-25 17:33:34",
+        "price": 39.86
+      }
+    ],
+    "pending_drop": null
+  },
+  "heroes": {
+    "current": 27.86,
+    "history": [
+      {
+        "date": "2026-12-25 17:33:34",
+        "price": 27.86
       }
     ],
     "pending_drop": null
