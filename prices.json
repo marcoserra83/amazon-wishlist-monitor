@@ -1,4 +1,14 @@
 {
+  "star nero": {
+    "current": 40.95,
+    "history": [
+      {
+        "date": "2026-12-25 18:33:22",
+        "price": 40.95
+      }
+    ],
+    "pending_drop": null
+  },
   "honky chateau gold": {
     "current": 36.72,
     "history": [
@@ -9,12 +19,32 @@
     ],
     "pending_drop": null
   },
-  "entering heaven alive": {
-    "current": 29.13,
+  "honky chateau": {
+    "current": 28.81,
     "history": [
       {
-        "date": "2026-12-25 18:12:54",
-        "price": 29.13
+        "date": "2026-12-25 18:33:22",
+        "price": 28.81
+      }
+    ],
+    "pending_drop": null
+  },
+  "vauxhall i definitive": {
+    "current": 26.75,
+    "history": [
+      {
+        "date": "2026-12-25 18:33:22",
+        "price": 26.75
+      }
+    ],
+    "pending_drop": null
+  },
+  "mainstream": {
+    "current": 33.21,
+    "history": [
+      {
+        "date": "2026-12-25 18:33:22",
+        "price": 33.21
       }
     ],
     "pending_drop": null
@@ -39,16 +69,6 @@
     ],
     "pending_drop": null
   },
-  "un du": {
-    "current": 40.5,
-    "history": [
-      {
-        "date": "2026-12-25 18:12:54",
-        "price": 40.5
-      }
-    ],
-    "pending_drop": null
-  },
   "love over gold": {
     "current": 31.14,
     "history": [
@@ -59,56 +79,52 @@
     ],
     "pending_drop": null
   },
-  "naked": {
-    "current": 28.76,
+  "follow the leader": {
+    "current": 23.31,
     "history": [
       {
-        "date": "2026-12-25 18:12:54",
-        "price": 28.76
+        "date": "2026-12-25 18:33:22",
+        "price": 23.31
       }
     ],
     "pending_drop": null
   },
-  "bleach ed": {
-    "current": 24.75,
+  "up": {
+    "current": 42.95,
     "history": [
       {
-        "date": "2026-12-25 17:42:49",
-        "price": 20.29
-      },
-      {
-        "date": "2026-12-25 17:52:58",
-        "price": 24.75
+        "date": "2026-12-25 18:33:22",
+        "price": 42.95
       }
     ],
     "pending_drop": null
   },
-  "the ballad of darren": {
-    "current": 25.9,
+  "new adventures in hi fi": {
+    "current": 50.46,
     "history": [
       {
-        "date": "2026-12-25 17:52:58",
-        "price": 25.9
+        "date": "2026-12-25 18:33:22",
+        "price": 50.46
       }
     ],
     "pending_drop": null
   },
-  "octahedron": {
-    "current": 54.03,
+  "riot on a empty street": {
+    "current": 55.23,
     "history": [
       {
-        "date": "2026-12-25 17:52:58",
-        "price": 54.03
+        "date": "2026-12-25 18:33:22",
+        "price": 55.23
       }
     ],
     "pending_drop": null
   },
-  "dynamite": {
-    "current": 34.99,
+  "a funk odyssey": {
+    "current": 36.9,
     "history": [
       {
-        "date": "2026-12-25 17:52:58",
-        "price": 34.99
+        "date": "2026-12-25 18:33:22",
+        "price": 36.9
       }
     ],
     "pending_drop": null
@@ -133,12 +149,32 @@
     ],
     "pending_drop": null
   },
-  "ixnay on the hombre": {
-    "current": 49.12,
+  "playing the angel": {
+    "current": 23.6,
     "history": [
       {
-        "date": "2026-12-25 18:12:54",
-        "price": 49.12
+        "date": "2026-12-25 18:33:22",
+        "price": 23.6
+      }
+    ],
+    "pending_drop": null
+  },
+  "tici canzoni urgenti": {
+    "current": 32.9,
+    "history": [
+      {
+        "date": "2026-12-25 18:33:22",
+        "price": 32.9
+      }
+    ],
+    "pending_drop": null
+  },
+  "the queen is dead": {
+    "current": 26.7,
+    "history": [
+      {
+        "date": "2026-12-25 18:33:22",
+        "price": 26.7
       }
     ],
     "pending_drop": null
@@ -153,19 +189,15 @@
     ],
     "pending_drop": null
   },
-  "the beautiful people toronto broadcast 1998 more double vinyl": {
-    "current": 26.1,
+  "money for nothing": {
+    "current": 38.61,
     "history": [
       {
-        "date": "2026-12-25 17:42:49",
-        "price": 35.0
+        "date": "2026-12-25 18:33:22",
+        "price": 38.61
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-25 17:52:58",
-      "old_price": 35.0,
-      "new_price": 26.1
-    }
+    "pending_drop": null
   },
   "light grenades": {
     "current": 47.13,
@@ -173,16 +205,6 @@
       {
         "date": "2026-12-25 18:12:54",
         "price": 47.13
-      }
-    ],
-    "pending_drop": null
-  },
-  "marauder": {
-    "current": 28.42,
-    "history": [
-      {
-        "date": "2026-12-25 18:12:54",
-        "price": 28.42
       }
     ],
     "pending_drop": null
@@ -197,72 +219,82 @@
     ],
     "pending_drop": null
   },
-  "festival session 2 bonus tracks": {
-    "current": 52.42,
+  "our love to admire": {
+    "current": 30.69,
     "history": [
       {
-        "date": "2026-12-25 17:52:58",
-        "price": 52.42
+        "date": "2026-12-25 18:33:22",
+        "price": 30.69
       }
     ],
     "pending_drop": null
   },
-  "kill em all": {
-    "current": 33.95,
+  "led zeppelin iv": {
+    "current": 25.9,
     "history": [
       {
-        "date": "2026-12-25 18:12:54",
-        "price": 33.95
+        "date": "2026-12-25 18:33:22",
+        "price": 25.9
       }
     ],
     "pending_drop": null
   },
-  "master of puppets": {
-    "current": 33.75,
+  "reload": {
+    "current": 43.73,
     "history": [
       {
-        "date": "2026-12-25 17:52:58",
-        "price": 33.75
+        "date": "2026-12-25 18:33:22",
+        "price": 43.73
       }
     ],
     "pending_drop": null
   },
-  "back in": {
-    "current": 23.31,
+  "s m": {
+    "current": 67.02,
     "history": [
       {
-        "date": "2026-12-25 18:12:54",
-        "price": 23.31
+        "date": "2026-12-25 18:33:22",
+        "price": 67.02
       }
     ],
     "pending_drop": null
   },
-  "anime salve": {
-    "current": 27.45,
+  "and justice for all": {
+    "current": 49.19,
     "history": [
       {
-        "date": "2026-12-25 17:52:58",
-        "price": 27.45
+        "date": "2026-12-25 18:33:22",
+        "price": 49.19
       }
     ],
     "pending_drop": null
   },
-  "morrison hotel": {
-    "current": 32.97,
+  "interpol": {
+    "current": 44.38,
     "history": [
       {
-        "date": "2026-12-25 17:52:58",
-        "price": 32.97
+        "date": "2026-12-25 18:33:22",
+        "price": 44.38
       }
     ],
     "pending_drop": null
   },
-  "ghosteen": {
-    "current": 27.92,
+  "rebetiko gymnastas": {
+    "current": 99.99,
     "history": [
       {
-        "date": "2026-12-25 18:12:54",
-        "price": 27.92
+        "date": "2026-12-25 18:33:22",
+        "price": 99.99
+      }
+    ],
+    "pending_drop": null
+  },
+  "the rise and fall of ziggy stardust": {
+    "current": 26.01,
+    "history": [
+      {
+        "date": "2026-12-25 18:33:22",
+        "price": 26.01
       }
     ],
     "pending_drop": null
