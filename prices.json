@@ -1,28 +1,4 @@
 {
-  "vauxhall i definitive": {
-    "current": 26.75,
-    "history": [
-      {
-        "date": "2026-12-25 22:33:02",
-        "price": 30.26
-      }
-    ],
-    "pending_drop": {
-      "first_seen": "2026-12-25 22:43:34",
-      "old_price": 30.26,
-      "new_price": 26.75
-    }
-  },
-  "entering heaven alive": {
-    "current": 29.11,
-    "history": [
-      {
-        "date": "2026-12-25 23:03:27",
-        "price": 29.11
-      }
-    ],
-    "pending_drop": null
-  },
   "evergreen e altre canzoni": {
     "current": 33.21,
     "history": [
@@ -53,42 +29,52 @@
     ],
     "pending_drop": null
   },
-  "disco x 180 gr": {
-    "current": 29.9,
+  "hot fuzz": {
+    "current": 33.03,
     "history": [
       {
-        "date": "2026-12-25 23:03:27",
-        "price": 29.9
+        "date": "2026-12-25 23:12:36",
+        "price": 33.03
       }
     ],
     "pending_drop": null
   },
-  "fear of music": {
-    "current": 33.1,
+  "up": {
+    "current": 42.95,
     "history": [
       {
-        "date": "2026-12-25 23:03:27",
-        "price": 33.1
+        "date": "2026-12-25 23:12:36",
+        "price": 42.95
       }
     ],
     "pending_drop": null
   },
-  "follow the leader": {
-    "current": 23.31,
+  "bleach ed": {
+    "current": 24.75,
     "history": [
       {
-        "date": "2026-12-25 23:03:27",
-        "price": 23.31
+        "date": "2026-12-25 23:12:36",
+        "price": 24.75
       }
     ],
     "pending_drop": null
   },
-  "like clockwork": {
-    "current": 30.69,
+  "the ballad of darren": {
+    "current": 25.9,
     "history": [
       {
-        "date": "2026-12-25 23:03:27",
-        "price": 30.69
+        "date": "2026-12-25 23:12:36",
+        "price": 25.9
+      }
+    ],
+    "pending_drop": null
+  },
+  "greatest hits": {
+    "current": 28.99,
+    "history": [
+      {
+        "date": "2026-12-25 23:12:36",
+        "price": 28.99
       }
     ],
     "pending_drop": null
@@ -103,40 +89,22 @@
     ],
     "pending_drop": null
   },
-  "dynamite": {
-    "current": 34.99,
+  "synkronized": {
+    "current": 25.9,
     "history": [
       {
-        "date": "2026-12-25 23:03:27",
-        "price": 34.99
+        "date": "2026-12-25 23:12:36",
+        "price": 25.9
       }
     ],
     "pending_drop": null
   },
-  "playing the angel": {
-    "current": 23.6,
+  "emergency on planet earth": {
+    "current": 45.9,
     "history": [
       {
-        "date": "2026-12-25 22:18:27",
-        "price": 19.34
-      },
-      {
-        "date": "2026-12-25 22:22:37",
-        "price": 23.6
-      },
-      {
-        "date": "2026-12-25 22:43:34",
-        "price": 23.6
-      }
-    ],
-    "pending_drop": null
-  },
-  "travelling without moving": {
-    "current": 158.0,
-    "history": [
-      {
-        "date": "2026-12-25 22:43:34",
-        "price": 158.0
+        "date": "2026-12-25 23:12:36",
+        "price": 45.9
       }
     ],
     "pending_drop": null
@@ -151,37 +119,15 @@
     ],
     "pending_drop": null
   },
-  "ignition": {
-    "current": 25.8,
+  "morning view": {
+    "current": 32.14,
     "history": [
       {
-        "date": "2026-12-25 23:03:27",
-        "price": 25.8
+        "date": "2026-12-25 23:12:36",
+        "price": 32.14
       }
     ],
     "pending_drop": null
-  },
-  "the beautiful people toronto broadcast 1998 more double vinyl": {
-    "current": 26.1,
-    "history": [
-      {
-        "date": "2026-12-25 22:18:27",
-        "price": 21.39
-      },
-      {
-        "date": "2026-12-25 22:22:37",
-        "price": 26.1
-      },
-      {
-        "date": "2026-12-25 22:33:02",
-        "price": 35.0
-      }
-    ],
-    "pending_drop": {
-      "first_seen": "2026-12-25 22:43:34",
-      "old_price": 35.0,
-      "new_price": 26.1
-    }
   },
   "marauder": {
     "current": 28.42,
@@ -193,70 +139,22 @@
     ],
     "pending_drop": null
   },
-  "out of time": {
-    "current": 25.36,
+  "reload": {
+    "current": 43.73,
     "history": [
       {
-        "date": "2026-12-25 22:43:34",
-        "price": 25.36
+        "date": "2026-12-25 23:12:36",
+        "price": 43.73
       }
     ],
     "pending_drop": null
   },
-  "sleeping with ghosts": {
-    "current": 22.05,
+  "load": {
+    "current": 47.95,
     "history": [
       {
-        "date": "2026-12-25 22:18:27",
-        "price": 18.07
-      },
-      {
-        "date": "2026-12-25 22:22:37",
-        "price": 22.05
-      },
-      {
-        "date": "2026-12-25 22:43:34",
-        "price": 22.05
-      }
-    ],
-    "pending_drop": null
-  },
-  "our love to admire": {
-    "current": 30.69,
-    "history": [
-      {
-        "date": "2026-12-25 23:03:27",
-        "price": 30.69
-      }
-    ],
-    "pending_drop": null
-  },
-  "s m": {
-    "current": 67.02,
-    "history": [
-      {
-        "date": "2026-12-25 23:03:27",
-        "price": 67.02
-      }
-    ],
-    "pending_drop": null
-  },
-  "s m2 box": {
-    "current": 83.9,
-    "history": [
-      {
-        "date": "2026-12-25 23:03:27",
-        "price": 83.9
-      }
-    ],
-    "pending_drop": null
-  },
-  "and justice for all": {
-    "current": 49.19,
-    "history": [
-      {
-        "date": "2026-12-25 23:03:27",
-        "price": 49.19
+        "date": "2026-12-25 23:12:36",
+        "price": 47.95
       }
     ],
     "pending_drop": null
@@ -271,42 +169,22 @@
     ],
     "pending_drop": null
   },
-  "appetite for destruction": {
-    "current": 29.9,
+  "mezzanine": {
+    "current": 35.99,
     "history": [
       {
-        "date": "2026-12-25 23:03:27",
-        "price": 29.9
+        "date": "2026-12-25 23:12:36",
+        "price": 35.99
       }
     ],
     "pending_drop": null
   },
-  "back in": {
-    "current": 23.31,
+  "rebetiko gymnastas": {
+    "current": 99.99,
     "history": [
       {
-        "date": "2026-12-25 23:03:27",
-        "price": 23.31
-      }
-    ],
-    "pending_drop": null
-  },
-  "interpol": {
-    "current": 44.38,
-    "history": [
-      {
-        "date": "2026-12-25 22:43:34",
-        "price": 44.38
-      }
-    ],
-    "pending_drop": null
-  },
-  "morrison hotel": {
-    "current": 32.97,
-    "history": [
-      {
-        "date": "2026-12-25 22:43:34",
-        "price": 32.97
+        "date": "2026-12-25 23:12:36",
+        "price": 99.99
       }
     ],
     "pending_drop": null
