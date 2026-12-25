@@ -1,20 +1,60 @@
 {
-  "fear of the dawn": {
-    "current": 37.72,
+  "star nero": {
+    "current": 33.57,
     "history": [
       {
-        "date": "2026-12-25 17:23:10",
-        "price": 37.72
+        "date": "2026-12-25 17:42:49",
+        "price": 33.57
       }
     ],
     "pending_drop": null
   },
-  "relax": {
-    "current": 24.71,
+  "honky chateau gold": {
+    "current": 30.1,
     "history": [
       {
-        "date": "2026-12-25 17:33:34",
-        "price": 24.71
+        "date": "2026-12-25 17:42:49",
+        "price": 30.1
+      }
+    ],
+    "pending_drop": null
+  },
+  "honky chateau": {
+    "current": 35.84,
+    "history": [
+      {
+        "date": "2026-12-25 17:42:49",
+        "price": 35.84
+      }
+    ],
+    "pending_drop": null
+  },
+  "l ornamento delle cose secondarie nero": {
+    "current": 26.22,
+    "history": [
+      {
+        "date": "2026-12-25 17:42:49",
+        "price": 26.22
+      }
+    ],
+    "pending_drop": null
+  },
+  "vauxhall i definitive": {
+    "current": 30.26,
+    "history": [
+      {
+        "date": "2026-12-25 17:42:49",
+        "price": 30.26
+      }
+    ],
+    "pending_drop": null
+  },
+  "mainstream": {
+    "current": 27.22,
+    "history": [
+      {
+        "date": "2026-12-25 17:42:49",
+        "price": 27.22
       }
     ],
     "pending_drop": null
@@ -29,6 +69,56 @@
     ],
     "pending_drop": null
   },
+  "amputechture": {
+    "current": 35.2,
+    "history": [
+      {
+        "date": "2026-12-25 17:42:49",
+        "price": 35.2
+      }
+    ],
+    "pending_drop": null
+  },
+  "songs of a lost world": {
+    "current": 31.12,
+    "history": [
+      {
+        "date": "2026-12-25 17:42:49",
+        "price": 31.12
+      }
+    ],
+    "pending_drop": null
+  },
+  "hot fuzz": {
+    "current": 27.07,
+    "history": [
+      {
+        "date": "2026-12-25 17:42:49",
+        "price": 27.07
+      }
+    ],
+    "pending_drop": null
+  },
+  "disco x 180 gr": {
+    "current": 24.51,
+    "history": [
+      {
+        "date": "2026-12-25 17:42:49",
+        "price": 24.51
+      }
+    ],
+    "pending_drop": null
+  },
+  "tracy chapman talkin about a revolution": {
+    "current": 49.32,
+    "history": [
+      {
+        "date": "2026-12-25 17:42:49",
+        "price": 49.32
+      }
+    ],
+    "pending_drop": null
+  },
   "naked": {
     "current": 39.99,
     "history": [
@@ -39,92 +129,62 @@
     ],
     "pending_drop": null
   },
-  "follow the leader": {
-    "current": 19.11,
+  "remain in light": {
+    "current": 23.69,
     "history": [
       {
-        "date": "2026-12-25 17:33:34",
-        "price": 19.11
+        "date": "2026-12-25 17:42:49",
+        "price": 23.69
       }
     ],
     "pending_drop": null
   },
-  "new adventures in hi fi": {
-    "current": 50.46,
+  "riot on a empty street": {
+    "current": 52.51,
     "history": [
       {
-        "date": "2026-12-25 17:23:10",
-        "price": 50.46
+        "date": "2026-12-25 17:42:49",
+        "price": 52.51
       }
     ],
     "pending_drop": null
   },
-  "like clockwork": {
-    "current": 25.16,
+  "bleach ed": {
+    "current": 20.29,
     "history": [
       {
-        "date": "2026-12-25 17:33:34",
-        "price": 25.16
+        "date": "2026-12-25 17:42:49",
+        "price": 20.29
       }
     ],
     "pending_drop": null
   },
-  "greatest hits": {
-    "current": 23.76,
+  "synkronized": {
+    "current": 21.23,
     "history": [
       {
-        "date": "2026-12-25 17:33:34",
-        "price": 23.76
+        "date": "2026-12-25 17:42:49",
+        "price": 21.23
       }
     ],
     "pending_drop": null
   },
-  "octahedron": {
-    "current": 54.03,
+  "la matematica dei rami": {
+    "current": 27.3,
     "history": [
       {
-        "date": "2026-12-25 17:33:34",
-        "price": 54.03
+        "date": "2026-12-25 17:42:49",
+        "price": 27.3
       }
     ],
     "pending_drop": null
   },
-  "emergency on planet earth": {
-    "current": 37.62,
+  "swing in the films of woody allen": {
+    "current": 32.11,
     "history": [
       {
-        "date": "2026-12-25 17:23:10",
-        "price": 37.62
-      }
-    ],
-    "pending_drop": null
-  },
-  "reggatta de blanc": {
-    "current": 28.66,
-    "history": [
-      {
-        "date": "2026-12-25 17:33:34",
-        "price": 28.66
-      }
-    ],
-    "pending_drop": null
-  },
-  "tici canzoni urgenti": {
-    "current": 26.97,
-    "history": [
-      {
-        "date": "2026-12-25 17:33:34",
-        "price": 26.97
-      }
-    ],
-    "pending_drop": null
-  },
-  "the queen is dead": {
-    "current": 21.89,
-    "history": [
-      {
-        "date": "2026-12-25 17:33:34",
-        "price": 21.89
+        "date": "2026-12-25 17:42:49",
+        "price": 32.11
       }
     ],
     "pending_drop": null
@@ -139,62 +199,32 @@
     ],
     "pending_drop": null
   },
-  "ignition": {
-    "current": 21.15,
+  "money for nothing": {
+    "current": 31.65,
     "history": [
       {
-        "date": "2026-12-25 17:33:34",
-        "price": 21.15
+        "date": "2026-12-25 17:42:49",
+        "price": 31.65
       }
     ],
     "pending_drop": null
   },
-  "out of time": {
-    "current": 20.79,
+  "the beautiful people toronto broadcast 1998 more double vinyl": {
+    "current": 35.0,
     "history": [
       {
-        "date": "2026-12-25 17:33:34",
-        "price": 20.79
+        "date": "2026-12-25 17:42:49",
+        "price": 35.0
       }
     ],
     "pending_drop": null
   },
-  "reload": {
-    "current": 35.84,
+  "our love to admire": {
+    "current": 25.16,
     "history": [
       {
-        "date": "2026-12-25 17:33:34",
-        "price": 35.84
-      }
-    ],
-    "pending_drop": null
-  },
-  "s m": {
-    "current": 66.99,
-    "history": [
-      {
-        "date": "2026-12-25 17:23:10",
-        "price": 66.99
-      }
-    ],
-    "pending_drop": null
-  },
-  "load": {
-    "current": 39.3,
-    "history": [
-      {
-        "date": "2026-12-25 17:33:34",
-        "price": 39.3
-      }
-    ],
-    "pending_drop": null
-  },
-  "and justice for all": {
-    "current": 40.32,
-    "history": [
-      {
-        "date": "2026-12-25 17:33:34",
-        "price": 40.32
+        "date": "2026-12-25 17:42:49",
+        "price": 25.16
       }
     ],
     "pending_drop": null
@@ -209,22 +239,32 @@
     ],
     "pending_drop": null
   },
+  "appetite for destruction": {
+    "current": 24.51,
+    "history": [
+      {
+        "date": "2026-12-25 17:42:49",
+        "price": 24.51
+      }
+    ],
+    "pending_drop": null
+  },
+  "back in": {
+    "current": 19.11,
+    "history": [
+      {
+        "date": "2026-12-25 17:42:49",
+        "price": 19.11
+      }
+    ],
+    "pending_drop": null
+  },
   "fabrizio de andre": {
     "current": 23.76,
     "history": [
       {
         "date": "2026-12-25 17:33:34",
         "price": 23.76
-      }
-    ],
-    "pending_drop": null
-  },
-  "soft parade": {
-    "current": 30.26,
-    "history": [
-      {
-        "date": "2026-12-25 17:33:34",
-        "price": 30.26
       }
     ],
     "pending_drop": null
@@ -245,6 +285,16 @@
       {
         "date": "2026-12-25 17:33:34",
         "price": 27.86
+      }
+    ],
+    "pending_drop": null
+  },
+  "the rise and fall of ziggy stardust": {
+    "current": 21.32,
+    "history": [
+      {
+        "date": "2026-12-25 17:42:49",
+        "price": 21.32
       }
     ],
     "pending_drop": null
