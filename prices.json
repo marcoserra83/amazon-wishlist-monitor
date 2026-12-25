@@ -1,40 +1,60 @@
 {
-  "honky chateau": {
-    "current": 35.84,
+  "honky chateau gold": {
+    "current": 30.1,
     "history": [
       {
-        "date": "2026-12-25 16:32:37",
-        "price": 35.84
+        "date": "2026-12-25 16:42:35",
+        "price": 30.1
       }
     ],
     "pending_drop": null
   },
-  "relax": {
-    "current": 24.71,
+  "un du": {
+    "current": 33.2,
     "history": [
       {
-        "date": "2026-12-25 16:22:45",
-        "price": 24.71
+        "date": "2026-12-25 16:42:35",
+        "price": 33.2
       }
     ],
     "pending_drop": null
   },
-  "evergreen e altre canzoni": {
-    "current": 27.22,
+  "tracy chapman talkin about a revolution": {
+    "current": 49.32,
     "history": [
       {
-        "date": "2026-12-25 16:32:37",
-        "price": 27.22
+        "date": "2026-12-25 16:42:35",
+        "price": 49.32
       }
     ],
     "pending_drop": null
   },
-  "the ballad of darren": {
-    "current": 21.23,
+  "naked": {
+    "current": 39.99,
     "history": [
       {
-        "date": "2026-12-25 16:32:37",
-        "price": 21.23
+        "date": "2026-12-25 16:42:35",
+        "price": 39.99
+      }
+    ],
+    "pending_drop": null
+  },
+  "like clockwork": {
+    "current": 25.16,
+    "history": [
+      {
+        "date": "2026-12-25 16:42:35",
+        "price": 25.16
+      }
+    ],
+    "pending_drop": null
+  },
+  "greatest hits": {
+    "current": 23.76,
+    "history": [
+      {
+        "date": "2026-12-25 16:42:35",
+        "price": 23.76
       }
     ],
     "pending_drop": null
@@ -69,12 +89,22 @@
     ],
     "pending_drop": null
   },
-  "mezzanine": {
-    "current": 29.5,
+  "reload": {
+    "current": 35.84,
     "history": [
       {
-        "date": "2026-12-25 16:32:37",
-        "price": 29.5
+        "date": "2026-12-25 16:42:35",
+        "price": 35.84
+      }
+    ],
+    "pending_drop": null
+  },
+  "kill em all": {
+    "current": 27.83,
+    "history": [
+      {
+        "date": "2026-12-25 16:42:35",
+        "price": 27.83
       }
     ],
     "pending_drop": null
@@ -89,22 +119,52 @@
     ],
     "pending_drop": null
   },
-  "fabrizio de andre": {
-    "current": 23.76,
+  "guest star bill evans alone together": {
+    "current": 20.7,
     "history": [
       {
-        "date": "2026-12-25 16:32:37",
-        "price": 23.76
+        "date": "2026-12-25 16:42:35",
+        "price": 20.7
       }
     ],
     "pending_drop": null
   },
-  "interpol": {
-    "current": 44.38,
+  "soft parade": {
+    "current": 30.26,
     "history": [
       {
-        "date": "2026-12-25 16:32:37",
-        "price": 44.38
+        "date": "2026-12-25 16:42:35",
+        "price": 30.26
+      }
+    ],
+    "pending_drop": null
+  },
+  "morrison hotel": {
+    "current": 37.91,
+    "history": [
+      {
+        "date": "2026-12-25 16:42:35",
+        "price": 37.91
+      }
+    ],
+    "pending_drop": null
+  },
+  "ghosteen": {
+    "current": 22.89,
+    "history": [
+      {
+        "date": "2026-12-25 16:42:35",
+        "price": 22.89
+      }
+    ],
+    "pending_drop": null
+  },
+  "the rise and fall of ziggy stardust": {
+    "current": 21.32,
+    "history": [
+      {
+        "date": "2026-12-25 16:42:35",
+        "price": 21.32
       }
     ],
     "pending_drop": null
