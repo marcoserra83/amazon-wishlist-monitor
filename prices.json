@@ -4060,7 +4060,7 @@
     "pending_drop": null
   },
   "entering heaven alive": {
-    "current": 28.95,
+    "current": 29.13,
     "history": [
       {
         "date": "2026-12-20 19:09:00",
@@ -4073,6 +4073,10 @@
       {
         "date": "2026-12-22 17:38:57",
         "price": 28.95
+      },
+      {
+        "date": "2026-12-25 04:48:24",
+        "price": 29.13
       }
     ],
     "pending_drop": null
