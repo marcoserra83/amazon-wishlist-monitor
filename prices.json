@@ -8532,7 +8532,7 @@
     "pending_drop": null
   },
   "swing in the films of woody allen": {
-    "current": 32.13,
+    "current": 32.11,
     "history": [
       {
         "date": "2026-12-23 14:39:08",
@@ -8649,6 +8649,10 @@
       {
         "date": "2026-12-25 02:09:23",
         "price": 32.13
+      },
+      {
+        "date": "2026-12-25 02:48:48",
+        "price": 32.11
       }
     ],
     "pending_drop": null
