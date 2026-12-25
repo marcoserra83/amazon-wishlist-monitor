@@ -1584,7 +1584,7 @@
     "pending_drop": null
   },
   "honky chateau": {
-    "current": 49.64,
+    "current": 49.63,
     "history": [
       {
         "date": "2026-12-20 19:09:00",
@@ -1893,6 +1893,10 @@
       {
         "date": "2026-12-25 11:18:55",
         "price": 49.64
+      },
+      {
+        "date": "2026-12-25 11:58:44",
+        "price": 49.63
       }
     ],
     "pending_drop": null
