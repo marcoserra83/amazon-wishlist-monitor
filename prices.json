@@ -8408,7 +8408,7 @@
     }
   },
   "reggatta de blanc": {
-    "current": 28.68,
+    "current": 28.66,
     "history": [
       {
         "date": "2026-12-23 14:39:08",
@@ -8533,13 +8533,13 @@
       {
         "date": "2026-12-25 03:08:20",
         "price": 34.99
+      },
+      {
+        "date": "2026-12-25 06:39:14",
+        "price": 28.66
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-25 03:18:05",
-      "old_price": 34.99,
-      "new_price": 28.68
-    }
+    "pending_drop": null
   },
   "la matematica dei rami": {
     "current": 27.3,
