@@ -7951,6 +7951,16 @@
       "new_price": 23.76
     }
   },
+  "octahedron": {
+    "current": 54.03,
+    "history": [
+      {
+        "date": "2026-12-25 12:58:33",
+        "price": 54.03
+      }
+    ],
+    "pending_drop": null
+  },
   "dynamite": {
     "current": 28.68,
     "history": [
