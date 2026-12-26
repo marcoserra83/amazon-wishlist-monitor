@@ -1208,5 +1208,215 @@
       "old_price": 37.95,
       "new_price": 31.11
     }
+  },
+  "led zeppelin iv": {
+    "current": 21.23,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 21.23
+      }
+    ],
+    "pending_drop": null
+  },
+  "led zeppelin iii": {
+    "current": 29.1,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 29.1
+      }
+    ],
+    "pending_drop": null
+  },
+  "reload": {
+    "current": 35.84,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 35.84
+      }
+    ],
+    "pending_drop": null
+  },
+  "s m": {
+    "current": 54.69,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 54.69
+      }
+    ],
+    "pending_drop": null
+  },
+  "kill em all": {
+    "current": 27.83,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 27.83
+      }
+    ],
+    "pending_drop": null
+  },
+  "s m2 box": {
+    "current": 68.77,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 68.77
+      }
+    ],
+    "pending_drop": null
+  },
+  "load": {
+    "current": 39.3,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 39.3
+      }
+    ],
+    "pending_drop": null
+  },
+  "and justice for all": {
+    "current": 40.32,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 40.32
+      }
+    ],
+    "pending_drop": null
+  },
+  "master of puppets": {
+    "current": 29.4,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 29.4
+      }
+    ],
+    "pending_drop": null
+  },
+  "mezzanine": {
+    "current": 29.5,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 29.5
+      }
+    ],
+    "pending_drop": null
+  },
+  "appetite for destruction": {
+    "current": 24.51,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 24.51
+      }
+    ],
+    "pending_drop": null
+  },
+  "back in": {
+    "current": 19.11,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 19.11
+      }
+    ],
+    "pending_drop": null
+  },
+  "guest star bill evans alone together": {
+    "current": 20.54,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 20.54
+      }
+    ],
+    "pending_drop": null
+  },
+  "fabrizio de andre": {
+    "current": 23.76,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 23.76
+      }
+    ],
+    "pending_drop": null
+  },
+  "interpol": {
+    "current": 44.38,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 44.38
+      }
+    ],
+    "pending_drop": null
+  },
+  "soft parade": {
+    "current": 34.79,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 34.79
+      }
+    ],
+    "pending_drop": null
+  },
+  "morrison hotel": {
+    "current": 37.91,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 37.91
+      }
+    ],
+    "pending_drop": null
+  },
+  "ghosteen": {
+    "current": 22.89,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 22.89
+      }
+    ],
+    "pending_drop": null
+  },
+  "substance": {
+    "current": 39.84,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 39.84
+      }
+    ],
+    "pending_drop": null
+  },
+  "heroes": {
+    "current": 27.86,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 27.86
+      }
+    ],
+    "pending_drop": null
+  },
+  "the rise and fall of ziggy stardust": {
+    "current": 21.32,
+    "history": [
+      {
+        "date": "2026-12-26 19:18:17",
+        "price": 21.32
+      }
+    ],
+    "pending_drop": null
   }
 }
