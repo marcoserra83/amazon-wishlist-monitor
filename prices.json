@@ -1,30 +1,30 @@
 {
-  "honky chateau": {
-    "current": 35.84,
+  "star nero": {
+    "current": 33.57,
     "history": [
       {
-        "date": "2026-12-26 04:03:10",
-        "price": 35.84
+        "date": "2026-12-26 04:13:44",
+        "price": 33.57
       }
     ],
     "pending_drop": null
   },
-  "l ornamento delle cose secondarie nero": {
-    "current": 26.22,
+  "fear of the dawn": {
+    "current": 37.72,
     "history": [
       {
-        "date": "2026-12-26 04:03:10",
-        "price": 26.22
+        "date": "2026-12-26 04:13:44",
+        "price": 37.72
       }
     ],
     "pending_drop": null
   },
-  "cosa faremo da grandi": {
-    "current": 26.22,
+  "mainstream": {
+    "current": 27.22,
     "history": [
       {
-        "date": "2026-12-26 03:43:30",
-        "price": 26.22
+        "date": "2026-12-26 04:13:44",
+        "price": 27.22
       }
     ],
     "pending_drop": null
@@ -39,12 +39,82 @@
     ],
     "pending_drop": null
   },
+  "adore": {
+    "current": 39.3,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 39.3
+      }
+    ],
+    "pending_drop": null
+  },
+  "un du": {
+    "current": 33.2,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 33.2
+      }
+    ],
+    "pending_drop": null
+  },
+  "hot fuzz": {
+    "current": 27.07,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 27.07
+      }
+    ],
+    "pending_drop": null
+  },
+  "disco x 180 gr": {
+    "current": 24.51,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 24.51
+      }
+    ],
+    "pending_drop": null
+  },
+  "fear of music": {
+    "current": 27.13,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 27.13
+      }
+    ],
+    "pending_drop": null
+  },
+  "naked": {
+    "current": 39.99,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 39.99
+      }
+    ],
+    "pending_drop": null
+  },
   "remain in light": {
     "current": 23.69,
     "history": [
       {
         "date": "2026-12-26 03:52:52",
         "price": 23.69
+      }
+    ],
+    "pending_drop": null
+  },
+  "follow the leader": {
+    "current": 19.11,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 19.11
       }
     ],
     "pending_drop": null
@@ -59,12 +129,32 @@
     ],
     "pending_drop": null
   },
-  "greatest hits": {
-    "current": 23.76,
+  "bleach ed": {
+    "current": 20.29,
     "history": [
       {
-        "date": "2026-12-26 04:03:10",
-        "price": 23.76
+        "date": "2026-12-26 04:13:44",
+        "price": 20.29
+      }
+    ],
+    "pending_drop": null
+  },
+  "the ballad of darren": {
+    "current": 21.23,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 21.23
+      }
+    ],
+    "pending_drop": null
+  },
+  "octahedron": {
+    "current": 54.03,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 54.03
       }
     ],
     "pending_drop": null
@@ -79,12 +169,22 @@
     ],
     "pending_drop": null
   },
-  "emergency on planet earth": {
-    "current": 37.62,
+  "yield": {
+    "current": 21.23,
     "history": [
       {
-        "date": "2026-12-26 04:03:10",
-        "price": 37.62
+        "date": "2026-12-26 04:13:44",
+        "price": 21.23
+      }
+    ],
+    "pending_drop": null
+  },
+  "reggatta de blanc": {
+    "current": 27.07,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 27.07
       }
     ],
     "pending_drop": null
@@ -109,12 +209,12 @@
     ],
     "pending_drop": null
   },
-  "money for nothing": {
-    "current": 31.65,
+  "hatful of hollow": {
+    "current": 21.23,
     "history": [
       {
-        "date": "2026-12-26 04:03:10",
-        "price": 31.65
+        "date": "2026-12-26 04:13:44",
+        "price": 21.23
       }
     ],
     "pending_drop": null
@@ -139,6 +239,36 @@
     ],
     "pending_drop": null
   },
+  "light grenades": {
+    "current": 38.63,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 38.63
+      }
+    ],
+    "pending_drop": null
+  },
+  "morning view": {
+    "current": 38.63,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 38.63
+      }
+    ],
+    "pending_drop": null
+  },
+  "vol 3 the subliminal verses violet": {
+    "current": 54.89,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 54.89
+      }
+    ],
+    "pending_drop": null
+  },
   "star": {
     "current": 145.99,
     "history": [
@@ -159,16 +289,6 @@
     ],
     "pending_drop": null
   },
-  "sleeping with ghosts": {
-    "current": 18.07,
-    "history": [
-      {
-        "date": "2026-12-26 04:03:10",
-        "price": 18.07
-      }
-    ],
-    "pending_drop": null
-  },
   "led zeppelin iii": {
     "current": 29.1,
     "history": [
@@ -179,22 +299,52 @@
     ],
     "pending_drop": null
   },
-  "reload": {
-    "current": 35.84,
+  "s m": {
+    "current": 66.99,
     "history": [
       {
-        "date": "2026-12-26 04:03:10",
-        "price": 35.84
+        "date": "2026-12-26 04:13:44",
+        "price": 66.99
       }
     ],
     "pending_drop": null
   },
-  "mezzanine": {
-    "current": 29.5,
+  "kill em all": {
+    "current": 27.83,
     "history": [
       {
-        "date": "2026-12-26 04:03:10",
-        "price": 29.5
+        "date": "2026-12-26 04:13:44",
+        "price": 27.83
+      }
+    ],
+    "pending_drop": null
+  },
+  "s m2 box": {
+    "current": 68.77,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 68.77
+      }
+    ],
+    "pending_drop": null
+  },
+  "load": {
+    "current": 39.3,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 39.3
+      }
+    ],
+    "pending_drop": null
+  },
+  "master of puppets": {
+    "current": 29.4,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 29.4
       }
     ],
     "pending_drop": null
@@ -209,12 +359,32 @@
     ],
     "pending_drop": null
   },
+  "guest star bill evans alone together": {
+    "current": 20.7,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 20.7
+      }
+    ],
+    "pending_drop": null
+  },
   "fabrizio de andre": {
     "current": 23.76,
     "history": [
       {
         "date": "2026-12-26 04:03:10",
         "price": 23.76
+      }
+    ],
+    "pending_drop": null
+  },
+  "morrison hotel": {
+    "current": 37.91,
+    "history": [
+      {
+        "date": "2026-12-26 04:13:44",
+        "price": 37.91
       }
     ],
     "pending_drop": null
@@ -235,16 +405,6 @@
       {
         "date": "2026-12-26 04:03:10",
         "price": 39.86
-      }
-    ],
-    "pending_drop": null
-  },
-  "heroes": {
-    "current": 27.86,
-    "history": [
-      {
-        "date": "2026-12-26 04:03:10",
-        "price": 27.86
       }
     ],
     "pending_drop": null
