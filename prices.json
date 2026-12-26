@@ -1,208 +1,230 @@
 {
-  "resta vile maschio dove vai": {
-    "current": 40.0,
+  "relax": {
+    "current": 24.71,
     "history": [
       {
-        "date": "2026-12-26 14:04:09",
-        "price": 40.0
+        "date": "2026-12-26 15:42:59",
+        "price": 24.71
       }
     ],
     "pending_drop": null
   },
-  "amputechture": {
-    "current": 42.95,
+  "evergreen e altre canzoni": {
+    "current": 27.22,
     "history": [
       {
-        "date": "2026-12-26 14:04:09",
-        "price": 42.95
+        "date": "2026-12-26 15:42:59",
+        "price": 27.22
       }
     ],
     "pending_drop": null
   },
-  "un du": {
-    "current": 40.5,
+  "hot fuzz": {
+    "current": 27.07,
     "history": [
       {
-        "date": "2026-12-26 14:38:09",
-        "price": 40.5
+        "date": "2026-12-26 15:42:59",
+        "price": 27.07
+      }
+    ],
+    "pending_drop": null
+  },
+  "disco x 180 gr": {
+    "current": 24.51,
+    "history": [
+      {
+        "date": "2026-12-26 15:42:59",
+        "price": 24.51
+      }
+    ],
+    "pending_drop": null
+  },
+  "fear of music": {
+    "current": 27.13,
+    "history": [
+      {
+        "date": "2026-12-26 15:42:59",
+        "price": 27.13
       }
     ],
     "pending_drop": null
   },
   "naked": {
-    "current": 28.76,
+    "current": 39.99,
     "history": [
       {
         "date": "2026-12-26 14:38:09",
         "price": 28.76
+      },
+      {
+        "date": "2026-12-26 15:42:59",
+        "price": 39.99
       }
     ],
     "pending_drop": null
   },
   "up": {
-    "current": 42.95,
+    "current": 35.2,
     "history": [
       {
         "date": "2026-12-26 14:38:09",
         "price": 42.95
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-26 15:42:59",
+      "old_price": 42.95,
+      "new_price": 35.2
+    }
   },
-  "riot on a empty street": {
-    "current": 54.63,
+  "the ballad of darren": {
+    "current": 21.23,
     "history": [
       {
-        "date": "2026-12-26 14:38:09",
-        "price": 54.63
+        "date": "2026-12-26 15:42:59",
+        "price": 21.23
       }
     ],
     "pending_drop": null
   },
-  "like clockwork": {
-    "current": 30.69,
+  "octahedron": {
+    "current": 54.03,
     "history": [
       {
-        "date": "2026-12-26 12:38:08",
-        "price": 30.69
-      },
-      {
-        "date": "2026-12-26 14:04:09",
-        "price": 30.69
+        "date": "2026-12-26 15:42:59",
+        "price": 54.03
       }
     ],
     "pending_drop": null
   },
-  "bleach ed": {
-    "current": 24.75,
+  "synkronized": {
+    "current": 21.23,
     "history": [
       {
-        "date": "2026-12-26 14:23:28",
-        "price": 24.75
+        "date": "2026-12-26 15:42:59",
+        "price": 21.23
       }
     ],
     "pending_drop": null
   },
-  "la matematica dei rami": {
-    "current": 17.06,
+  "money for nothing": {
+    "current": 31.65,
     "history": [
       {
-        "date": "2026-12-26 14:38:09",
-        "price": 17.06
+        "date": "2026-12-26 15:42:59",
+        "price": 31.65
       }
     ],
     "pending_drop": null
   },
-  "the queen is dead": {
-    "current": 26.7,
+  "good bye lenin": {
+    "current": 29.43,
     "history": [
       {
-        "date": "2026-12-26 14:38:09",
-        "price": 26.7
+        "date": "2026-12-26 15:42:59",
+        "price": 29.43
       }
     ],
     "pending_drop": null
   },
-  "ixnay on the hombre": {
-    "current": 49.12,
+  "the beautiful people toronto broadcast 1998 more double vinyl": {
+    "current": 35.0,
     "history": [
       {
-        "date": "2026-12-26 14:38:09",
-        "price": 49.12
+        "date": "2026-12-26 15:42:59",
+        "price": 35.0
       }
     ],
     "pending_drop": null
   },
   "morning view": {
-    "current": 32.14,
+    "current": 38.63,
     "history": [
       {
         "date": "2026-12-26 14:23:28",
         "price": 32.14
-      }
-    ],
-    "pending_drop": null
-  },
-  "metallica": {
-    "current": 37.95,
-    "history": [
-      {
-        "date": "2026-12-26 12:58:25",
-        "price": 31.11
       },
       {
-        "date": "2026-12-26 14:04:09",
-        "price": 37.95
+        "date": "2026-12-26 15:42:59",
+        "price": 38.63
       }
     ],
     "pending_drop": null
   },
-  "led zeppelin iv": {
-    "current": 25.9,
+  "sleeping with ghosts": {
+    "current": 18.07,
     "history": [
       {
-        "date": "2026-12-26 14:38:09",
-        "price": 25.9
-      }
-    ],
-    "pending_drop": null
-  },
-  "reload": {
-    "current": 43.73,
-    "history": [
-      {
-        "date": "2026-12-26 14:38:09",
-        "price": 43.73
+        "date": "2026-12-26 15:42:59",
+        "price": 18.07
       }
     ],
     "pending_drop": null
   },
   "load": {
-    "current": 47.95,
+    "current": 39.3,
     "history": [
       {
         "date": "2026-12-26 14:38:09",
         "price": 47.95
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-26 15:42:59",
+      "old_price": 47.95,
+      "new_price": 39.3
+    }
   },
   "and justice for all": {
-    "current": 49.19,
+    "current": 40.32,
     "history": [
       {
         "date": "2026-12-26 14:38:09",
         "price": 49.19
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-26 15:42:59",
+      "old_price": 49.19,
+      "new_price": 40.32
+    }
   },
-  "back in": {
-    "current": 23.31,
+  "fabrizio de andre": {
+    "current": 23.76,
     "history": [
       {
-        "date": "2026-12-26 14:38:09",
-        "price": 23.31
+        "date": "2026-12-26 15:42:59",
+        "price": 23.76
       }
     ],
     "pending_drop": null
   },
-  "anime salve": {
-    "current": 27.45,
+  "soft parade": {
+    "current": 34.79,
     "history": [
       {
-        "date": "2026-12-26 14:04:09",
-        "price": 27.45
+        "date": "2026-12-26 15:42:59",
+        "price": 34.79
       }
     ],
     "pending_drop": null
   },
-  "rebetiko gymnastas": {
-    "current": 99.99,
+  "substance": {
+    "current": 39.84,
     "history": [
       {
-        "date": "2026-12-26 14:04:09",
-        "price": 99.99
+        "date": "2026-12-26 15:42:59",
+        "price": 39.84
+      }
+    ],
+    "pending_drop": null
+  },
+  "the rise and fall of ziggy stardust": {
+    "current": 21.32,
+    "history": [
+      {
+        "date": "2026-12-26 15:42:59",
+        "price": 21.32
       }
     ],
     "pending_drop": null
