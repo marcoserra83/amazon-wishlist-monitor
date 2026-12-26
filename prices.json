@@ -1,4 +1,14 @@
 {
+  "star nero": {
+    "current": 33.57,
+    "history": [
+      {
+        "date": "2026-12-26 12:03:14",
+        "price": 33.57
+      }
+    ],
+    "pending_drop": null
+  },
   "honky chateau gold": {
     "current": 30.1,
     "history": [
@@ -37,72 +47,12 @@
     ],
     "pending_drop": null
   },
-  "vauxhall i definitive": {
-    "current": 30.26,
+  "follow the leader": {
+    "current": 19.11,
     "history": [
       {
-        "date": "2026-12-26 11:52:51",
-        "price": 30.26
-      }
-    ],
-    "pending_drop": null
-  },
-  "entering heaven alive": {
-    "current": 29.11,
-    "history": [
-      {
-        "date": "2026-12-26 11:52:51",
-        "price": 29.11
-      }
-    ],
-    "pending_drop": null
-  },
-  "relax": {
-    "current": 24.71,
-    "history": [
-      {
-        "date": "2026-12-26 11:52:51",
-        "price": 24.71
-      }
-    ],
-    "pending_drop": null
-  },
-  "evergreen e altre canzoni": {
-    "current": 27.22,
-    "history": [
-      {
-        "date": "2026-12-26 11:43:03",
-        "price": 27.22
-      }
-    ],
-    "pending_drop": null
-  },
-  "adore": {
-    "current": 39.3,
-    "history": [
-      {
-        "date": "2026-12-26 11:52:51",
-        "price": 39.3
-      }
-    ],
-    "pending_drop": null
-  },
-  "songs of a lost world": {
-    "current": 31.12,
-    "history": [
-      {
-        "date": "2026-12-26 11:52:51",
-        "price": 31.12
-      }
-    ],
-    "pending_drop": null
-  },
-  "un du": {
-    "current": 33.2,
-    "history": [
-      {
-        "date": "2026-12-26 11:52:51",
-        "price": 33.2
+        "date": "2026-12-26 12:03:14",
+        "price": 19.11
       }
     ],
     "pending_drop": null
@@ -117,32 +67,22 @@
     ],
     "pending_drop": null
   },
-  "like clockwork": {
-    "current": 25.16,
+  "blood sugar sex magik": {
+    "current": 31.65,
     "history": [
       {
-        "date": "2026-12-26 11:43:03",
-        "price": 25.16
+        "date": "2026-12-26 12:03:14",
+        "price": 31.65
       }
     ],
     "pending_drop": null
   },
-  "the ballad of darren": {
-    "current": 21.23,
+  "a funk odyssey": {
+    "current": 30.25,
     "history": [
       {
-        "date": "2026-12-26 11:52:51",
-        "price": 21.23
-      }
-    ],
-    "pending_drop": null
-  },
-  "synkronized": {
-    "current": 21.23,
-    "history": [
-      {
-        "date": "2026-12-26 11:43:03",
-        "price": 21.23
+        "date": "2026-12-26 12:03:14",
+        "price": 30.25
       }
     ],
     "pending_drop": null
@@ -177,6 +117,16 @@
     ],
     "pending_drop": null
   },
+  "hatful of hollow": {
+    "current": 21.23,
+    "history": [
+      {
+        "date": "2026-12-26 12:03:14",
+        "price": 21.23
+      }
+    ],
+    "pending_drop": null
+  },
   "ignition": {
     "current": 21.15,
     "history": [
@@ -187,12 +137,12 @@
     ],
     "pending_drop": null
   },
-  "the beautiful people toronto broadcast 1998 more double vinyl": {
-    "current": 35.0,
+  "good bye lenin": {
+    "current": 29.43,
     "history": [
       {
-        "date": "2026-12-26 11:43:03",
-        "price": 35.0
+        "date": "2026-12-26 12:03:14",
+        "price": 29.43
       }
     ],
     "pending_drop": null
@@ -207,32 +157,46 @@
     ],
     "pending_drop": null
   },
+  "morning view": {
+    "current": 38.63,
+    "history": [
+      {
+        "date": "2026-12-26 12:03:14",
+        "price": 38.63
+      }
+    ],
+    "pending_drop": null
+  },
   "vol 3 the subliminal verses violet": {
-    "current": 54.89,
+    "current": 54.84,
     "history": [
       {
         "date": "2026-12-26 11:52:51",
         "price": 54.89
+      },
+      {
+        "date": "2026-12-26 12:03:14",
+        "price": 54.84
       }
     ],
     "pending_drop": null
   },
-  "out of time": {
-    "current": 20.79,
+  "star": {
+    "current": 145.99,
     "history": [
       {
-        "date": "2026-12-26 11:52:51",
-        "price": 20.79
+        "date": "2026-12-26 12:03:14",
+        "price": 145.99
       }
     ],
     "pending_drop": null
   },
-  "metallica": {
-    "current": 31.11,
+  "sleeping with ghosts": {
+    "current": 18.07,
     "history": [
       {
-        "date": "2026-12-26 11:52:51",
-        "price": 31.11
+        "date": "2026-12-26 12:03:14",
+        "price": 18.07
       }
     ],
     "pending_drop": null
@@ -247,22 +211,12 @@
     ],
     "pending_drop": null
   },
-  "led zeppelin iii": {
-    "current": 29.1,
+  "s m": {
+    "current": 66.99,
     "history": [
       {
-        "date": "2026-12-26 11:52:51",
-        "price": 29.1
-      }
-    ],
-    "pending_drop": null
-  },
-  "kill em all": {
-    "current": 27.83,
-    "history": [
-      {
-        "date": "2026-12-26 11:52:51",
-        "price": 27.83
+        "date": "2026-12-26 12:03:14",
+        "price": 66.99
       }
     ],
     "pending_drop": null
@@ -277,16 +231,6 @@
     ],
     "pending_drop": null
   },
-  "and justice for all": {
-    "current": 40.32,
-    "history": [
-      {
-        "date": "2026-12-26 11:43:03",
-        "price": 40.32
-      }
-    ],
-    "pending_drop": null
-  },
   "appetite for destruction": {
     "current": 24.51,
     "history": [
@@ -297,32 +241,22 @@
     ],
     "pending_drop": null
   },
-  "guest star bill evans alone together": {
-    "current": 20.54,
+  "substance": {
+    "current": 39.84,
     "history": [
       {
-        "date": "2026-12-26 11:52:51",
-        "price": 20.54
+        "date": "2026-12-26 12:03:14",
+        "price": 39.84
       }
     ],
     "pending_drop": null
   },
-  "soft parade": {
-    "current": 34.79,
+  "heroes": {
+    "current": 27.86,
     "history": [
       {
-        "date": "2026-12-26 11:52:51",
-        "price": 34.79
-      }
-    ],
-    "pending_drop": null
-  },
-  "ghosteen": {
-    "current": 22.89,
-    "history": [
-      {
-        "date": "2026-12-26 11:43:03",
-        "price": 22.89
+        "date": "2026-12-26 12:03:14",
+        "price": 27.86
       }
     ],
     "pending_drop": null
