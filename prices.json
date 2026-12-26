@@ -17,20 +17,6 @@
       "new_price": 30.1
     }
   },
-  "vauxhall i definitive": {
-    "current": 30.26,
-    "history": [
-      {
-        "date": "2026-12-26 09:58:28",
-        "price": 39.21
-      }
-    ],
-    "pending_drop": {
-      "first_seen": "2026-12-26 10:03:49",
-      "old_price": 39.21,
-      "new_price": 30.26
-    }
-  },
   "fear of the dawn": {
     "current": 37.72,
     "history": [
@@ -45,12 +31,42 @@
     ],
     "pending_drop": null
   },
-  "adore": {
-    "current": 39.3,
+  "amputechture": {
+    "current": 35.2,
     "history": [
       {
-        "date": "2026-12-26 09:38:31",
-        "price": 39.3
+        "date": "2026-12-26 10:12:57",
+        "price": 35.2
+      }
+    ],
+    "pending_drop": null
+  },
+  "songs of a lost world": {
+    "current": 31.12,
+    "history": [
+      {
+        "date": "2026-12-26 10:12:57",
+        "price": 31.12
+      }
+    ],
+    "pending_drop": null
+  },
+  "un du": {
+    "current": 33.2,
+    "history": [
+      {
+        "date": "2026-12-26 10:12:57",
+        "price": 33.2
+      }
+    ],
+    "pending_drop": null
+  },
+  "hot fuzz": {
+    "current": 27.07,
+    "history": [
+      {
+        "date": "2026-12-26 10:12:57",
+        "price": 27.07
       }
     ],
     "pending_drop": null
@@ -65,26 +81,22 @@
     ],
     "pending_drop": null
   },
-  "tracy chapman talkin about a revolution": {
-    "current": 49.32,
+  "remain in light": {
+    "current": 23.69,
     "history": [
       {
-        "date": "2026-12-26 09:58:28",
-        "price": 57.6
+        "date": "2026-12-26 10:12:57",
+        "price": 23.69
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-26 10:03:49",
-      "old_price": 57.6,
-      "new_price": 49.32
-    }
+    "pending_drop": null
   },
-  "new adventures in hi fi": {
-    "current": 50.46,
+  "follow the leader": {
+    "current": 19.11,
     "history": [
       {
-        "date": "2026-12-26 09:23:15",
-        "price": 50.46
+        "date": "2026-12-26 10:12:57",
+        "price": 19.11
       }
     ],
     "pending_drop": null
@@ -99,36 +111,22 @@
     ],
     "pending_drop": null
   },
-  "riot on a empty street": {
-    "current": 50.85,
+  "octahedron": {
+    "current": 54.03,
     "history": [
       {
-        "date": "2026-12-26 09:58:28",
-        "price": 54.77
-      }
-    ],
-    "pending_drop": {
-      "first_seen": "2026-12-26 10:03:49",
-      "old_price": 54.77,
-      "new_price": 50.85
-    }
-  },
-  "the ballad of darren": {
-    "current": 21.23,
-    "history": [
-      {
-        "date": "2026-12-26 09:58:28",
-        "price": 21.23
+        "date": "2026-12-26 10:12:57",
+        "price": 54.03
       }
     ],
     "pending_drop": null
   },
-  "dynamite": {
-    "current": 28.68,
+  "emergency on planet earth": {
+    "current": 37.62,
     "history": [
       {
-        "date": "2026-12-26 09:58:28",
-        "price": 28.68
+        "date": "2026-12-26 10:12:57",
+        "price": 37.62
       }
     ],
     "pending_drop": null
@@ -143,46 +141,32 @@
     ],
     "pending_drop": null
   },
-  "ignition": {
-    "current": 21.15,
+  "tici canzoni urgenti": {
+    "current": 26.97,
     "history": [
       {
-        "date": "2026-12-26 09:58:28",
-        "price": 21.15
+        "date": "2026-12-26 10:12:57",
+        "price": 26.97
       }
     ],
     "pending_drop": null
   },
-  "money for nothing": {
-    "current": 31.65,
+  "the queen is dead": {
+    "current": 21.89,
     "history": [
       {
-        "date": "2026-12-26 09:23:15",
-        "price": 31.65
+        "date": "2026-12-26 10:12:57",
+        "price": 21.89
       }
     ],
     "pending_drop": null
   },
-  "morning view": {
-    "current": 38.63,
+  "the beautiful people toronto broadcast 1998 more double vinyl": {
+    "current": 35.0,
     "history": [
       {
-        "date": "2026-12-26 09:58:28",
-        "price": 40.97
-      }
-    ],
-    "pending_drop": {
-      "first_seen": "2026-12-26 10:03:49",
-      "old_price": 40.97,
-      "new_price": 38.63
-    }
-  },
-  "vol 3 the subliminal verses violet": {
-    "current": 54.89,
-    "history": [
-      {
-        "date": "2026-12-26 09:58:28",
-        "price": 54.89
+        "date": "2026-12-26 10:12:57",
+        "price": 35.0
       }
     ],
     "pending_drop": null
@@ -193,26 +177,6 @@
       {
         "date": "2026-12-26 09:58:28",
         "price": 145.99
-      }
-    ],
-    "pending_drop": null
-  },
-  "out of time": {
-    "current": 20.79,
-    "history": [
-      {
-        "date": "2026-12-26 09:58:28",
-        "price": 20.79
-      }
-    ],
-    "pending_drop": null
-  },
-  "our love to admire": {
-    "current": 25.16,
-    "history": [
-      {
-        "date": "2026-12-26 09:58:28",
-        "price": 25.16
       }
     ],
     "pending_drop": null
@@ -247,16 +211,22 @@
     ],
     "pending_drop": null
   },
-  "s m": {
-    "current": 66.99,
+  "and justice for all": {
+    "current": 40.32,
     "history": [
       {
-        "date": "2026-12-26 09:58:28",
-        "price": 54.93
-      },
+        "date": "2026-12-26 10:12:57",
+        "price": 40.32
+      }
+    ],
+    "pending_drop": null
+  },
+  "mezzanine": {
+    "current": 29.5,
+    "history": [
       {
-        "date": "2026-12-26 10:03:49",
-        "price": 66.99
+        "date": "2026-12-26 10:12:57",
+        "price": 29.5
       }
     ],
     "pending_drop": null
@@ -291,26 +261,6 @@
       {
         "date": "2026-12-26 10:03:49",
         "price": 39.86
-      }
-    ],
-    "pending_drop": null
-  },
-  "heroes": {
-    "current": 27.86,
-    "history": [
-      {
-        "date": "2026-12-26 09:58:28",
-        "price": 27.86
-      }
-    ],
-    "pending_drop": null
-  },
-  "the rise and fall of ziggy stardust": {
-    "current": 21.32,
-    "history": [
-      {
-        "date": "2026-12-26 09:58:28",
-        "price": 21.32
       }
     ],
     "pending_drop": null
