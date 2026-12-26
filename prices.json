@@ -1,4 +1,14 @@
 {
+  "honky chateau gold": {
+    "current": 30.1,
+    "history": [
+      {
+        "date": "2026-12-26 03:12:55",
+        "price": 30.1
+      }
+    ],
+    "pending_drop": null
+  },
   "honky chateau": {
     "current": 35.84,
     "history": [
@@ -19,56 +29,12 @@
     ],
     "pending_drop": null
   },
-  "vauxhall i definitive": {
-    "current": 30.26,
+  "adore": {
+    "current": 39.3,
     "history": [
       {
-        "date": "2026-12-26 03:03:04",
-        "price": 30.26
-      }
-    ],
-    "pending_drop": null
-  },
-  "mainstream": {
-    "current": 27.22,
-    "history": [
-      {
-        "date": "2026-12-26 02:53:31",
-        "price": 27.22
-      }
-    ],
-    "pending_drop": null
-  },
-  "amputechture": {
-    "current": 35.2,
-    "history": [
-      {
-        "date": "2026-12-26 03:03:04",
-        "price": 35.2
-      }
-    ],
-    "pending_drop": null
-  },
-  "songs of a lost world": {
-    "current": 31.12,
-    "history": [
-      {
-        "date": "2026-12-26 01:57:54",
-        "price": 37.97
-      },
-      {
-        "date": "2026-12-26 02:44:00",
-        "price": 31.12
-      }
-    ],
-    "pending_drop": null
-  },
-  "un du": {
-    "current": 33.2,
-    "history": [
-      {
-        "date": "2026-12-26 03:03:04",
-        "price": 33.2
+        "date": "2026-12-26 03:12:55",
+        "price": 39.3
       }
     ],
     "pending_drop": null
@@ -87,16 +53,6 @@
       "new_price": 27.07
     }
   },
-  "disco x 180 gr": {
-    "current": 24.51,
-    "history": [
-      {
-        "date": "2026-12-26 03:03:04",
-        "price": 24.51
-      }
-    ],
-    "pending_drop": null
-  },
   "tracy chapman talkin about a revolution": {
     "current": 49.32,
     "history": [
@@ -107,34 +63,62 @@
     ],
     "pending_drop": null
   },
-  "follow the leader": {
-    "current": 19.11,
+  "fear of music": {
+    "current": 27.13,
     "history": [
       {
-        "date": "2026-12-25 23:22:40",
-        "price": 23.31
-      },
-      {
-        "date": "2026-12-26 00:13:19",
-        "price": 23.31
-      },
-      {
-        "date": "2026-12-26 01:33:04",
-        "price": 23.31
+        "date": "2026-12-26 03:12:55",
+        "price": 27.13
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-26 02:18:34",
-      "old_price": 23.31,
-      "new_price": 19.11
-    }
+    "pending_drop": null
   },
-  "like clockwork": {
-    "current": 25.16,
+  "up": {
+    "current": 35.2,
     "history": [
       {
-        "date": "2026-12-26 02:53:31",
-        "price": 25.16
+        "date": "2026-12-26 03:12:55",
+        "price": 35.2
+      }
+    ],
+    "pending_drop": null
+  },
+  "new adventures in hi fi": {
+    "current": 50.46,
+    "history": [
+      {
+        "date": "2026-12-26 03:12:55",
+        "price": 50.46
+      }
+    ],
+    "pending_drop": null
+  },
+  "riot on a empty street": {
+    "current": 51.07,
+    "history": [
+      {
+        "date": "2026-12-26 03:12:55",
+        "price": 51.07
+      }
+    ],
+    "pending_drop": null
+  },
+  "the ballad of darren": {
+    "current": 21.23,
+    "history": [
+      {
+        "date": "2026-12-26 03:12:55",
+        "price": 21.23
+      }
+    ],
+    "pending_drop": null
+  },
+  "a funk odyssey": {
+    "current": 30.25,
+    "history": [
+      {
+        "date": "2026-12-26 03:12:55",
+        "price": 30.25
       }
     ],
     "pending_drop": null
@@ -153,6 +137,16 @@
       "new_price": 21.23
     }
   },
+  "emergency on planet earth": {
+    "current": 37.62,
+    "history": [
+      {
+        "date": "2026-12-26 03:12:55",
+        "price": 37.62
+      }
+    ],
+    "pending_drop": null
+  },
   "playing the angel": {
     "current": 19.34,
     "history": [
@@ -163,52 +157,62 @@
     ],
     "pending_drop": null
   },
-  "tici canzoni urgenti": {
-    "current": 26.97,
+  "good bye lenin": {
+    "current": 29.43,
     "history": [
       {
-        "date": "2026-12-26 02:53:31",
-        "price": 26.97
+        "date": "2026-12-26 03:12:55",
+        "price": 29.43
       }
     ],
     "pending_drop": null
   },
-  "the queen is dead": {
-    "current": 21.89,
+  "morning view": {
+    "current": 38.63,
     "history": [
       {
-        "date": "2026-12-26 03:03:04",
-        "price": 21.89
+        "date": "2026-12-26 03:12:55",
+        "price": 38.63
       }
     ],
     "pending_drop": null
   },
-  "money for nothing": {
-    "current": 31.65,
+  "marauder": {
+    "current": 23.3,
     "history": [
       {
-        "date": "2026-12-26 03:03:04",
-        "price": 31.65
+        "date": "2026-12-26 03:12:55",
+        "price": 23.3
       }
     ],
     "pending_drop": null
   },
-  "out of time": {
-    "current": 20.79,
+  "vol 3 the subliminal verses violet": {
+    "current": 54.89,
     "history": [
       {
-        "date": "2026-12-26 03:03:04",
-        "price": 20.79
+        "date": "2026-12-26 03:12:55",
+        "price": 54.89
       }
     ],
     "pending_drop": null
   },
-  "metallica": {
-    "current": 31.11,
+  "sleeping with ghosts": {
+    "current": 18.07,
     "history": [
       {
-        "date": "2026-12-26 02:53:31",
-        "price": 31.11
+        "date": "2026-12-26 03:12:55",
+        "price": 18.07
+      }
+    ],
+    "pending_drop": null
+  },
+  "s m": {
+    "current": 66.99,
+    "history": [
+      {
+        "date": "2026-12-26 03:12:55",
+        "price": 66.99
       }
     ],
     "pending_drop": null
@@ -227,12 +231,12 @@
       "new_price": 68.77
     }
   },
-  "master of puppets": {
-    "current": 29.4,
+  "and justice for all": {
+    "current": 40.32,
     "history": [
       {
-        "date": "2026-12-26 03:03:04",
-        "price": 29.4
+        "date": "2026-12-26 03:12:55",
+        "price": 40.32
       }
     ],
     "pending_drop": null
@@ -243,6 +247,36 @@
       {
         "date": "2026-12-26 03:03:04",
         "price": 29.5
+      }
+    ],
+    "pending_drop": null
+  },
+  "back in": {
+    "current": 19.11,
+    "history": [
+      {
+        "date": "2026-12-26 03:12:55",
+        "price": 19.11
+      }
+    ],
+    "pending_drop": null
+  },
+  "guest star bill evans alone together": {
+    "current": 20.7,
+    "history": [
+      {
+        "date": "2026-12-26 03:12:55",
+        "price": 20.7
+      }
+    ],
+    "pending_drop": null
+  },
+  "interpol": {
+    "current": 44.38,
+    "history": [
+      {
+        "date": "2026-12-26 03:12:55",
+        "price": 44.38
       }
     ],
     "pending_drop": null
