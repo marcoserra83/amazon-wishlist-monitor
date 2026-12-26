@@ -1,20 +1,10 @@
 {
-  "honky chateau gold": {
-    "current": 30.1,
+  "fear of the dawn": {
+    "current": 37.72,
     "history": [
       {
-        "date": "2026-12-26 06:43:01",
-        "price": 30.1
-      }
-    ],
-    "pending_drop": null
-  },
-  "l ornamento delle cose secondarie nero": {
-    "current": 26.22,
-    "history": [
-      {
-        "date": "2026-12-26 07:03:52",
-        "price": 26.22
+        "date": "2026-12-26 07:13:16",
+        "price": 37.72
       }
     ],
     "pending_drop": null
@@ -29,16 +19,6 @@
     ],
     "pending_drop": null
   },
-  "amputechture": {
-    "current": 35.2,
-    "history": [
-      {
-        "date": "2026-12-26 06:53:02",
-        "price": 35.2
-      }
-    ],
-    "pending_drop": null
-  },
   "adore": {
     "current": 39.3,
     "history": [
@@ -49,12 +29,22 @@
     ],
     "pending_drop": null
   },
-  "songs of a lost world": {
-    "current": 31.12,
+  "disco x 180 gr": {
+    "current": 24.51,
     "history": [
       {
-        "date": "2026-12-26 06:33:05",
-        "price": 31.12
+        "date": "2026-12-26 07:13:16",
+        "price": 24.51
+      }
+    ],
+    "pending_drop": null
+  },
+  "tracy chapman talkin about a revolution": {
+    "current": 49.32,
+    "history": [
+      {
+        "date": "2026-12-26 07:13:16",
+        "price": 49.32
       }
     ],
     "pending_drop": null
@@ -69,22 +59,32 @@
     ],
     "pending_drop": null
   },
-  "the ballad of darren": {
-    "current": 21.23,
+  "up": {
+    "current": 35.2,
     "history": [
       {
-        "date": "2026-12-26 07:03:52",
-        "price": 21.23
+        "date": "2026-12-26 07:13:16",
+        "price": 35.2
       }
     ],
     "pending_drop": null
   },
-  "octahedron": {
-    "current": 54.03,
+  "new adventures in hi fi": {
+    "current": 50.46,
     "history": [
       {
-        "date": "2026-12-26 06:53:02",
-        "price": 54.03
+        "date": "2026-12-26 07:13:16",
+        "price": 50.46
+      }
+    ],
+    "pending_drop": null
+  },
+  "bleach ed": {
+    "current": 20.29,
+    "history": [
+      {
+        "date": "2026-12-26 07:13:16",
+        "price": 20.29
       }
     ],
     "pending_drop": null
@@ -99,42 +99,42 @@
     ],
     "pending_drop": null
   },
-  "a funk odyssey": {
-    "current": 30.25,
+  "yield": {
+    "current": 21.23,
     "history": [
       {
-        "date": "2026-12-26 07:03:52",
-        "price": 30.25
+        "date": "2026-12-26 07:13:16",
+        "price": 21.23
       }
     ],
     "pending_drop": null
   },
-  "playing the angel": {
-    "current": 19.34,
+  "reggatta de blanc": {
+    "current": 27.07,
     "history": [
       {
-        "date": "2026-12-26 06:53:02",
-        "price": 19.34
+        "date": "2026-12-26 07:13:16",
+        "price": 27.07
       }
     ],
     "pending_drop": null
   },
-  "the queen is dead": {
-    "current": 21.89,
+  "tici canzoni urgenti": {
+    "current": 26.97,
     "history": [
       {
-        "date": "2026-12-26 06:43:01",
-        "price": 21.89
+        "date": "2026-12-26 07:13:16",
+        "price": 26.97
       }
     ],
     "pending_drop": null
   },
-  "ixnay on the hombre": {
-    "current": 40.26,
+  "ignition": {
+    "current": 21.15,
     "history": [
       {
-        "date": "2026-12-26 06:53:02",
-        "price": 40.26
+        "date": "2026-12-26 07:13:16",
+        "price": 21.15
       }
     ],
     "pending_drop": null
@@ -149,36 +149,6 @@
     ],
     "pending_drop": null
   },
-  "the beautiful people toronto broadcast 1998 more double vinyl": {
-    "current": 35.0,
-    "history": [
-      {
-        "date": "2026-12-26 06:53:02",
-        "price": 35.0
-      }
-    ],
-    "pending_drop": null
-  },
-  "light grenades": {
-    "current": 38.63,
-    "history": [
-      {
-        "date": "2026-12-26 07:03:52",
-        "price": 38.63
-      }
-    ],
-    "pending_drop": null
-  },
-  "morning view": {
-    "current": 38.63,
-    "history": [
-      {
-        "date": "2026-12-26 07:03:52",
-        "price": 38.63
-      }
-    ],
-    "pending_drop": null
-  },
   "marauder": {
     "current": 23.3,
     "history": [
@@ -189,12 +159,12 @@
     ],
     "pending_drop": null
   },
-  "star": {
-    "current": 145.99,
+  "vol 3 the subliminal verses violet": {
+    "current": 54.89,
     "history": [
       {
-        "date": "2026-12-26 07:03:52",
-        "price": 145.99
+        "date": "2026-12-26 07:13:16",
+        "price": 54.89
       }
     ],
     "pending_drop": null
@@ -209,22 +179,12 @@
     ],
     "pending_drop": null
   },
-  "sleeping with ghosts": {
-    "current": 18.07,
+  "metallica": {
+    "current": 31.11,
     "history": [
       {
-        "date": "2026-12-26 06:53:02",
-        "price": 18.07
-      }
-    ],
-    "pending_drop": null
-  },
-  "our love to admire": {
-    "current": 25.16,
-    "history": [
-      {
-        "date": "2026-12-26 06:43:01",
-        "price": 25.16
+        "date": "2026-12-26 07:13:16",
+        "price": 31.11
       }
     ],
     "pending_drop": null
@@ -249,16 +209,6 @@
     ],
     "pending_drop": null
   },
-  "kill em all": {
-    "current": 27.83,
-    "history": [
-      {
-        "date": "2026-12-26 07:03:52",
-        "price": 27.83
-      }
-    ],
-    "pending_drop": null
-  },
   "s m2 box": {
     "current": 68.77,
     "history": [
@@ -279,22 +229,32 @@
     ],
     "pending_drop": null
   },
-  "appetite for destruction": {
-    "current": 24.51,
+  "master of puppets": {
+    "current": 29.4,
     "history": [
       {
-        "date": "2026-12-26 07:03:52",
-        "price": 24.51
+        "date": "2026-12-26 07:13:16",
+        "price": 29.4
       }
     ],
     "pending_drop": null
   },
-  "fabrizio de andre": {
-    "current": 23.76,
+  "back in": {
+    "current": 19.11,
     "history": [
       {
-        "date": "2026-12-26 07:03:52",
-        "price": 23.76
+        "date": "2026-12-26 07:13:16",
+        "price": 19.11
+      }
+    ],
+    "pending_drop": null
+  },
+  "interpol": {
+    "current": 44.38,
+    "history": [
+      {
+        "date": "2026-12-26 07:13:16",
+        "price": 44.38
       }
     ],
     "pending_drop": null
@@ -309,12 +269,12 @@
     ],
     "pending_drop": null
   },
-  "morrison hotel": {
-    "current": 37.91,
+  "ghosteen": {
+    "current": 22.89,
     "history": [
       {
-        "date": "2026-12-26 07:03:52",
-        "price": 37.91
+        "date": "2026-12-26 07:13:16",
+        "price": 22.89
       }
     ],
     "pending_drop": null
