@@ -1,60 +1,30 @@
 {
-  "honky chateau gold": {
-    "current": 30.1,
+  "fear of the dawn": {
+    "current": 37.72,
     "history": [
       {
-        "date": "2026-12-26 06:13:11",
-        "price": 30.1
+        "date": "2026-12-26 06:33:05",
+        "price": 37.72
       }
     ],
     "pending_drop": null
   },
-  "honky chateau": {
-    "current": 35.84,
+  "adore": {
+    "current": 39.3,
     "history": [
       {
-        "date": "2026-12-26 06:13:11",
-        "price": 35.84
+        "date": "2026-12-26 06:33:05",
+        "price": 39.3
       }
     ],
     "pending_drop": null
   },
-  "entering heaven alive": {
-    "current": 29.11,
+  "songs of a lost world": {
+    "current": 31.12,
     "history": [
       {
-        "date": "2026-12-26 06:13:11",
-        "price": 29.11
-      }
-    ],
-    "pending_drop": null
-  },
-  "cosa faremo da grandi": {
-    "current": 26.22,
-    "history": [
-      {
-        "date": "2026-12-26 06:23:17",
-        "price": 26.22
-      }
-    ],
-    "pending_drop": null
-  },
-  "relax": {
-    "current": 24.71,
-    "history": [
-      {
-        "date": "2026-12-26 05:53:11",
-        "price": 24.71
-      }
-    ],
-    "pending_drop": null
-  },
-  "evergreen e altre canzoni": {
-    "current": 27.22,
-    "history": [
-      {
-        "date": "2026-12-26 06:13:11",
-        "price": 27.22
+        "date": "2026-12-26 06:33:05",
+        "price": 31.12
       }
     ],
     "pending_drop": null
@@ -69,12 +39,12 @@
     ],
     "pending_drop": null
   },
-  "disco x 180 gr": {
-    "current": 24.51,
+  "hot fuzz": {
+    "current": 27.07,
     "history": [
       {
-        "date": "2026-12-26 06:13:11",
-        "price": 24.51
+        "date": "2026-12-26 06:33:05",
+        "price": 27.07
       }
     ],
     "pending_drop": null
@@ -89,16 +59,6 @@
     ],
     "pending_drop": null
   },
-  "follow the leader": {
-    "current": 19.11,
-    "history": [
-      {
-        "date": "2026-12-26 06:13:11",
-        "price": 19.11
-      }
-    ],
-    "pending_drop": null
-  },
   "up": {
     "current": 35.2,
     "history": [
@@ -109,12 +69,22 @@
     ],
     "pending_drop": null
   },
-  "bleach ed": {
-    "current": 20.29,
+  "blood sugar sex magik": {
+    "current": 31.65,
     "history": [
       {
-        "date": "2026-12-26 06:23:17",
-        "price": 20.29
+        "date": "2026-12-26 06:33:05",
+        "price": 31.65
+      }
+    ],
+    "pending_drop": null
+  },
+  "greatest hits": {
+    "current": 23.76,
+    "history": [
+      {
+        "date": "2026-12-26 06:33:05",
+        "price": 23.76
       }
     ],
     "pending_drop": null
@@ -129,32 +99,22 @@
     ],
     "pending_drop": null
   },
-  "dynamite": {
-    "current": 28.68,
-    "history": [
-      {
-        "date": "2026-12-26 06:13:11",
-        "price": 28.68
-      }
-    ],
-    "pending_drop": null
-  },
-  "synkronized": {
-    "current": 21.23,
-    "history": [
-      {
-        "date": "2026-12-26 06:03:34",
-        "price": 21.23
-      }
-    ],
-    "pending_drop": null
-  },
   "playing the angel": {
     "current": 19.34,
     "history": [
       {
         "date": "2026-12-26 06:13:11",
         "price": 19.34
+      }
+    ],
+    "pending_drop": null
+  },
+  "tici canzoni urgenti": {
+    "current": 26.97,
+    "history": [
+      {
+        "date": "2026-12-26 06:33:05",
+        "price": 26.97
       }
     ],
     "pending_drop": null
@@ -169,22 +129,22 @@
     ],
     "pending_drop": null
   },
-  "ignition": {
-    "current": 21.15,
+  "ixnay on the hombre": {
+    "current": 40.26,
     "history": [
       {
-        "date": "2026-12-26 06:13:11",
-        "price": 21.15
+        "date": "2026-12-26 06:33:05",
+        "price": 40.26
       }
     ],
     "pending_drop": null
   },
-  "money for nothing": {
-    "current": 31.65,
+  "good bye lenin": {
+    "current": 29.43,
     "history": [
       {
-        "date": "2026-12-26 06:23:17",
-        "price": 31.65
+        "date": "2026-12-26 06:33:05",
+        "price": 29.43
       }
     ],
     "pending_drop": null
@@ -199,26 +159,6 @@
     ],
     "pending_drop": null
   },
-  "marauder": {
-    "current": 23.3,
-    "history": [
-      {
-        "date": "2026-12-26 06:13:11",
-        "price": 23.3
-      }
-    ],
-    "pending_drop": null
-  },
-  "star": {
-    "current": 145.99,
-    "history": [
-      {
-        "date": "2026-12-26 06:13:11",
-        "price": 145.99
-      }
-    ],
-    "pending_drop": null
-  },
   "out of time": {
     "current": 20.79,
     "history": [
@@ -229,12 +169,22 @@
     ],
     "pending_drop": null
   },
-  "s m": {
-    "current": 66.99,
+  "sleeping with ghosts": {
+    "current": 18.07,
     "history": [
       {
-        "date": "2026-12-26 06:13:11",
-        "price": 66.99
+        "date": "2026-12-26 06:33:05",
+        "price": 18.07
+      }
+    ],
+    "pending_drop": null
+  },
+  "reload": {
+    "current": 35.84,
+    "history": [
+      {
+        "date": "2026-12-26 06:33:05",
+        "price": 35.84
       }
     ],
     "pending_drop": null
@@ -259,22 +209,12 @@
     ],
     "pending_drop": null
   },
-  "mezzanine": {
-    "current": 29.5,
+  "master of puppets": {
+    "current": 29.4,
     "history": [
       {
-        "date": "2026-12-26 06:13:11",
-        "price": 29.5
-      }
-    ],
-    "pending_drop": null
-  },
-  "back in": {
-    "current": 19.11,
-    "history": [
-      {
-        "date": "2026-12-26 06:23:17",
-        "price": 19.11
+        "date": "2026-12-26 06:33:05",
+        "price": 29.4
       }
     ],
     "pending_drop": null
@@ -289,22 +229,12 @@
     ],
     "pending_drop": null
   },
-  "fabrizio de andre": {
-    "current": 23.76,
+  "interpol": {
+    "current": 44.38,
     "history": [
       {
-        "date": "2026-12-26 06:23:17",
-        "price": 23.76
-      }
-    ],
-    "pending_drop": null
-  },
-  "soft parade": {
-    "current": 30.26,
-    "history": [
-      {
-        "date": "2026-12-26 06:23:17",
-        "price": 30.26
+        "date": "2026-12-26 06:33:05",
+        "price": 44.38
       }
     ],
     "pending_drop": null
@@ -325,16 +255,6 @@
       {
         "date": "2026-12-26 06:13:11",
         "price": 22.89
-      }
-    ],
-    "pending_drop": null
-  },
-  "substance": {
-    "current": 39.86,
-    "history": [
-      {
-        "date": "2026-12-26 06:23:17",
-        "price": 39.86
       }
     ],
     "pending_drop": null
