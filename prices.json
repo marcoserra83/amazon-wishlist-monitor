@@ -17,36 +17,12 @@
       "new_price": 30.1
     }
   },
-  "fear of the dawn": {
-    "current": 37.72,
+  "entering heaven alive": {
+    "current": 29.11,
     "history": [
       {
-        "date": "2026-12-26 09:58:28",
-        "price": 29.27
-      },
-      {
-        "date": "2026-12-26 10:03:49",
-        "price": 37.72
-      }
-    ],
-    "pending_drop": null
-  },
-  "amputechture": {
-    "current": 35.2,
-    "history": [
-      {
-        "date": "2026-12-26 10:12:57",
-        "price": 35.2
-      }
-    ],
-    "pending_drop": null
-  },
-  "songs of a lost world": {
-    "current": 31.12,
-    "history": [
-      {
-        "date": "2026-12-26 10:12:57",
-        "price": 31.12
+        "date": "2026-12-26 10:22:52",
+        "price": 29.11
       }
     ],
     "pending_drop": null
@@ -81,12 +57,22 @@
     ],
     "pending_drop": null
   },
-  "remain in light": {
-    "current": 23.69,
+  "fear of music": {
+    "current": 27.13,
     "history": [
       {
-        "date": "2026-12-26 10:12:57",
-        "price": 23.69
+        "date": "2026-12-26 10:22:52",
+        "price": 27.13
+      }
+    ],
+    "pending_drop": null
+  },
+  "naked": {
+    "current": 39.99,
+    "history": [
+      {
+        "date": "2026-12-26 10:22:52",
+        "price": 39.99
       }
     ],
     "pending_drop": null
@@ -111,12 +97,12 @@
     ],
     "pending_drop": null
   },
-  "octahedron": {
-    "current": 54.03,
+  "the ballad of darren": {
+    "current": 21.23,
     "history": [
       {
-        "date": "2026-12-26 10:12:57",
-        "price": 54.03
+        "date": "2026-12-26 10:22:52",
+        "price": 21.23
       }
     ],
     "pending_drop": null
@@ -131,52 +117,62 @@
     ],
     "pending_drop": null
   },
-  "swing in the films of woody allen": {
-    "current": 32.11,
+  "la matematica dei rami": {
+    "current": 27.3,
     "history": [
       {
-        "date": "2026-12-26 09:23:15",
-        "price": 32.11
+        "date": "2026-12-26 10:22:52",
+        "price": 27.3
       }
     ],
     "pending_drop": null
   },
-  "tici canzoni urgenti": {
-    "current": 26.97,
+  "hatful of hollow": {
+    "current": 21.23,
     "history": [
       {
-        "date": "2026-12-26 10:12:57",
-        "price": 26.97
+        "date": "2026-12-26 10:22:52",
+        "price": 21.23
       }
     ],
     "pending_drop": null
   },
-  "the queen is dead": {
-    "current": 21.89,
+  "ixnay on the hombre": {
+    "current": 40.26,
     "history": [
       {
-        "date": "2026-12-26 10:12:57",
-        "price": 21.89
+        "date": "2026-12-26 10:22:52",
+        "price": 40.26
       }
     ],
     "pending_drop": null
   },
-  "the beautiful people toronto broadcast 1998 more double vinyl": {
-    "current": 35.0,
+  "ignition": {
+    "current": 21.15,
     "history": [
       {
-        "date": "2026-12-26 10:12:57",
-        "price": 35.0
+        "date": "2026-12-26 10:22:52",
+        "price": 21.15
       }
     ],
     "pending_drop": null
   },
-  "star": {
-    "current": 145.99,
+  "sleeping with ghosts": {
+    "current": 18.07,
     "history": [
       {
-        "date": "2026-12-26 09:58:28",
-        "price": 145.99
+        "date": "2026-12-26 10:22:52",
+        "price": 18.07
+      }
+    ],
+    "pending_drop": null
+  },
+  "our love to admire": {
+    "current": 25.16,
+    "history": [
+      {
+        "date": "2026-12-26 10:22:52",
+        "price": 25.16
       }
     ],
     "pending_drop": null
@@ -191,16 +187,6 @@
     ],
     "pending_drop": null
   },
-  "led zeppelin iv": {
-    "current": 21.23,
-    "history": [
-      {
-        "date": "2026-12-26 09:58:28",
-        "price": 21.23
-      }
-    ],
-    "pending_drop": null
-  },
   "reload": {
     "current": 35.84,
     "history": [
@@ -211,12 +197,22 @@
     ],
     "pending_drop": null
   },
-  "and justice for all": {
-    "current": 40.32,
+  "s m2 box": {
+    "current": 68.77,
     "history": [
       {
-        "date": "2026-12-26 10:12:57",
-        "price": 40.32
+        "date": "2026-12-26 10:22:52",
+        "price": 68.77
+      }
+    ],
+    "pending_drop": null
+  },
+  "master of puppets": {
+    "current": 29.4,
+    "history": [
+      {
+        "date": "2026-12-26 10:22:52",
+        "price": 29.4
       }
     ],
     "pending_drop": null
@@ -241,26 +237,12 @@
     ],
     "pending_drop": null
   },
-  "guest star bill evans alone together": {
-    "current": 20.54,
+  "heroes": {
+    "current": 27.86,
     "history": [
       {
-        "date": "2026-12-26 09:58:28",
-        "price": 20.54
-      }
-    ],
-    "pending_drop": null
-  },
-  "substance": {
-    "current": 39.86,
-    "history": [
-      {
-        "date": "2026-12-26 09:58:28",
-        "price": 39.84
-      },
-      {
-        "date": "2026-12-26 10:03:49",
-        "price": 39.86
+        "date": "2026-12-26 10:22:52",
+        "price": 27.86
       }
     ],
     "pending_drop": null
