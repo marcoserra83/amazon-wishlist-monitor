@@ -730,7 +730,7 @@
     "pending_drop": null
   },
   "follow the leader": {
-    "current": 23.31,
+    "current": 24.99,
     "history": [
       {
         "date": "2026-12-26 16:48:24",
@@ -759,6 +759,10 @@
       {
         "date": "2026-12-26 22:08:10",
         "price": 23.31
+      },
+      {
+        "date": "2026-12-26 22:58:28",
+        "price": 24.99
       }
     ],
     "pending_drop": null
@@ -1808,7 +1812,7 @@
     "pending_drop": null
   },
   "out of time": {
-    "current": 25.36,
+    "current": 26.99,
     "history": [
       {
         "date": "2026-12-26 16:33:46",
@@ -1837,6 +1841,10 @@
       {
         "date": "2026-12-26 22:08:10",
         "price": 25.36
+      },
+      {
+        "date": "2026-12-26 22:58:28",
+        "price": 26.99
       }
     ],
     "pending_drop": null
