@@ -372,7 +372,7 @@
     }
   },
   "vauxhall i definitive": {
-    "current": 29.95,
+    "current": 39.21,
     "history": [
       {
         "date": "2026-12-26 15:52:41",
@@ -481,6 +481,10 @@
       {
         "date": "2026-12-27 23:59:01",
         "price": 29.95
+      },
+      {
+        "date": "2026-12-28 00:28:45",
+        "price": 39.21
       }
     ],
     "pending_drop": null
@@ -3272,7 +3276,7 @@
     }
   },
   "mezzanine": {
-    "current": 29.5,
+    "current": 29.48,
     "history": [
       {
         "date": "2026-12-27 15:48:57",
@@ -3297,13 +3301,13 @@
       {
         "date": "2026-12-27 21:28:40",
         "price": 35.99
+      },
+      {
+        "date": "2026-12-28 00:28:45",
+        "price": 29.48
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-27 23:59:01",
-      "old_price": 35.99,
-      "new_price": 29.5
-    }
+    "pending_drop": null
   },
   "appetite for destruction": {
     "current": 24.51,
