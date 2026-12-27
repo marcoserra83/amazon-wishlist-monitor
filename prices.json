@@ -1414,7 +1414,7 @@
     }
   },
   "tracy chapman talkin about a revolution": {
-    "current": 57.57,
+    "current": 57.6,
     "history": [
       {
         "date": "2026-12-27 15:48:57",
@@ -1431,6 +1431,10 @@
       {
         "date": "2026-12-27 16:58:37",
         "price": 57.57
+      },
+      {
+        "date": "2026-12-27 17:28:20",
+        "price": 57.6
       }
     ],
     "pending_drop": null
@@ -1590,7 +1594,7 @@
     }
   },
   "riot on a empty street": {
-    "current": 54.17,
+    "current": 54.15,
     "history": [
       {
         "date": "2026-12-27 15:48:57",
@@ -1603,6 +1607,10 @@
       {
         "date": "2026-12-27 16:48:20",
         "price": 54.17
+      },
+      {
+        "date": "2026-12-27 17:28:20",
+        "price": 54.15
       }
     ],
     "pending_drop": null
