@@ -1572,7 +1572,7 @@
     }
   },
   "fear of music": {
-    "current": 30.89,
+    "current": 33.1,
     "history": [
       {
         "date": "2026-12-26 16:48:24",
@@ -1657,6 +1657,10 @@
       {
         "date": "2026-12-27 14:48:42",
         "price": 30.89
+      },
+      {
+        "date": "2026-12-27 15:09:01",
+        "price": 33.1
       }
     ],
     "pending_drop": null
@@ -2182,7 +2186,7 @@
     "pending_drop": null
   },
   "riot on a empty street": {
-    "current": 54.25,
+    "current": 54.23,
     "history": [
       {
         "date": "2026-12-26 16:48:24",
@@ -2251,6 +2255,10 @@
       {
         "date": "2026-12-27 14:28:28",
         "price": 54.25
+      },
+      {
+        "date": "2026-12-27 15:09:01",
+        "price": 54.23
       }
     ],
     "pending_drop": null
@@ -3370,7 +3378,7 @@
     }
   },
   "swing in the films of woody allen": {
-    "current": 24.76,
+    "current": 24.75,
     "history": [
       {
         "date": "2026-12-26 16:03:24",
@@ -3455,13 +3463,13 @@
       {
         "date": "2026-12-27 12:58:46",
         "price": 32.11
+      },
+      {
+        "date": "2026-12-27 15:09:01",
+        "price": 24.75
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-27 14:48:42",
-      "old_price": 32.11,
-      "new_price": 24.76
-    }
+    "pending_drop": null
   },
   "travelling without moving": {
     "current": 158.0,
