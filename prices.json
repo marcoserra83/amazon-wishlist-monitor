@@ -1834,7 +1834,7 @@
     "pending_drop": null
   },
   "riot on a empty street": {
-    "current": 40.75,
+    "current": 43.59,
     "history": [
       {
         "date": "2026-12-27 15:48:57",
@@ -1875,13 +1875,13 @@
       {
         "date": "2026-12-27 21:28:40",
         "price": 54.03
+      },
+      {
+        "date": "2026-12-27 22:48:40",
+        "price": 43.59
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-27 22:18:36",
-      "old_price": 54.03,
-      "new_price": 40.75
-    }
+    "pending_drop": null
   },
   "like clockwork": {
     "current": 30.69,
@@ -2910,7 +2910,7 @@
     "pending_drop": null
   },
   "s m": {
-    "current": 66.62,
+    "current": 60.53,
     "history": [
       {
         "date": "2026-12-27 15:48:57",
@@ -2941,7 +2941,11 @@
         "price": 66.62
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-27 22:48:40",
+      "old_price": 66.62,
+      "new_price": 60.53
+    }
   },
   "kill em all": {
     "current": 33.95,
