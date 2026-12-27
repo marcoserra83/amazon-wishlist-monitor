@@ -1734,7 +1734,7 @@
     "pending_drop": null
   },
   "riot on a empty street": {
-    "current": 54.09,
+    "current": 54.07,
     "history": [
       {
         "date": "2026-12-27 15:48:57",
@@ -1763,6 +1763,10 @@
       {
         "date": "2026-12-27 19:58:27",
         "price": 54.09
+      },
+      {
+        "date": "2026-12-27 20:08:29",
+        "price": 54.07
       }
     ],
     "pending_drop": null
