@@ -2910,7 +2910,7 @@
     "pending_drop": null
   },
   "s m": {
-    "current": 60.53,
+    "current": 66.62,
     "history": [
       {
         "date": "2026-12-27 15:48:57",
@@ -2939,13 +2939,13 @@
       {
         "date": "2026-12-27 21:58:27",
         "price": 66.62
+      },
+      {
+        "date": "2026-12-27 23:48:55",
+        "price": 66.62
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-27 22:48:40",
-      "old_price": 66.62,
-      "new_price": 60.53
-    }
+    "pending_drop": null
   },
   "kill em all": {
     "current": 33.95,
