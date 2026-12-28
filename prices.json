@@ -528,7 +528,7 @@
     }
   },
   "vauxhall i definitive": {
-    "current": 32.65,
+    "current": 29.95,
     "history": [
       {
         "date": "2026-12-26 15:52:41",
@@ -703,7 +703,11 @@
         "price": 32.65
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-28 18:39:16",
+      "old_price": 32.65,
+      "new_price": 29.95
+    }
   },
   "fear of the dawn": {
     "current": 29.27,
@@ -5648,7 +5652,7 @@
     }
   },
   "metallica": {
-    "current": 40.82,
+    "current": 31.93,
     "history": [
       {
         "date": "2026-12-27 15:48:57",
@@ -5739,7 +5743,11 @@
         "price": 40.82
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-28 18:39:16",
+      "old_price": 40.82,
+      "new_price": 31.93
+    }
   },
   "led zeppelin iv": {
     "current": 21.23,
