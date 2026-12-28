@@ -528,7 +528,7 @@
     }
   },
   "vauxhall i definitive": {
-    "current": 29.95,
+    "current": 32.65,
     "history": [
       {
         "date": "2026-12-26 15:52:41",
@@ -693,6 +693,10 @@
       {
         "date": "2026-12-28 11:58:52",
         "price": 29.95
+      },
+      {
+        "date": "2026-12-28 16:08:32",
+        "price": 32.65
       }
     ],
     "pending_drop": null
@@ -5632,7 +5636,7 @@
     }
   },
   "metallica": {
-    "current": 31.93,
+    "current": 40.82,
     "history": [
       {
         "date": "2026-12-27 15:48:57",
@@ -5713,13 +5717,13 @@
       {
         "date": "2026-12-28 11:38:47",
         "price": 38.95
+      },
+      {
+        "date": "2026-12-28 16:08:32",
+        "price": 40.82
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-28 11:58:52",
-      "old_price": 38.95,
-      "new_price": 31.93
-    }
+    "pending_drop": null
   },
   "led zeppelin iv": {
     "current": 21.23,
