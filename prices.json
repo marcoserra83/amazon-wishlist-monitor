@@ -3040,7 +3040,7 @@
     "pending_drop": null
   },
   "blood sugar sex magik": {
-    "current": 31.65,
+    "current": 35.16,
     "history": [
       {
         "date": "2026-12-27 15:48:57",
@@ -3117,13 +3117,13 @@
       {
         "date": "2026-12-28 11:18:10",
         "price": 38.61
+      },
+      {
+        "date": "2026-12-28 17:18:04",
+        "price": 35.16
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-28 11:58:52",
-      "old_price": 38.61,
-      "new_price": 31.65
-    }
+    "pending_drop": null
   },
   "riot on a empty street": {
     "current": 43.59,
