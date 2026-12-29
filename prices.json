@@ -876,7 +876,7 @@
     "pending_drop": null
   },
   "evergreen e altre canzoni": {
-    "current": 33.21,
+    "current": 34.99,
     "history": [
       {
         "date": "2026-12-29 07:58:47",
@@ -901,6 +901,10 @@
       {
         "date": "2026-12-29 15:58:56",
         "price": 33.21
+      },
+      {
+        "date": "2026-12-29 16:18:20",
+        "price": 34.99
       }
     ],
     "pending_drop": null
@@ -1492,7 +1496,7 @@
     "pending_drop": null
   },
   "blood sugar sex magik": {
-    "current": 41.19,
+    "current": 37.5,
     "history": [
       {
         "date": "2026-12-28 20:58:32",
@@ -1551,7 +1555,11 @@
         "price": 41.19
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-29 16:18:20",
+      "old_price": 41.19,
+      "new_price": 37.5
+    }
   },
   "riot on a empty street": {
     "current": 43.59,
