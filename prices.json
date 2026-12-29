@@ -2048,7 +2048,7 @@
     "pending_drop": null
   },
   "the beautiful people toronto broadcast 1998 more double vinyl": {
-    "current": 26.1,
+    "current": 23.88,
     "history": [
       {
         "date": "2026-12-28 20:58:32",
@@ -2071,7 +2071,11 @@
         "price": 26.1
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-29 02:08:31",
+      "old_price": 26.1,
+      "new_price": 23.88
+    }
   },
   "light grenades": {
     "current": 47.13,
@@ -2712,11 +2716,15 @@
     "pending_drop": null
   },
   "camera a sud": {
-    "current": 30.55,
+    "current": 31.22,
     "history": [
       {
         "date": "2026-12-29 01:27:44",
         "price": 30.55
+      },
+      {
+        "date": "2026-12-29 02:08:31",
+        "price": 31.22
       }
     ],
     "pending_drop": null
