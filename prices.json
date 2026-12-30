@@ -3452,7 +3452,7 @@
     "pending_drop": null
   },
   "the ballad of darren": {
-    "current": 25.9,
+    "current": 23.95,
     "history": [
       {
         "date": "2026-12-30 09:47:32",
@@ -3491,7 +3491,11 @@
         "price": 25.9
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-30 19:27:56",
+      "old_price": 25.9,
+      "new_price": 23.95
+    }
   },
   "greatest hits": {
     "current": 28.99,
