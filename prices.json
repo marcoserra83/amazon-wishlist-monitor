@@ -2228,7 +2228,7 @@
     "pending_drop": null
   },
   "hot fuzz": {
-    "current": 33.03,
+    "current": 26.18,
     "history": [
       {
         "date": "2026-12-29 07:58:47",
@@ -2379,7 +2379,11 @@
         "price": 33.03
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-30 17:48:34",
+      "old_price": 33.03,
+      "new_price": 26.18
+    }
   },
   "love over gold": {
     "current": 31.14,
