@@ -2770,7 +2770,7 @@
     }
   },
   "la matematica dei rami": {
-    "current": 19.64,
+    "current": 27.3,
     "history": [
       {
         "date": "2026-12-30 09:47:32",
@@ -2779,6 +2779,10 @@
       {
         "date": "2026-12-30 10:08:59",
         "price": 19.64
+      },
+      {
+        "date": "2026-12-30 10:28:51",
+        "price": 27.3
       }
     ],
     "pending_drop": null
