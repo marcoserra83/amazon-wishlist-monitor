@@ -1274,7 +1274,7 @@
     "pending_drop": null
   },
   "entering heaven alive": {
-    "current": 29.07,
+    "current": 29.37,
     "history": [
       {
         "date": "2026-12-26 16:48:24",
@@ -1283,6 +1283,10 @@
       {
         "date": "2026-12-30 01:27:39",
         "price": 29.07
+      },
+      {
+        "date": "2026-12-30 21:18:33",
+        "price": 29.37
       }
     ],
     "pending_drop": null
@@ -2964,7 +2968,7 @@
     "pending_drop": null
   },
   "naked": {
-    "current": 37.88,
+    "current": 28.75,
     "history": [
       {
         "date": "2026-12-29 07:58:47",
@@ -3087,7 +3091,11 @@
         "price": 37.88
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-30 21:18:33",
+      "old_price": 37.88,
+      "new_price": 28.75
+    }
   },
   "remain in light": {
     "current": 23.69,
