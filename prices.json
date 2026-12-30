@@ -2530,7 +2530,7 @@
     "pending_drop": null
   },
   "naked": {
-    "current": 28.76,
+    "current": 29.89,
     "history": [
       {
         "date": "2026-12-29 07:58:47",
@@ -2623,13 +2623,13 @@
       {
         "date": "2026-12-30 12:58:49",
         "price": 32.75
+      },
+      {
+        "date": "2026-12-30 13:38:03",
+        "price": 29.89
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-30 13:08:46",
-      "old_price": 32.75,
-      "new_price": 28.76
-    }
+    "pending_drop": null
   },
   "remain in light": {
     "current": 28.9,
