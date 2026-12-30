@@ -559,6 +559,16 @@
     ],
     "pending_drop": null
   },
+  "innerspeaker": {
+    "current": 29.89,
+    "history": [
+      {
+        "date": "2026-12-30 01:17:54",
+        "price": 29.89
+      }
+    ],
+    "pending_drop": null
+  },
   "vauxhall i definitive": {
     "current": 26.75,
     "history": [
@@ -2558,7 +2568,7 @@
     "pending_drop": null
   },
   "a funk odyssey": {
-    "current": 36.9,
+    "current": 33.21,
     "history": [
       {
         "date": "2026-12-29 07:58:47",
@@ -2609,7 +2619,11 @@
         "price": 36.9
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-30 01:17:54",
+      "old_price": 36.9,
+      "new_price": 33.21
+    }
   },
   "synkronized": {
     "current": 25.9,
