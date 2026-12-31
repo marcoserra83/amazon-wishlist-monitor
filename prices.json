@@ -2236,7 +2236,7 @@
     "pending_drop": null
   },
   "la matematica dei rami": {
-    "current": 33.28,
+    "current": 17.06,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -2267,7 +2267,11 @@
         "price": 33.28
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2026-12-31 11:28:32",
+      "old_price": 33.28,
+      "new_price": 17.06
+    }
   },
   "swing in the films of woody allen": {
     "current": 24.75,
