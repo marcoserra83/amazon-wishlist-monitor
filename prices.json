@@ -1590,7 +1590,7 @@
     "pending_drop": null
   },
   "new adventures in hi fi": {
-    "current": 45.15,
+    "current": 51.01,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -1599,13 +1599,13 @@
       {
         "date": "2026-12-31 06:18:43",
         "price": 51.01
+      },
+      {
+        "date": "2026-12-31 07:08:51",
+        "price": 51.01
       }
     ],
-    "pending_drop": {
-      "first_seen": "2026-12-31 06:28:29",
-      "old_price": 51.01,
-      "new_price": 45.15
-    }
+    "pending_drop": null
   },
   "blood sugar sex magik": {
     "current": 37.5,
@@ -1688,11 +1688,15 @@
     "pending_drop": null
   },
   "octahedron": {
-    "current": 54.03,
+    "current": 56.35,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
         "price": 54.03
+      },
+      {
+        "date": "2026-12-31 07:08:51",
+        "price": 56.35
       }
     ],
     "pending_drop": null
