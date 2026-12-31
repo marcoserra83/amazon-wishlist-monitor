@@ -1904,7 +1904,7 @@
     "pending_drop": null
   },
   "tracy chapman talkin about a revolution": {
-    "current": 50.69,
+    "current": 50.67,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -1945,6 +1945,10 @@
       {
         "date": "2026-12-31 15:08:43",
         "price": 50.69
+      },
+      {
+        "date": "2026-12-31 15:58:10",
+        "price": 50.67
       }
     ],
     "pending_drop": null
