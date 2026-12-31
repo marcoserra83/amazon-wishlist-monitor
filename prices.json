@@ -2236,7 +2236,7 @@
     "pending_drop": null
   },
   "la matematica dei rami": {
-    "current": 33.29,
+    "current": 33.28,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -2261,6 +2261,10 @@
       {
         "date": "2026-12-31 10:28:38",
         "price": 33.29
+      },
+      {
+        "date": "2026-12-31 10:48:36",
+        "price": 33.28
       }
     ],
     "pending_drop": null
@@ -2518,7 +2522,7 @@
     "pending_drop": null
   },
   "light grenades": {
-    "current": 46.86,
+    "current": 47.13,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -2539,6 +2543,10 @@
       {
         "date": "2026-12-31 10:28:38",
         "price": 46.86
+      },
+      {
+        "date": "2026-12-31 10:48:36",
+        "price": 47.13
       }
     ],
     "pending_drop": null
