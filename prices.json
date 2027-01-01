@@ -1058,7 +1058,7 @@
     }
   },
   "vauxhall i definitive": {
-    "current": 38.19,
+    "current": 34.2,
     "history": [
       {
         "date": "2026-12-29 07:58:47",
@@ -1273,7 +1273,11 @@
         "price": 38.19
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2027-01-01 06:38:34",
+      "old_price": 38.19,
+      "new_price": 34.2
+    }
   },
   "fear of the dawn": {
     "current": 29.27,
@@ -6056,7 +6060,7 @@
     }
   },
   "guest star bill evans alone together": {
-    "current": 20.54,
+    "current": 22.59,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -6121,13 +6125,13 @@
       {
         "date": "2027-01-01 04:38:30",
         "price": 25.06
+      },
+      {
+        "date": "2027-01-01 06:38:34",
+        "price": 22.59
       }
     ],
-    "pending_drop": {
-      "first_seen": "2027-01-01 06:18:36",
-      "old_price": 25.06,
-      "new_price": 20.54
-    }
+    "pending_drop": null
   },
   "fabrizio de andre": {
     "current": 24.31,
