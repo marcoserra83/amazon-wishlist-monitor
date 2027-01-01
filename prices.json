@@ -1176,7 +1176,7 @@
     }
   },
   "vauxhall i definitive": {
-    "current": 38.19,
+    "current": 34.2,
     "history": [
       {
         "date": "2026-12-29 07:58:47",
@@ -1431,7 +1431,11 @@
         "price": 38.19
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2027-01-01 20:38:42",
+      "old_price": 38.19,
+      "new_price": 34.2
+    }
   },
   "fear of the dawn": {
     "current": 29.27,
