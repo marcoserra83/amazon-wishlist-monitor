@@ -2218,7 +2218,7 @@
     "pending_drop": null
   },
   "evergreen e altre canzoni": {
-    "current": 34.99,
+    "current": 33.21,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -2325,7 +2325,11 @@
         "price": 34.99
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2027-01-01 22:48:15",
+      "old_price": 34.99,
+      "new_price": 33.21
+    }
   },
   "resta vile maschio dove vai": {
     "current": 40.0,
