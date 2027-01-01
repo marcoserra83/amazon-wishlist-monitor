@@ -2964,7 +2964,7 @@
     "pending_drop": null
   },
   "tracy chapman talkin about a revolution": {
-    "current": 50.75,
+    "current": 50.71,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -3037,13 +3037,13 @@
       {
         "date": "2027-01-01 15:18:24",
         "price": 59.1
+      },
+      {
+        "date": "2027-01-01 16:18:32",
+        "price": 50.71
       }
     ],
-    "pending_drop": {
-      "first_seen": "2027-01-01 15:27:48",
-      "old_price": 59.1,
-      "new_price": 50.75
-    }
+    "pending_drop": null
   },
   "fear of music": {
     "current": 33.1,
@@ -3148,7 +3148,7 @@
     "pending_drop": null
   },
   "naked": {
-    "current": 28.76,
+    "current": 28.81,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -3157,6 +3157,10 @@
       {
         "date": "2027-01-01 02:48:21",
         "price": 28.76
+      },
+      {
+        "date": "2027-01-01 16:18:32",
+        "price": 28.81
       }
     ],
     "pending_drop": null
@@ -5910,7 +5914,7 @@
     "pending_drop": null
   },
   "light grenades": {
-    "current": 47.13,
+    "current": 47.07,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -6011,6 +6015,10 @@
       {
         "date": "2027-01-01 15:27:48",
         "price": 47.13
+      },
+      {
+        "date": "2027-01-01 16:18:32",
+        "price": 47.07
       }
     ],
     "pending_drop": null
