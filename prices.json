@@ -2574,7 +2574,7 @@
     "pending_drop": null
   },
   "remain in light": {
-    "current": 28.9,
+    "current": 26.9,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -2641,7 +2641,11 @@
         "price": 28.9
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2027-01-01 05:48:24",
+      "old_price": 28.9,
+      "new_price": 26.9
+    }
   },
   "follow the leader": {
     "current": 24.99,
