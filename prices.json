@@ -6008,7 +6008,7 @@
     }
   },
   "master of puppets": {
-    "current": 29.4,
+    "current": 29.43,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -6077,13 +6077,13 @@
       {
         "date": "2027-01-01 07:18:29",
         "price": 35.87
+      },
+      {
+        "date": "2027-01-01 08:18:14",
+        "price": 29.43
       }
     ],
-    "pending_drop": {
-      "first_seen": "2027-01-01 07:28:32",
-      "old_price": 35.87,
-      "new_price": 29.4
-    }
+    "pending_drop": null
   },
   "mezzanine": {
     "current": 29.5,
@@ -6320,7 +6320,7 @@
     }
   },
   "guest star bill evans alone together": {
-    "current": 22.59,
+    "current": 20.54,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -6395,11 +6395,7 @@
         "price": 27.56
       }
     ],
-    "pending_drop": {
-      "first_seen": "2027-01-01 07:28:32",
-      "old_price": 27.56,
-      "new_price": 22.59
-    }
+    "pending_drop": null
   },
   "fabrizio de andre": {
     "current": 24.31,
