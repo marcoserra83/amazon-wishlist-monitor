@@ -3512,7 +3512,7 @@
     "pending_drop": null
   },
   "octahedron": {
-    "current": 56.35,
+    "current": 54.03,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -3665,6 +3665,10 @@
       {
         "date": "2027-01-01 11:28:03",
         "price": 56.35
+      },
+      {
+        "date": "2027-01-01 11:48:30",
+        "price": 54.03
       }
     ],
     "pending_drop": null
@@ -7094,7 +7098,7 @@
     "pending_drop": null
   },
   "interpol": {
-    "current": 30.41,
+    "current": 30.52,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -7163,13 +7167,13 @@
       {
         "date": "2027-01-01 10:48:29",
         "price": 44.86
+      },
+      {
+        "date": "2027-01-01 11:48:30",
+        "price": 30.52
       }
     ],
-    "pending_drop": {
-      "first_seen": "2027-01-01 11:28:03",
-      "old_price": 44.86,
-      "new_price": 30.41
-    }
+    "pending_drop": null
   },
   "rebetiko gymnastas": {
     "current": 99.99,
