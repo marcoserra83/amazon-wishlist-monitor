@@ -5890,7 +5890,7 @@
     }
   },
   "playing the angel": {
-    "current": 22.94,
+    "current": 27.99,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -6019,13 +6019,13 @@
       {
         "date": "2027-01-02 05:08:25",
         "price": 27.99
+      },
+      {
+        "date": "2027-01-02 06:48:20",
+        "price": 27.99
       }
     ],
-    "pending_drop": {
-      "first_seen": "2027-01-02 05:48:36",
-      "old_price": 27.99,
-      "new_price": 22.94
-    }
+    "pending_drop": null
   },
   "reggatta de blanc": {
     "current": 27.07,
@@ -10334,7 +10334,7 @@
     }
   },
   "guest star bill evans alone together": {
-    "current": 20.54,
+    "current": 22.6,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -10467,13 +10467,13 @@
       {
         "date": "2027-01-02 05:08:25",
         "price": 25.06
+      },
+      {
+        "date": "2027-01-02 06:48:20",
+        "price": 22.6
       }
     ],
-    "pending_drop": {
-      "first_seen": "2027-01-02 05:48:36",
-      "old_price": 25.06,
-      "new_price": 20.54
-    }
+    "pending_drop": null
   },
   "fabrizio de andre": {
     "current": 24.51,
