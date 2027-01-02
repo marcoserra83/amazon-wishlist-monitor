@@ -1400,7 +1400,7 @@
     }
   },
   "vauxhall i definitive": {
-    "current": 34.2,
+    "current": 38.19,
     "history": [
       {
         "date": "2026-12-29 07:58:47",
@@ -1717,13 +1717,13 @@
       {
         "date": "2027-01-02 13:28:40",
         "price": 38.19
+      },
+      {
+        "date": "2027-01-02 15:28:34",
+        "price": 38.19
       }
     ],
-    "pending_drop": {
-      "first_seen": "2027-01-02 13:48:20",
-      "old_price": 38.19,
-      "new_price": 34.2
-    }
+    "pending_drop": null
   },
   "fear of the dawn": {
     "current": 29.27,
@@ -8860,7 +8860,7 @@
     }
   },
   "morning view": {
-    "current": 38.63,
+    "current": 41.57,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -9017,13 +9017,13 @@
       {
         "date": "2027-01-02 12:59:02",
         "price": 41.57
+      },
+      {
+        "date": "2027-01-02 15:28:34",
+        "price": 41.57
       }
     ],
-    "pending_drop": {
-      "first_seen": "2027-01-02 14:58:43",
-      "old_price": 41.57,
-      "new_price": 38.63
-    }
+    "pending_drop": null
   },
   "marauder": {
     "current": 23.3,
