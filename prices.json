@@ -1,6 +1,6 @@
 {
   "star nero": {
-    "current": 40.95,
+    "current": 45.0,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -157,6 +157,10 @@
       {
         "date": "2027-01-02 16:18:33",
         "price": 40.95
+      },
+      {
+        "date": "2027-01-02 16:58:38",
+        "price": 45.0
       }
     ],
     "pending_drop": null
@@ -2184,7 +2188,7 @@
     }
   },
   "entering heaven alive": {
-    "current": 29.37,
+    "current": 29.41,
     "history": [
       {
         "date": "2026-12-26 16:48:24",
@@ -2197,6 +2201,10 @@
       {
         "date": "2026-12-30 21:18:33",
         "price": 29.37
+      },
+      {
+        "date": "2027-01-02 16:58:38",
+        "price": 29.41
       }
     ],
     "pending_drop": null
