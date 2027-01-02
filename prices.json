@@ -3000,7 +3000,7 @@
     }
   },
   "adore": {
-    "current": 39.3,
+    "current": 54.95,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -3153,13 +3153,13 @@
       {
         "date": "2027-01-02 12:37:58",
         "price": 44.24
+      },
+      {
+        "date": "2027-01-02 13:38:56",
+        "price": 54.95
       }
     ],
-    "pending_drop": {
-      "first_seen": "2027-01-02 12:59:02",
-      "old_price": 44.24,
-      "new_price": 39.3
-    }
+    "pending_drop": null
   },
   "songs of a lost world": {
     "current": 26.52,
@@ -3958,7 +3958,7 @@
     }
   },
   "tracy chapman talkin about a revolution": {
-    "current": 58.24,
+    "current": 58.99,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -4151,13 +4151,13 @@
       {
         "date": "2027-01-02 12:59:02",
         "price": 61.61
+      },
+      {
+        "date": "2027-01-02 13:38:56",
+        "price": 58.99
       }
     ],
-    "pending_drop": {
-      "first_seen": "2027-01-02 13:17:51",
-      "old_price": 61.61,
-      "new_price": 58.24
-    }
+    "pending_drop": null
   },
   "fear of music": {
     "current": 27.13,
