@@ -1,6 +1,6 @@
 {
   "star nero": {
-    "current": 36.89,
+    "current": 43.88,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -169,13 +169,13 @@
       {
         "date": "2027-01-02 18:14:43",
         "price": 43.88
+      },
+      {
+        "date": "2027-01-02 19:08:31",
+        "price": 43.88
       }
     ],
-    "pending_drop": {
-      "first_seen": "2027-01-02 18:49:11",
-      "old_price": 43.88,
-      "new_price": 36.89
-    }
+    "pending_drop": null
   },
   "honky chateau gold": {
     "current": 30.1,
