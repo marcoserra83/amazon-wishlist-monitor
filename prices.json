@@ -8860,7 +8860,7 @@
     }
   },
   "morning view": {
-    "current": 41.57,
+    "current": 38.63,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -9019,7 +9019,11 @@
         "price": 41.57
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2027-01-02 14:58:43",
+      "old_price": 41.57,
+      "new_price": 38.63
+    }
   },
   "marauder": {
     "current": 23.3,
