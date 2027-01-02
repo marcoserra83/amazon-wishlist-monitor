@@ -3714,7 +3714,7 @@
     "pending_drop": null
   },
   "tracy chapman talkin about a revolution": {
-    "current": 50.79,
+    "current": 50.77,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -3879,13 +3879,13 @@
       {
         "date": "2027-01-02 08:09:14",
         "price": 59.1
+      },
+      {
+        "date": "2027-01-02 08:37:53",
+        "price": 50.77
       }
     ],
-    "pending_drop": {
-      "first_seen": "2027-01-02 08:18:35",
-      "old_price": 59.1,
-      "new_price": 50.79
-    }
+    "pending_drop": null
   },
   "fear of music": {
     "current": 33.1,
