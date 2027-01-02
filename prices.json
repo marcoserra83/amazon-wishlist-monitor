@@ -1272,7 +1272,7 @@
     }
   },
   "vauxhall i definitive": {
-    "current": 34.2,
+    "current": 38.19,
     "history": [
       {
         "date": "2026-12-29 07:58:47",
@@ -1549,6 +1549,10 @@
       {
         "date": "2027-01-02 03:28:23",
         "price": 34.2
+      },
+      {
+        "date": "2027-01-02 03:38:51",
+        "price": 38.19
       }
     ],
     "pending_drop": null
