@@ -1,6 +1,6 @@
 {
   "star nero": {
-    "current": 43.88,
+    "current": 36.89,
     "history": [
       {
         "date": "2026-12-31 03:27:45",
@@ -171,7 +171,11 @@
         "price": 43.88
       }
     ],
-    "pending_drop": null
+    "pending_drop": {
+      "first_seen": "2027-01-02 18:49:11",
+      "old_price": 43.88,
+      "new_price": 36.89
+    }
   },
   "honky chateau gold": {
     "current": 30.1,
@@ -1424,7 +1428,7 @@
     }
   },
   "vauxhall i definitive": {
-    "current": 34.2,
+    "current": 38.19,
     "history": [
       {
         "date": "2026-12-29 07:58:47",
@@ -1749,6 +1753,10 @@
       {
         "date": "2027-01-02 18:14:43",
         "price": 34.2
+      },
+      {
+        "date": "2027-01-02 18:49:11",
+        "price": 38.19
       }
     ],
     "pending_drop": null
